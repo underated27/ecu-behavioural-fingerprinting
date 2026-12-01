@@ -1,0 +1,28 @@
+{
+  "algorithm": "SHA-256",
+  "scope": "CANoe_Write_Monitor current deliverables; Markdown moved to Archives/Reference_Documents.zip; tmp, caches and this manifest excluded",
+  "files": {
+    "Brake_Timing_Demo_Source.can": "56a14be5a990c5de2dd917f1d0de36c477a8368cdcffec864fd3e624e4d4cffa",
+    "Brake_Timing_Replay/Labels_and_Verification.json": "8a4f74ad281962630f6c45670de6fe97f0ab39cd11b7ea64def18b9bcc5d7874",
+    "Brake_Timing_Replay/SYNTHETIC_brake_period_20ms_seed101.blf": "bd9db65d946bed47d1dd85bac793f8059ab3f7c30be3bfd1c08d2e2f84e3cba2",
+    "Brake_Timing_Replay/offline_result/alerts.csv": "bd33c3d87200ceb944cbd74fc63e38f82a9c28d7054b4437e8b176a712f1a7ef",
+    "Brake_Timing_Replay/offline_result/result.json": "d4208976ec1ba1a24ee7c299084c4511714ed3443353b9fd58e099f66a60741f",
+    "ECU_Write_Monitor.can": "0814416d439fe3f259ffddaa1a807784c8276cef1c6d183f8f2f95c631c1ec66",
+    "Expected_Live_Demo_Output.txt": "8573e3347856b031679ecc6bb8bac7f5145066ca78c23970d9746cb1fdc66bb9",
+    "Expected_MultiFault_Output.txt": "9294e0d6911e125b286802a3f377cffabf7e9fba8af935ba0a6cb59eb1711922",
+    "Expected_Replay_Output_Brake20ms.txt": "eb17205210df43be3b5047b8f06e2f847136ce6a829b0503b8a403726bf4226f",
+    "Expected_Write_Output_RPM7000.txt": "320ba66526e07c5e94b861725b6c902ee0ccf71e34f79479745f6083678e8d62",
+    "Host_Logic_Verification.json": "c60b7e2aa0e4e9fcf11ba4de84fa5a62fa42cc63fece1575c8b7c2fc3451be0c",
+    "Live_Demo_Host_Verification.json": "03a391e31b57757a94470c726a6888ee0110b0b4fcc042f92d4c27283ceb8533",
+    "Multi_Fault_Demo_Source.can": "58b66565b14f6cbd34090e868d0a9e48ce3c0e4c268e1bd5a8a49b800081194f",
+    "Multi_Fault_Host_Verification.json": "613f284185764eeded5494ff4a80d2852281a058365ca4a710f1d3f444608a4a",
+    "Multi_Fault_Replay/Labels_and_Verification.json": "613f284185764eeded5494ff4a80d2852281a058365ca4a710f1d3f444608a4a",
+    "Multi_Fault_Replay/SYNTHETIC_four_faults_hostmodel.blf": "230464bce7a4fda40bcc6b64df1ef84fdc32f890ec6cead2a7d4af0c53c95b28",
+    "Multi_Fault_Replay/offline_result/alerts.csv": "6cb1464e5ada2c43e934bd2a6afe138ea4b8f4c47c614d04a0dfb22eeb1dce52",
+    "Multi_Fault_Replay/offline_result/result.json": "614e68757511a3666409372cc210cbf85cc8e07971cf956fb89c1bf5592dd906",
+    "generate_brake_demo.py": "27b99d41b78f3d707afefdf317f91a987a674e5623d81bc2545ee32ae2841747",
+    "verify_live_demo.py": "f2d527ba27308ed83d6034252e42620b6c73e5458d3218cd3c5c9ce77bbd16b6",
+    "verify_monitor_logic.py": "0d065e2311c6f59e540e6b480a5b6e2ef4de21476b97938eac9ac4f982e463ab",
+    "verify_multi_fault_demo.py": "4d543c370f8d531b67509fa8374dc2a23db4d59fb46abe5c5e3342c2451c985c"
+  }
+}

@@ -1,0 +1,9 @@
+*.blf binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf

@@ -1,0 +1,113 @@
+CREATE THE NATIVE CANoe PANEL
+
+1. IMPORT VARIABLES FIRST
+Stop measurement. Open CANoe's System Variables configuration (often under
+Environment; ribbon names depend on the installed version). Add/import the
+ECU_Panel_Variables.vsysvar file. Verify namespace ECUDemo and 31 variables.
+If import fails, use Panel_Bindings.csv to create them manually: signed 32-bit
+integer, initial 0, minimum 0, maximum 1 (status outputs maximum 4).
+Do not rename the variables: the CAPL references them at compilation time.
+
+2. CONFIGURE THE FOUR ORIGINAL NODES AND OBSERVER
+In a saved COPY of your current configuration, retain EngineECU, BrakeECU,
+BodyECU and DashboardECU. Assign the matching files in ../01_CAPL.
+Add a separate Monitor network node on simulated CAN1 and assign Monitor.can.
+Retain the original DBC; ../03_Database contains an unchanged copy if needed.
+Disable all old combined demo nodes, replay blocks and generators sending the
+same IDs. Keep one intended transmitter for each ID. Compile all five programs.
+The CAPL sources need CANoe compilation on this PC; host logic checks do not
+establish that the CANoe-specific syntax or routing has been validated.
+
+3. OPEN PANEL DESIGNER FROM CANoe
+Use Home > Panel > New Panel, or launch Panel Designer from CANoe's Tools ribbon.
+Save the panel as ECU_Fault_Panel.xvp in this 02_Panel folder. Use a four-column
+layout headed EngineECU, BrakeECU, BodyECU and DashboardECU. Panel_Layout.svg is
+a reference drawing, NOT a working CANoe panel or a screenshot of a tested UI.
+
+4. ADD LATCHED FAULT BUTTONS / SWITCHES
+Use Vector Standard Controls > Switch/Indicator, with two states 0 and 1.
+The control must retain 1 after a click and return to 0 after the next click.
+Use Variable/System Variable in its Symbol filter. Assign the relevant ECUDemo
+symbol through the Symbol property or drag it from Symbol Explorer.
+Example: Engine counter fault -> ECUDemo::Engine_Freeze.
+Place a text label next to the control. Copy controls and change BOTH the symbol
+and label for the next one. Panel_Bindings.csv lists every exact binding.
+Do not configure fault switches as momentary push buttons: the fault must remain
+enabled after releasing the mouse. Verify a click updates the intended variable
+in CANoe's system-variable display before proceeding.
+
+Minimum first panel:
+  Engine counter frozen      ECUDemo::Engine_Freeze
+  Engine RPM 7000            ECUDemo::Engine_RPMHigh
+  Engine RPM jumps           ECUDemo::Engine_RPMJump
+  Brake speed 200            ECUDemo::Brake_SpeedHigh
+  Body messages stopped      ECUDemo::Body_Silence
+  Dashboard reserved bit     ECUDemo::Dashboard_Reserved
+
+The full panel adds every row marked 'fault input' in Panel_Bindings.csv.
+
+5. ADD TWO MOMENTARY COMMAND BUTTONS
+  CLEAR ALL FAULTS -> ECUDemo::ClearFaults
+  SHOW ECU STATUS -> ECUDemo::ShowStatus
+For these two only, configure press=1 and release=0. Confirm the variable returns
+to 0 on release. Each ECU clears its own fault controls when ClearFaults becomes
+1; Monitor prints a status snapshot when ShowStatus becomes 1. The snapshot
+command reads observed state and does not create or clear detection results.
+
+6. ADD OBSERVED STATUS DISPLAYS
+Bind read-only displays (Display Only=True) to:
+  ECUDemo::Engine_Status       ECUDemo::Brake_Status
+  ECUDemo::Body_Status         ECUDemo::Dashboard_Status
+Use the legend: 0 WAITING, 1 NORMAL, 2 ANOMALY, 3 STALE, 4 OBSERVING.
+For a polished panel, configure five display states with these labels and colours
+(gray, green, red, amber, blue respectively), if supported by the chosen control.
+A read-only numeric display plus the printed legend also works.
+These variables are written by Monitor from traffic, not by the injection inputs.
+Do not bind a status indicator to a fault-switch variable; that would only show
+the commanded fault and would not establish detection.
+
+7. ADD OPTIONAL NORMAL INPUTS
+  Door open       -> ECUDemo::Body_DoorOpen
+  Warning lamp on -> ECUDemo::Dashboard_LampOn
+Both are latched 0/1 switches. Both states are legitimate. CLEAR ALL FAULTS
+does not change these normal inputs. Each measurement starts with all inputs 0.
+
+8. SAVE AND VALIDATE
+Save the .xvp panel and add/open it in the CANoe configuration's Panels view.
+Save the configuration copy. Open Write and Trace; add RPM/speed Graphics if
+desired. Start measurement with every fault OFF. All four IDs must be present,
+and all four statuses must become NORMAL. The monitor prints snapshots every
+5 seconds; SHOW ECU STATUS and the existing s key request one immediately.
+Follow ../04_Validation/CANoe_Run_Sheet.csv. Record actual results and retain the
+new configuration and panel with the captured evidence.
+
+FAULT INTERACTIONS
+Multiple switches can be ON together. Silence suppresses all transmission from
+that ECU, so payload/counter checks cannot assess it while silent. The first
+returning frame can also trigger a PERIOD alert for the long interval. A frozen
+counter takes precedence over Counter step +5. High RPM/speed takes precedence
+over in-range jump mode. Wrong DLC suspends payload/counter checks until valid
+length returns. Step comparisons require both values in range and a valid
+interval <=10.5 ms; they are suspended across silence and out-of-range values.
+After switching a fault OFF, recovery requires three valid observations of that
+rule. Source announcements are labelled INJECTION CONTROL; only Monitor prints
+ANOMALY DETECTION and RECOVERY based on received traffic.
+
+PRESENTATION RECORDING
+Show the four original nodes plus Monitor in Simulation Setup. Start BLF logging
+and screen recording, show four NORMAL statuses, activate a fault, show the
+corresponding raw/decoded Trace values and Write alert, clear it, and show
+recovery. Repeat with a different fault type. Finish with faults in two or four
+ECUs simultaneously, CLEAR ALL FAULTS, and all four NORMAL again. Stop measurement
+before ending the recording so its summary and capture duration are visible.
+Use names such as Panel_Normal.blf, Panel_Engine_Counter.blf,
+Panel_Engine_RPM_Jump.blf, Panel_Body_Missing.blf and Panel_Multi_Fault.blf.
+Capture a fresh normal run; reusing the training prefix is not independent
+validation. Log a varied but legitimate normal scenario separately if claiming
+generalisation beyond the original driving schedule.
+
+REFERENCE
+Vector CANoe Test Feature Set Tutorial, section 2.3, describes native panel
+creation, Switch/Indicator controls, system-variable symbols and push buttons:
+https://support.vector.com/sys_attachment.do?sys_id=b1d992aa1bcca094d2cd97de1d4bcb4b
+Use the installed CANoe Help for properties that differ in your version.

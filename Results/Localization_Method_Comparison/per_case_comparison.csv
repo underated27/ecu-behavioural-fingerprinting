@@ -1,0 +1,13 @@
+method,phase_start_s,condition,declared_origin_set,stable_outcome,selected_owners,exact_declared_set_match,dashboard_snapshots,incorrect_downstream_Dashboard_selection
+Independent checks + owner mapping,10,Brake speed 200,Brake,ATTRIBUTION,Brake+Dashboard,False,95,True
+Independent checks + owner mapping,30,Dashboard speed 200,Dashboard,ATTRIBUTION,Dashboard,True,95,False
+Independent checks + owner mapping,50,Brake speed 200 and Dashboard speed 150,Brake+Dashboard,ATTRIBUTION,Brake+Dashboard,True,45,False
+Independent checks + owner mapping,65,Brake silence,not scored: missing-input cause unresolved,UNRESOLVED,,,45,False
+Upstream-first heuristic,10,Brake speed 200,Brake,ATTRIBUTION,Brake,True,95,False
+Upstream-first heuristic,30,Dashboard speed 200,Dashboard,ATTRIBUTION,Dashboard,True,95,False
+Upstream-first heuristic,50,Brake speed 200 and Dashboard speed 150,Brake+Dashboard,ATTRIBUTION,Brake,False,45,False
+Upstream-first heuristic,65,Brake silence,not scored: missing-input cause unresolved,UNRESOLVED,,,45,False
+Dependency-aware observer,10,Brake speed 200,Brake,ATTRIBUTION,Brake,True,95,False
+Dependency-aware observer,30,Dashboard speed 200,Dashboard,ATTRIBUTION,Dashboard,True,95,False
+Dependency-aware observer,50,Brake speed 200 and Dashboard speed 150,Brake+Dashboard,UNRESOLVED,,False,45,False
+Dependency-aware observer,65,Brake silence,not scored: missing-input cause unresolved,UNRESOLVED,,,45,False

@@ -1,0 +1,32 @@
+{
+  "datasets": [
+    {
+      "name": "normal",
+      "filename": "Validation_CAN_Traffic (2).blf",
+      "expected_kind": null,
+      "role": "Normal sample that exactly duplicates the training-log prefix; independence not established"
+    },
+    {
+      "name": "engine_period",
+      "filename": "Fault_EnginePeriod_20ms.blf",
+      "expected_kind": "period_deviation",
+      "can_id": "0x100",
+      "role": "Labeled 20-ms engine timing fault in the observed sections; one shared recording gap"
+    },
+    {
+      "name": "counter_frozen",
+      "filename": "Fault_EngineCounter_Frozen.blf",
+      "expected_kind": "counter_repeat",
+      "can_id": "0x100",
+      "role": "Labeled engine counter frozen at zero throughout the captured data"
+    },
+    {
+      "name": "rpm7000",
+      "filename": "Fault_EngineRPM_7000.blf",
+      "expected_kind": "signal_range",
+      "can_id": "0x100",
+      "signal": "EngineRPM",
+      "role": "Labeled engine RPM fixed at 7000 throughout the captured data"
+    }
+  ]
+}

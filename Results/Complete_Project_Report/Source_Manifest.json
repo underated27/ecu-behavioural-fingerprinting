@@ -1,0 +1,122 @@
+[
+  {
+    "id": "A1",
+    "title": "Panel Engine transmitter",
+    "source": "Evidence/01_Latest_Panel_Demo/Project_Files/CAPL/EngineECU.can",
+    "logical_lines": 195,
+    "display_lines": 196,
+    "sha256": "eb8880fb35a798734f568b2d5fcf144bcca5d1584d06a76b9ec25708831382f6"
+  },
+  {
+    "id": "A2",
+    "title": "Panel Brake transmitter",
+    "source": "Evidence/01_Latest_Panel_Demo/Project_Files/CAPL/BrakeECU.can",
+    "logical_lines": 201,
+    "display_lines": 202,
+    "sha256": "e8a6adabf5e2eed1eaa3550f79fdfb65cbc0cb8677f05f68710bb37767aeeded"
+  },
+  {
+    "id": "A3",
+    "title": "Panel Body transmitter",
+    "source": "Evidence/01_Latest_Panel_Demo/Project_Files/CAPL/BodyECU.can",
+    "logical_lines": 98,
+    "display_lines": 98,
+    "sha256": "9d535cb4430fa1a4ce4ce99f4e9a3aef529aae40d479ac1a2afebb38cfcac670"
+  },
+  {
+    "id": "A4",
+    "title": "Panel Dashboard transmitter",
+    "source": "Evidence/01_Latest_Panel_Demo/Project_Files/CAPL/DashboardECU.can",
+    "logical_lines": 98,
+    "display_lines": 101,
+    "sha256": "47510b5c0ad6eb1d78c017b1d8dc3e274e692b25977384edc4edc3aed1014d99"
+  },
+  {
+    "id": "A5",
+    "title": "Extended live observer",
+    "source": "Evidence/01_Latest_Panel_Demo/Project_Files/CAPL/Monitor.can",
+    "logical_lines": 431,
+    "display_lines": 438,
+    "sha256": "b5af0810cf8cc9b8f0d4766af9f1bc777cddeae18455f1dc5b9987696dbdbb2f"
+  },
+  {
+    "id": "B1",
+    "title": "Original normal EngineECU",
+    "source": "Evidence/02_Earlier_CANoe_Demos/Project_Files/Original_Four_ECU_CAPL/EngineECU.can",
+    "logical_lines": 99,
+    "display_lines": 99,
+    "sha256": "0520529b60eebf336c1e35e28b26d708662fcecedf921f0148cb5e7b128c4cc0"
+  },
+  {
+    "id": "B2",
+    "title": "Original normal BrakeECU",
+    "source": "Evidence/02_Earlier_CANoe_Demos/Project_Files/Original_Four_ECU_CAPL/BrakeECU.can",
+    "logical_lines": 113,
+    "display_lines": 113,
+    "sha256": "b6181a01fd975ecda248d9e88dfe5b737ae5712086dedcb2805f1d4c58c9ffc5"
+  },
+  {
+    "id": "B3",
+    "title": "Original normal BodyECU",
+    "source": "Evidence/02_Earlier_CANoe_Demos/Project_Files/Original_Four_ECU_CAPL/BodyECU.can",
+    "logical_lines": 42,
+    "display_lines": 42,
+    "sha256": "65ca2c2088b0910e611a57063b6d6e517e1a451e8c910b88b1e4fa88ba1d004c"
+  },
+  {
+    "id": "B4",
+    "title": "Original normal DashboardECU",
+    "source": "Evidence/02_Earlier_CANoe_Demos/Project_Files/Original_Four_ECU_CAPL/DashboardECU.can",
+    "logical_lines": 42,
+    "display_lines": 42,
+    "sha256": "a4a715fa712c8a1b0b74e1ed8bb75562a48225a87f89ca0729c0e9d855f125a4"
+  },
+  {
+    "id": "C1",
+    "title": "Earlier live observer",
+    "source": "Evidence/02_Earlier_CANoe_Demos/Project_Files/Combined_Demo_CAPL/Monitor.can",
+    "logical_lines": 363,
+    "display_lines": 369,
+    "sha256": "0814416d439fe3f259ffddaa1a807784c8276cef1c6d183f8f2f95c631c1ec66"
+  },
+  {
+    "id": "C2",
+    "title": "Earlier combined Brake timing source",
+    "source": "Evidence/02_Earlier_CANoe_Demos/Project_Files/Combined_Demo_CAPL/Single_Fault.can",
+    "logical_lines": 151,
+    "display_lines": 153,
+    "sha256": "56b2ae7ff5d9fcf45bec6675adde38c1117511b02562847b881558781e366f7f"
+  },
+  {
+    "id": "C3",
+    "title": "Earlier combined four-fault sequence source",
+    "source": "Evidence/02_Earlier_CANoe_Demos/Project_Files/Combined_Demo_CAPL/Multi_Fault.can",
+    "logical_lines": 174,
+    "display_lines": 177,
+    "sha256": "5a0480ee888f141925de88f788c03f28a7291ad168cdf5b98bcddd5cc06565f3"
+  },
+  {
+    "id": "D1",
+    "title": "Offline BLF/CSV reader and behavioural detector",
+    "source": "ECU_Detector/ecu_detector.py",
+    "logical_lines": 476,
+    "display_lines": 502,
+    "sha256": "03f61a25d82e0cde543c4b0b57a6512e420c7946c3e2f40303fbda18e1e3ef44"
+  },
+  {
+    "id": "D2",
+    "title": "Offline dataset evaluator",
+    "source": "ECU_Detector/evaluate.py",
+    "logical_lines": 67,
+    "display_lines": 70,
+    "sha256": "ec0851786a702a0da4123a3d9472d095177852ba754e49fde54ce0ee459a6f11"
+  },
+  {
+    "id": "D3",
+    "title": "Complete supplied DBC",
+    "source": "Evidence/01_Latest_Panel_Demo/Project_Files/Database/ECU_Fingerprinting.dbc",
+    "logical_lines": 61,
+    "display_lines": 61,
+    "sha256": "974ea8ff60155d5ddcc65baf21639446babebcc46ce147952e2681ef3d58f602"
+  }
+]

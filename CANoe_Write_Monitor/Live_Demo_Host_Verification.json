@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "method": "Converted CAPL globals, functions and timer/start/stop bodies into C; simulated four timers and observer synchronously for 60 seconds. No bus arbitration or actual Vector event dispatch.",
+  "source_hashes": {
+    "ECU_Write_Monitor.can": "0814416d439fe3f259ffddaa1a807784c8276cef1c6d183f8f2f95c631c1ec66",
+    "Brake_Timing_Demo_Source.can": "56a14be5a990c5de2dd917f1d0de36c477a8368cdcffec864fd3e624e4d4cffa"
+  },
+  "CAPL_compiled_in_CANoe": false,
+  "executed_in_CANoe": false,
+  "modeled_duration_s": 60,
+  "modeled_frames": 12700,
+  "modeled_stream_counts": {
+    "0x100": 6000,
+    "0x120": 5500,
+    "0x140": 600,
+    "0x200": 600
+  },
+  "command_changes": {
+    "fault_on_s": 40,
+    "fault_off_s": 50
+  },
+  "first_timing_alert_s": 40.02,
+  "recovery_after_three_valid_intervals_s": 50.03,
+  "expected_fault_ID": "0x120",
+  "expected_fault_type": "TIMING ANOMALY",
+  "timing_alert_episodes": 1,
+  "violating_intervals": 500,
+  "other_rule_violations": 0,
+  "all_rule_states_normal_at_end": true,
+  "interpretation": "These are host-model results, not measured CANoe or hardware latency."
+}

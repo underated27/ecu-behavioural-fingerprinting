@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "objectives": [
+    {
+      "kind": "scenario_mismatch",
+      "can_id": "0x100",
+      "signal": "EngineRPM",
+      "found": true,
+      "first_observation_s": 5.000241,
+      "modeled_trace_response_ms": 0.2409999999999357,
+      "acceptance_limit_ms": 50.0,
+      "within_predeclared_limit": true,
+      "flagged_observations": 300
+    }
+  ],
+  "unexpected_alert_observations": 0,
+  "unexpected_examples": [],
+  "response_matching_window_s": [
+    5.0,
+    8.06
+  ],
+  "latency_scope": "Modeled injection-to-observation timestamp delay in a generated trace, NOT CPU/online/hardware latency"
+}

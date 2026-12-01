@@ -1,0 +1,5 @@
+case,scheduled_start_s,scheduled_end_s,offline_confirmed_state,offline_confirmation_s,normal_recovery_s,scope
+Brake-origin fault,10,20,2,10.10524,20.20524,Trace-derived observer decisions; not captured live Write/CPU latency
+Dashboard-origin fault,30,40,3,30.105240000000002,40.205239999999996,Trace-derived observer decisions; not captured live Write/CPU latency
+Conflicting faults,50,55,4,50.00524,55.205239999999996,Trace-derived observer decisions; not captured live Write/CPU latency
+Brake input missing,65,70,5,65.10524,70.20524,Trace-derived observer decisions; not captured live Write/CPU latency

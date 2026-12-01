@@ -1,0 +1,35 @@
+SOFTWARE HOST LOGIC EXAMPLE. Not captured in CANoe.
+[0.010 s] [SEEN] EngineECU ID=0x100; observing baseline rules
+[0.010 s] [SEEN] BrakeECU ID=0x120; observing baseline rules
+[0.100 s] [SEEN] BodyECU ID=0x140; observing baseline rules
+[0.100 s] [SEEN] DashboardECU ID=0x200; observing baseline rules
+==========================================
+          ANOMALY DETECTION
+==========================================
+ALERT: ANOMALY DETECTED
+CAN ID          : 0x100
+Associated ECU  : EngineECU
+Rule Code       : COUNTER_SEQUENCE
+Detection Time  : 1.020 s
+Expected Step   : 1 modulo 256
+Observed Step   : 5
+Fault Type      : COUNTER SEQUENCE ANOMALY
+==========================================
+==========================================
+                 RECOVERY
+==========================================
+RECOVERED: RULE BACK WITHIN BASELINE
+CAN ID          : 0x100
+Associated ECU  : EngineECU
+Rule Code       : COUNTER_SEQUENCE
+Recovery Time   : 3.040 s
+Confirmation    : 3 consecutive valid observations
+==========================================
+ECU STATUS
+Snapshot Time   : 5.000 s
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================

@@ -1,0 +1,35 @@
+{
+  "entries": 27,
+  "sources": [
+    {
+      "entry": "ecufing/CAPL/BodyECU.can",
+      "sha256": "65ca2c2088b0910e611a57063b6d6e517e1a451e8c910b88b1e4fa88ba1d004c",
+      "matches_unpacked": true
+    },
+    {
+      "entry": "ecufing/CAPL/BrakeECU.can",
+      "sha256": "b6181a01fd975ecda248d9e88dfe5b737ae5712086dedcb2805f1d4c58c9ffc5",
+      "matches_unpacked": true
+    },
+    {
+      "entry": "ecufing/CAPL/DashboardECU.can",
+      "sha256": "a4a715fa712c8a1b0b74e1ed8bb75562a48225a87f89ca0729c0e9d855f125a4",
+      "matches_unpacked": true
+    },
+    {
+      "entry": "ecufing/CAPL/EngineECU.can",
+      "sha256": "0520529b60eebf336c1e35e28b26d708662fcecedf921f0148cb5e7b128c4cc0",
+      "matches_unpacked": true
+    },
+    {
+      "entry": "ecufing/Database/ECU_Fingerprinting.dbc",
+      "sha256": "974ea8ff60155d5ddcc65baf21639446babebcc46ce147952e2681ef3d58f602",
+      "matches_unpacked": true
+    },
+    {
+      "entry": "ecufing/EngineECU.can",
+      "sha256": "0520529b60eebf336c1e35e28b26d708662fcecedf921f0148cb5e7b128c4cc0",
+      "matches_unpacked": true
+    }
+  ]
+}

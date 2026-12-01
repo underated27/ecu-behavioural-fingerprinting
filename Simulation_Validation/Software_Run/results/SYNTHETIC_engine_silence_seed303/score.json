@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "objectives": [
+    {
+      "kind": "stream_timeout",
+      "can_id": "0x100",
+      "signal": null,
+      "found": true,
+      "first_observation_s": 40.02049,
+      "modeled_trace_response_ms": 20.49000000000234,
+      "acceptance_limit_ms": 50.0,
+      "within_predeclared_limit": true,
+      "flagged_observations": 1
+    }
+  ],
+  "unexpected_alert_observations": 0,
+  "unexpected_examples": [],
+  "response_matching_window_s": [
+    40.0,
+    42.06
+  ],
+  "latency_scope": "Modeled injection-to-observation timestamp delay in a generated trace, NOT CPU/online/hardware latency"
+}

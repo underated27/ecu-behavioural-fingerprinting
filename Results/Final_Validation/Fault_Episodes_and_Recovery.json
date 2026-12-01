@@ -1,0 +1,57 @@
+[
+  {
+    "file": "Single_Fault",
+    "CAN_ID": "0x120",
+    "rule": "period_deviation",
+    "first_violation_s": 40.020488,
+    "last_violation_s": 50.000486,
+    "violations": 500,
+    "first_valid_after_s": 50.010488,
+    "third_valid_after_s": 50.030492,
+    "recovery_scope": "Three consecutive valid observations in recorded stream; not measured CAPL UI/CPU latency"
+  },
+  {
+    "file": "Multiple_Fault",
+    "CAN_ID": "0x100",
+    "rule": "period_deviation",
+    "first_violation_s": 20.020242,
+    "last_violation_s": 30.00024,
+    "violations": 500,
+    "first_valid_after_s": 30.010242,
+    "third_valid_after_s": 30.03024,
+    "recovery_scope": "Three consecutive valid observations in recorded stream; not measured CAPL UI/CPU latency"
+  },
+  {
+    "file": "Multiple_Fault",
+    "CAN_ID": "0x100",
+    "rule": "counter_repeat",
+    "first_violation_s": 60.01024,
+    "last_violation_s": 70.00024,
+    "violations": 1000,
+    "first_valid_after_s": 70.010242,
+    "third_valid_after_s": 70.030242,
+    "recovery_scope": "Three consecutive valid observations in recorded stream; not measured CAPL UI/CPU latency"
+  },
+  {
+    "file": "Multiple_Fault",
+    "CAN_ID": "0x100",
+    "rule": "RPM_range",
+    "first_violation_s": 80.00024,
+    "last_violation_s": 89.99024,
+    "violations": 1000,
+    "first_valid_after_s": 90.00024,
+    "third_valid_after_s": 90.02024,
+    "recovery_scope": "Three consecutive valid observations in recorded stream; not measured CAPL UI/CPU latency"
+  },
+  {
+    "file": "Multiple_Fault",
+    "CAN_ID": "0x120",
+    "rule": "period_deviation",
+    "first_violation_s": 40.020486,
+    "last_violation_s": 50.000488,
+    "violations": 500,
+    "first_valid_after_s": 50.010488,
+    "third_valid_after_s": 50.03049,
+    "recovery_scope": "Three consecutive valid observations in recorded stream; not measured CAPL UI/CPU latency"
+  }
+]

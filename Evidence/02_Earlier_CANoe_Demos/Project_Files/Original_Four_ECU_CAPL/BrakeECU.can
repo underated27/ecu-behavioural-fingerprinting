@@ -1,0 +1,113 @@
+/*@!Encoding:1252*/
+variables
+{
+  msTimer brakeTimer;
+  msTimer scenarioTimer;
+
+  message 0x120 brakeMsg;
+
+  int vehicleSpeed = 0;
+  int brakeApplied = 0;
+  int counter = 0;
+
+  int scenario = 0;
+  int scenarioCount = 0;
+  int targetSpeed = 0;
+}
+
+on start
+{
+  vehicleSpeed = 0;
+  brakeApplied = 0;
+  counter = 0;
+
+  scenario = 0;
+  scenarioCount = 0;
+  targetSpeed = 0;
+
+  brakeMsg.dlc = 8;
+
+  write("Brake ECU Started");
+
+  setTimer(brakeTimer, 10);
+  setTimer(scenarioTimer, 100);
+}
+
+on timer brakeTimer
+{
+  brakeMsg.byte(0) = brakeApplied;
+
+  brakeMsg.byte(1) = vehicleSpeed & 0xFF;
+  brakeMsg.byte(2) = (vehicleSpeed >> 8) & 0xFF;
+
+  brakeMsg.byte(3) = 0;
+  brakeMsg.byte(4) = counter;
+
+  brakeMsg.byte(5) = 0;
+  brakeMsg.byte(6) = 0;
+  brakeMsg.byte(7) = 0;
+
+  output(brakeMsg);
+
+  counter = (counter + 1) % 256;
+
+  setTimer(brakeTimer, 10);
+}
+
+on timer scenarioTimer
+{
+  scenarioCount++;
+
+  if (scenarioCount >= 50)
+  {
+    scenarioCount = 0;
+    scenario = (scenario + 1) % 5;
+
+    write("Brake Scenario: %d", scenario);
+  }
+
+  switch (scenario)
+  {
+    case 0:
+      targetSpeed = 0;
+      brakeApplied = 0;
+      break;
+
+    case 1:
+      targetSpeed = 50;
+      brakeApplied = 0;
+      break;
+
+    case 2:
+      targetSpeed = 50;
+      brakeApplied = 0;
+      break;
+
+    case 3:
+      targetSpeed = 0;
+      brakeApplied = 1;
+      break;
+
+    case 4:
+      targetSpeed = 0;
+      brakeApplied = 1;
+      break;
+  }
+
+  if (vehicleSpeed < targetSpeed)
+  {
+    vehicleSpeed += 2;
+
+    if (vehicleSpeed > targetSpeed)
+      vehicleSpeed = targetSpeed;
+  }
+  else if (vehicleSpeed > targetSpeed)
+  {
+    vehicleSpeed -= 2;
+
+    if (vehicleSpeed < targetSpeed)
+      vehicleSpeed = targetSpeed;
+  }
+
+  setTimer(scenarioTimer, 100);
+}

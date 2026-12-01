@@ -1,0 +1,45 @@
+capture,method,violating_rule_observations,flagged_any,scope
+01_Early_Short_Validation_Capture,Timing only,0,False,component ablation of existing rules; not separately trained research algorithms
+01_Early_Short_Validation_Capture,Counter only,0,False,component ablation of existing rules; not separately trained research algorithms
+01_Early_Short_Validation_Capture,Payload range only,0,False,component ablation of existing rules; not separately trained research algorithms
+01_Early_Short_Validation_Capture,Combined timing + counter + payload,0,False,component ablation of existing rules; not separately trained research algorithms
+01_Engine_Timing_20ms,Timing only,138085,True,component ablation of existing rules; not separately trained research algorithms
+01_Engine_Timing_20ms,Counter only,0,False,component ablation of existing rules; not separately trained research algorithms
+01_Engine_Timing_20ms,Payload range only,0,False,component ablation of existing rules; not separately trained research algorithms
+01_Engine_Timing_20ms,Combined timing + counter + payload,138085,True,component ablation of existing rules; not separately trained research algorithms
+02_Engine_Counter_Frozen,Timing only,0,False,component ablation of existing rules; not separately trained research algorithms
+02_Engine_Counter_Frozen,Counter only,690231,True,component ablation of existing rules; not separately trained research algorithms
+02_Engine_Counter_Frozen,Payload range only,0,False,component ablation of existing rules; not separately trained research algorithms
+02_Engine_Counter_Frozen,Combined timing + counter + payload,690231,True,component ablation of existing rules; not separately trained research algorithms
+03_Engine_RPM_7000,Timing only,0,False,component ablation of existing rules; not separately trained research algorithms
+03_Engine_RPM_7000,Counter only,0,False,component ablation of existing rules; not separately trained research algorithms
+03_Engine_RPM_7000,Payload range only,317571,True,component ablation of existing rules; not separately trained research algorithms
+03_Engine_RPM_7000,Combined timing + counter + payload,317571,True,component ablation of existing rules; not separately trained research algorithms
+04_Brake_Timing_Single_Fault,Timing only,500,True,component ablation of existing rules; not separately trained research algorithms
+04_Brake_Timing_Single_Fault,Counter only,0,False,component ablation of existing rules; not separately trained research algorithms
+04_Brake_Timing_Single_Fault,Payload range only,0,False,component ablation of existing rules; not separately trained research algorithms
+04_Brake_Timing_Single_Fault,Combined timing + counter + payload,500,True,component ablation of existing rules; not separately trained research algorithms
+05_Four_Fault_Types_Sequential,Timing only,1000,True,component ablation of existing rules; not separately trained research algorithms
+05_Four_Fault_Types_Sequential,Counter only,1000,True,component ablation of existing rules; not separately trained research algorithms
+05_Four_Fault_Types_Sequential,Payload range only,1000,True,component ablation of existing rules; not separately trained research algorithms
+05_Four_Fault_Types_Sequential,Combined timing + counter + payload,3000,True,component ablation of existing rules; not separately trained research algorithms
+06_Brake_Timing_Returned_With_Wrong_RPM_Filename,Timing only,500,True,component ablation of existing rules; not separately trained research algorithms
+06_Brake_Timing_Returned_With_Wrong_RPM_Filename,Counter only,0,False,component ablation of existing rules; not separately trained research algorithms
+06_Brake_Timing_Returned_With_Wrong_RPM_Filename,Payload range only,0,False,component ablation of existing rules; not separately trained research algorithms
+06_Brake_Timing_Returned_With_Wrong_RPM_Filename,Combined timing + counter + payload,500,True,component ablation of existing rules; not separately trained research algorithms
+01_Normal_Training_Baseline,Timing only,0,False,component ablation of existing rules; not separately trained research algorithms
+01_Normal_Training_Baseline,Counter only,0,False,component ablation of existing rules; not separately trained research algorithms
+01_Normal_Training_Baseline,Payload range only,0,False,component ablation of existing rules; not separately trained research algorithms
+01_Normal_Training_Baseline,Combined timing + counter + payload,0,False,component ablation of existing rules; not separately trained research algorithms
+02_Normal_Validation_Training_Prefix,Timing only,0,False,component ablation of existing rules; not separately trained research algorithms
+02_Normal_Validation_Training_Prefix,Counter only,0,False,component ablation of existing rules; not separately trained research algorithms
+02_Normal_Validation_Training_Prefix,Payload range only,0,False,component ablation of existing rules; not separately trained research algorithms
+02_Normal_Validation_Training_Prefix,Combined timing + counter + payload,0,False,component ablation of existing rules; not separately trained research algorithms
+03_Normal_Short_Training_Prefix,Timing only,0,False,component ablation of existing rules; not separately trained research algorithms
+03_Normal_Short_Training_Prefix,Counter only,0,False,component ablation of existing rules; not separately trained research algorithms
+03_Normal_Short_Training_Prefix,Payload range only,0,False,component ablation of existing rules; not separately trained research algorithms
+03_Normal_Short_Training_Prefix,Combined timing + counter + payload,0,False,component ablation of existing rules; not separately trained research algorithms
+04_Normal_Long_Log_With_Observation_Gaps,Timing only,0,False,component ablation of existing rules; not separately trained research algorithms
+04_Normal_Long_Log_With_Observation_Gaps,Counter only,0,False,component ablation of existing rules; not separately trained research algorithms
+04_Normal_Long_Log_With_Observation_Gaps,Payload range only,0,False,component ablation of existing rules; not separately trained research algorithms
+04_Normal_Long_Log_With_Observation_Gaps,Combined timing + counter + payload,0,False,component ablation of existing rules; not separately trained research algorithms

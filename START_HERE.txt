@@ -1,0 +1,44 @@
+DUPLICATE CLEANUP - 23 OCTOBER 2026
+=====================================
+Consolidated 1,225 duplicate file copies (about 1.06 GB) and removed 134 empty folders.
+The organised videos, screenshots and logs are in Evidence/.
+Required tool and index paths are retained as relative references to one stored copy.
+Cleanup map and integrity checks: Results/Project_Cleanup/.
+For a standalone export, copy the reference targets as ordinary files.
+
+COMPLETE PROJECT REPORT - 23 OCTOBER 2026
+========================================
+output/pdf/ECU_Fingerprinting_Complete_Project_Report.pdf
+Also available in Evidence/04_Analysis_and_Report/00_Complete_Project_Report.pdf.
+Report QA and source/figure/section manifests: Results/Complete_Project_Report/.
+
+PRESENTATION EVIDENCE COLLECTION - 22 OCTOBER 2026
+================================================
+All collected presentation evidence: Evidence/
+Open Evidence/00_Evidence_Index.html for the clickable media index.
+Use Evidence/06_PPT_Plan/PPT_Storyline.txt for the suggested 12-slide structure.
+Latest originals and earlier evidence are preserved; actual BLFs deduplicated.
+Latest recordings show the panel, but its native .xvp and new BLFs were not supplied.
+
+CURRENT PANEL DEMONSTRATION - 20 OCTOBER 2026
+============================================
+New separate-node panel package: CANoe_Panel_Demo/
+Transfer archive: CANoe_Panel_Demo.zip
+Begin with CANoe_Panel_Demo/START_HERE.txt and 02_Panel/Panel_Setup.txt.
+Four ECU programs, monitor and bindings are prepared. Native .xvp creation,
+CANoe compilation and new captures still require the Windows PC.
+Software verification: 32 cases passed; 537,042 recorded normal frames accepted.
+The existing PDF below documents the earlier demonstrations, not this new panel.
+
+LATEST REVIEW - 20 OCTOBER 2026
+==============================
+The returned folder is Updated file/SEND_TO_OTHER_PC.
+Single and multi-fault CANoe demonstrations are confirmed in the BLFs/videos.
+The returned normal log is only 41.63 s and exactly matches the training prefix;
+the fresh 150-second varied normal holdout remains required.
+
+Project PDF: output/pdf/ECU_Fingerprinting_Project_Report.pdf
+Measured outputs: Results/Final_Validation/
+Presentation walkthrough: PDF pages 14-15; full CAPL source: pages 18-35.
+Original uploaded recordings, code and configurations are preserved.
+

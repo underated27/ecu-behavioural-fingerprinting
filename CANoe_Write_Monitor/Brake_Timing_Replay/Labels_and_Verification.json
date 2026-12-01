@@ -1,0 +1,48 @@
+{
+  "provenance": "SYNTHETIC SOFTWARE TEST; NOT CAPTURED IN CANoe",
+  "case": "brake_period_20ms",
+  "seed": 101,
+  "duration_nominal_s": 125,
+  "fault_window_nominal_s": [
+    40,
+    50
+  ],
+  "nominal_period_ms": 10,
+  "fault_period_ms": 20,
+  "CAN_ID": "0x120",
+  "ECU": "BrakeECU",
+  "normal_profile": {
+    "dwell_100ms_ticks": 50,
+    "rpm_high": 2500,
+    "speed_high": 50
+  },
+  "counter_policy": "increments per transmitted frame; normal modulo-256 wrap",
+  "frame_count": 27000,
+  "sha256": "bd9db65d946bed47d1dd85bac793f8059ab3f7c30be3bfd1c08d2e2f84e3cba2",
+  "CANoe_open_or_replay_performed": false,
+  "injection_announcement": "Live CAPL source only; replay observer does not invent an injection command.",
+  "wire_arbitration_modeled": false,
+  "offline_score": {
+    "passed": true,
+    "objectives": [
+      {
+        "kind": "period_deviation",
+        "can_id": "0x120",
+        "signal": null,
+        "found": true,
+        "first_observation_s": 40.020492,
+        "modeled_trace_response_ms": 20.49199999999729,
+        "acceptance_limit_ms": 50.0,
+        "within_predeclared_limit": true,
+        "flagged_observations": 500
+      }
+    ],
+    "unexpected_alert_observations": 0,
+    "unexpected_examples": [],
+    "response_matching_window_s": [
+      40.0,
+      50.06
+    ],
+    "latency_scope": "Modeled injection-to-observation timestamp delay in a generated trace, NOT CPU/online/hardware latency"
+  }
+}

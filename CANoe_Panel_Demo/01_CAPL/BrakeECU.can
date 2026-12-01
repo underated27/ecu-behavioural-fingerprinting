@@ -1,0 +1,201 @@
+/*@!Encoding:1252*/
+// Four-node panel demo. Import ECUDemo system variables before compiling.
+// Original normal driving scenario retained. One transmitter per CAN ID.
+// CANoe compilation and panel wiring must be validated on the Windows PC.
+variables
+{
+  msTimer brakeTimer;
+  msTimer scenarioTimer;
+
+  message 0x120 brakeMsg;
+
+  int vehicleSpeed = 0;
+  int brakeApplied = 0;
+  int counter = 0;
+  int jumpPhase = 0;
+
+  int scenario = 0;
+  int scenarioCount = 0;
+  int targetSpeed = 0;
+}
+
+on start
+{
+  // Reset this ECU's controls at each measurement start.
+  @sysvar::ECUDemo::Brake_Timing = 0;
+  @sysvar::ECUDemo::Brake_Freeze = 0;
+  @sysvar::ECUDemo::Brake_CounterJump = 0;
+  @sysvar::ECUDemo::Brake_SpeedHigh = 0;
+  @sysvar::ECUDemo::Brake_SpeedJump = 0;
+  @sysvar::ECUDemo::Brake_Silence = 0;
+  @sysvar::ECUDemo::Brake_DLC = 0;
+
+  vehicleSpeed = 0;
+  brakeApplied = 0;
+  counter = 0;
+
+  scenario = 0;
+  scenarioCount = 0;
+  targetSpeed = 0;
+
+  brakeMsg.dlc = 8;
+
+  write("Brake ECU Started");
+
+  setTimer(brakeTimer, 10);
+  setTimer(scenarioTimer, 100);
+}
+
+on timer brakeTimer
+{
+  long observedValue;
+  long nextPeriod;
+
+  nextPeriod = 10;
+  if (@sysvar::ECUDemo::Brake_Timing) nextPeriod = 20;
+  if (@sysvar::ECUDemo::Brake_Silence)
+  {
+    setTimer(brakeTimer, nextPeriod);
+    return;
+  }
+  observedValue = vehicleSpeed;
+  if (@sysvar::ECUDemo::Brake_SpeedJump)
+  {
+    jumpPhase = !jumpPhase;
+    observedValue = 5;
+    if (jumpPhase) observedValue = 45;
+  }
+  if (@sysvar::ECUDemo::Brake_SpeedHigh) observedValue = 200;
+  brakeMsg.dlc = 8;
+  if (@sysvar::ECUDemo::Brake_DLC) brakeMsg.dlc = 4;
+
+  brakeMsg.byte(0) = brakeApplied;
+
+  brakeMsg.byte(1) = observedValue & 0xFF;
+  brakeMsg.byte(2) = (observedValue >> 8) & 0xFF;
+
+  brakeMsg.byte(3) = 0;
+  brakeMsg.byte(4) = counter;
+
+  brakeMsg.byte(5) = 0;
+  brakeMsg.byte(6) = 0;
+  brakeMsg.byte(7) = 0;
+
+  output(brakeMsg);
+
+  // Freeze wins over step +5 if both controls are enabled.
+  if (!@sysvar::ECUDemo::Brake_Freeze)
+  {
+    if (@sysvar::ECUDemo::Brake_CounterJump) counter = (counter + 5) % 256;
+    else counter = (counter + 1) % 256;
+  }
+
+  setTimer(brakeTimer, nextPeriod);
+}
+
+on timer scenarioTimer
+{
+  scenarioCount++;
+
+  if (scenarioCount >= 50)
+  {
+    scenarioCount = 0;
+    scenario = (scenario + 1) % 5;
+
+    write("Brake Scenario: %d", scenario);
+  }
+
+  switch (scenario)
+  {
+    case 0:
+      targetSpeed = 0;
+      brakeApplied = 0;
+      break;
+
+    case 1:
+      targetSpeed = 50;
+      brakeApplied = 0;
+      break;
+
+    case 2:
+      targetSpeed = 50;
+      brakeApplied = 0;
+      break;
+
+    case 3:
+      targetSpeed = 0;
+      brakeApplied = 1;
+      break;
+
+    case 4:
+      targetSpeed = 0;
+      brakeApplied = 1;
+      break;
+  }
+
+  if (vehicleSpeed < targetSpeed)
+  {
+    vehicleSpeed += 2;
+
+    if (vehicleSpeed > targetSpeed)
+      vehicleSpeed = targetSpeed;
+  }
+  else if (vehicleSpeed > targetSpeed)
+  {
+    vehicleSpeed -= 2;
+
+    if (vehicleSpeed < targetSpeed)
+      vehicleSpeed = targetSpeed;
+  }
+
+  setTimer(scenarioTimer, 100);
+}
+
+// These are injection announcements, not detector decisions.
+on sysvar ECUDemo::Brake_Timing
+{
+  write("[INJECTION CONTROL] BrakeECU: 20 ms period = %d", @sysvar::ECUDemo::Brake_Timing);
+}
+
+on sysvar ECUDemo::Brake_Freeze
+{
+  write("[INJECTION CONTROL] BrakeECU: Freeze counter = %d", @sysvar::ECUDemo::Brake_Freeze);
+}
+
+on sysvar ECUDemo::Brake_CounterJump
+{
+  write("[INJECTION CONTROL] BrakeECU: Counter step +5 = %d", @sysvar::ECUDemo::Brake_CounterJump);
+}
+
+on sysvar ECUDemo::Brake_SpeedHigh
+{
+  write("[INJECTION CONTROL] BrakeECU: Speed 200 km/h = %d", @sysvar::ECUDemo::Brake_SpeedHigh);
+}
+
+on sysvar ECUDemo::Brake_SpeedJump
+{
+  write("[INJECTION CONTROL] BrakeECU: Speed jumps inside range = %d", @sysvar::ECUDemo::Brake_SpeedJump);
+}
+
+on sysvar ECUDemo::Brake_Silence
+{
+  write("[INJECTION CONTROL] BrakeECU: Stop messages = %d", @sysvar::ECUDemo::Brake_Silence);
+}
+
+on sysvar ECUDemo::Brake_DLC
+{
+  write("[INJECTION CONTROL] BrakeECU: Wrong message length = %d", @sysvar::ECUDemo::Brake_DLC);
+}
+
+on sysvar ECUDemo::ClearFaults
+{
+  if (!@sysvar::ECUDemo::ClearFaults) return;
+  @sysvar::ECUDemo::Brake_Timing = 0;
+  @sysvar::ECUDemo::Brake_Freeze = 0;
+  @sysvar::ECUDemo::Brake_CounterJump = 0;
+  @sysvar::ECUDemo::Brake_SpeedHigh = 0;
+  @sysvar::ECUDemo::Brake_SpeedJump = 0;
+  @sysvar::ECUDemo::Brake_Silence = 0;
+  @sysvar::ECUDemo::Brake_DLC = 0;
+  write("[INJECTION CONTROL] BrakeECU faults cleared; monitor will confirm recovery from traffic.");
+}

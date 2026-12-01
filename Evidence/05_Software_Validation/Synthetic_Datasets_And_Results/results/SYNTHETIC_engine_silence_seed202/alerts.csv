@@ -1,0 +1,3 @@
+kind,severity,channel,can_id,signal,first_s,last_s,occurrences,examples
+stream_timeout,anomaly,1,0x100,,40.020502,40.020502,1,"[{""elapsed_ms"":30.258,""threshold_ms"":30.0}]"
+period_deviation,anomaly,1,0x100,,42.000251,42.000251,1,"[{""observed_ms"":2010.007,""expected_ms"":10.0}]"

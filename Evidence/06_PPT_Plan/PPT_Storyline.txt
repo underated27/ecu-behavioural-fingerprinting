@@ -1,0 +1,88 @@
+SUGGESTED 12-SLIDE PRESENTATION
+All paths below are relative to the Evidence folder.
+
+01. PROJECT AIM
+Detect deviations from simulated ECU message fingerprints and identify the expected ECU associated with the CAN ID.
+Use:
+  01_Latest_Panel_Demo/Screenshots/02_Four_ECUs_With_Separate_Monitor.jpeg
+Presenter note: Explain behavioural monitoring; do not claim physical sender authentication.
+
+02. FOUR ECU NETWORK AND CAN MESSAGES
+Engine 0x100, Brake 0x120 at 10 ms; Body 0x140, Dashboard 0x200 at 100 ms.
+Use:
+  01_Latest_Panel_Demo/Screenshots/02_Four_ECUs_With_Separate_Monitor.jpeg
+  01_Latest_Panel_Demo/Screenshots/04_Four_CAN_IDs_Decoded_Trace.jpeg
+Presenter note: Four transmitting ECUs plus a separate receiving monitor.
+
+03. NORMAL DRIVING AND BASELINE
+RPM and speed change; counters advance and wrap; normal timing and decoded signals are established.
+Use:
+  01_Latest_Panel_Demo/Screenshots/01_Original_Four_ECUs_Normal_Driving.jpeg
+  04_Analysis_and_Report/Initial_Results/ECU_Fingerprint_Summary.csv
+Presenter note: DBC representable range and learned simulation baseline are different.
+
+04. HOW THE MONITOR WORKS
+Received frames -> timing, counter, range, step, missing-stream and payload checks -> Write alert and recovery.
+Use:
+  01_Latest_Panel_Demo/Project_Files/CAPL/Monitor.can
+  05_Software_Validation/Panel_Host_Checks/Detection_Policy.json
+Presenter note: Range, temperature, step and reserved-bit policies describe this specific simulation.
+
+05. PANEL CONTROLLED FAULT INJECTION
+Panel input changes the original ECU transmitter. The observer makes its decision from received traffic.
+Use:
+  01_Latest_Panel_Demo/Screenshots/03_Fault_Injection_Panel_Controls.jpeg
+Presenter note: The fault button itself is not evidence that the monitor detected a fault.
+
+06. NORMAL SYSTEM BEFORE INJECTION
+Show four NORMAL states with the Trace and panel visible.
+Use:
+  01_Latest_Panel_Demo/Selected_Video_Frames/01_All_Four_ECUs_Normal.png
+  01_Latest_Panel_Demo/Videos/02_Normal_Trace_And_Panel_Short_View.mp4
+Presenter note: Short visible normal behaviour is not an independent varied normal holdout.
+
+07. ENGINE COUNTER ANOMALY AND ECU IDENTIFICATION
+A repeated counter triggers COUNTER_REPEAT; EngineECU is identified while other ECUs remain normal.
+Use:
+  01_Latest_Panel_Demo/Screenshots/05_Engine_Frozen_Counter_Write_Alert.jpeg
+  01_Latest_Panel_Demo/Screenshots/07_Engine_Anomaly_Other_ECUs_Normal.jpeg
+  01_Latest_Panel_Demo/Selected_Video_Frames/09_Frozen_Counter_Alert_With_Four_Nodes.png
+Presenter note: Alternative screenshots can belong to different activations. Keep their displayed timestamps intact.
+
+08. BEYOND TIMING: HIGH RPM AND SUDDEN JUMPS
+Demonstrate RPM 7000 outside the baseline, then large jumps that remain inside the allowed RPM range.
+Use:
+  01_Latest_Panel_Demo/Selected_Video_Frames/02_Engine_RPM_7000_And_Anomaly.png
+  01_Latest_Panel_Demo/Selected_Video_Frames/03_In_Range_RPM_Jumps_And_Anomaly.png
+Presenter note: RPM_STEP is a simulation-specific per-frame change rule; not a universal vehicle acceleration limit.
+
+09. IDENTIFYING FAULTS IN THE OTHER ECUS
+Body missing messages, Brake speed 200 and Dashboard reserved-bit change identify their respective streams.
+Use:
+  01_Latest_Panel_Demo/Selected_Video_Frames/04_Body_Messages_Stopped_And_Anomaly.png
+  01_Latest_Panel_Demo/Selected_Video_Frames/05_Brake_Speed_200_And_Anomaly.png
+  01_Latest_Panel_Demo/Selected_Video_Frames/07_Dashboard_Reserved_Bit_And_Anomaly.png
+Presenter note: WarningLamp=0 may remain valid while a reserved bit changes; do not call this an invalid Boolean signal.
+
+10. FAULT CLEARANCE AND RECOVERY
+Clear the injection and confirm recovery after three valid observations of the affected rule.
+Use:
+  01_Latest_Panel_Demo/Screenshots/08_Engine_Counter_Recovery_Write_Message.jpeg
+  01_Latest_Panel_Demo/Selected_Video_Frames/06_Brake_Speed_Range_Recovery.png
+  01_Latest_Panel_Demo/Selected_Video_Frames/10_All_Four_Normal_After_Fault_Sequence.png
+Presenter note: Do not subtract unrelated alert/recovery screenshots to compute latency.
+
+11. RECORDED TIMING VALIDATION AND MULTIPLE FAULT TYPES
+Earlier BLFs corroborate timing deviations, counter repeats, RPM anomalies and recoveries.
+Use:
+  04_Analysis_and_Report/Reviewed_CANoe_Results/Fault_Episodes_and_Recovery.csv
+  02_Earlier_CANoe_Demos/Videos/02_Engine_And_Brake_Faults_Sequential_Demo.mp4
+Presenter note: Earlier multi-fault demo is a sequence of four faults. Simultaneous live faults are not established by the reviewed panel samples.
+
+12. RESULTS, EVIDENCE LIMITS AND HARDWARE NEXT PHASE
+Separate recorded CANoe evidence from software test results; state what is complete and what still needs recording.
+Use:
+  01_Latest_Panel_Demo/Screenshots/09_Panel_Demo_End_Of_Run_Summary.jpeg
+  05_Software_Validation/Panel_Host_Checks/Logic_Check_Results.json
+  06_PPT_Plan/Evidence_Limitations.txt
+Presenter note: Do not claim universal detection, new panel BLF measurements, fresh independent normal validation or completed hardware tests.

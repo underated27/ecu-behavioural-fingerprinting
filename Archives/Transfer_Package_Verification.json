@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "folder": "SEND_TO_OTHER_PC",
+  "zip": "SEND_TO_OTHER_PC.zip",
+  "zip_sha256": "2e38d4afd57282ba7ebc3c5e45630d949e4a8978be4c95d6e99ca3a260cacd29",
+  "zip_bytes": 11530,
+  "CAPL_files": [
+    "Monitor.can",
+    "Single_Fault.can",
+    "Multi_Fault.can"
+  ],
+  "guides": [
+    "START_HERE.txt"
+  ],
+  "notes_form": "RUN_NOTES.txt",
+  "empty_evidence_folders_included": true,
+  "CRC_and_extraction_hash_checks": "passed",
+  "renamed_source_logic_unchanged": true,
+  "original_detector_and_baseline_unchanged": true,
+  "actual_CANoe_configuration_or_DBC_bundled": false,
+  "CAPL_compilation_and_CANoe_execution": "pending on other PC",
+  "run_order": [
+    "01 Single fault: 60 simulation seconds",
+    "02 Multi fault: 100 simulation seconds",
+    "03 Normal run: 150 simulation seconds"
+  ]
+}

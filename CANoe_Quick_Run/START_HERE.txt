@@ -1,0 +1,57 @@
+CANoe QUICK RUN - AUTOMATIC FOUR-FAULT DEMONSTRATION
+===================================================
+
+FAST SETUP (no code typing, panel or system variables required)
+1. Extract this entire folder on the Windows CANoe PC.
+2. Save a COPY of a working one-channel CAN configuration, or create one.
+   Select Classical CAN, CAN1, 500 kbit/s and Simulated Bus mode.
+   Disable existing ECU transmitters, replay blocks and traffic generators.
+3. In Simulation Setup, add TWO Network Nodes on CAN1:
+     TrafficSource -> Multi_Fault_Demo_Source.can
+     Observer      -> ECU_Write_Monitor.can
+   Both must be enabled, simulated and assigned to CAN1. Compile both.
+4. Open Write and Trace. Optionally add ECU_Fingerprinting.dbc to CAN1
+   for decoded signal names. The CAPL programs also work without a DBC.
+5. Start measurement and allow 100 SECONDS OF SIMULATION TIME.
+   In animated real-time simulation this is about 100 seconds of wall time.
+   Injection announcements, detection alerts and recovery appear automatically.
+   Stop after 100 seconds; save the configuration and a fresh recording.
+
+AUTOMATIC SCHEDULE (measurement time)
+  0-20 s:  normal traffic
+ 20-30 s:  Engine 0x100 period changes from 10 to 20 ms
+ 30-40 s:  normal recovery interval
+ 40-50 s:  Brake 0x120 period changes from 10 to 20 ms
+ 50-60 s:  normal recovery interval
+ 60-70 s:  Engine counter freezes while frames continue
+ 70-80 s:  normal recovery interval
+ 80-90 s:  Engine RPM becomes 7000, outside this demo's learned range
+ 90-100 s: normal recovery interval
+
+EXPECTED OBSERVATIONS
+Trace: IDs 0x100, 0x120, 0x140 and 0x200.
+Write: four NORMAL statuses before faults; four alert episodes followed by
+four recoveries. INJECTION is the source command; ANOMALY DETECTION is the
+independent observer's decision based on received frames.
+Optional: enable ASC/BLF logging for the entire measurement before starting.
+A populated Trace proves transmission; check observer event routing too.
+If Write stays WAITING while Trace is populated, confirm Observer is a separate
+CAN1 network node, not the transmitter or an unrelated analysis branch.
+If you see excess frames or counter faults, check for duplicate transmitters.
+
+MATCHED DATABASE
+Use the included DBC for this package. It matches the existing project layout:
+EngineTemp has zero offset; EngineCounter and BrakeCounter are 8-bit modulo 256.
+Do not combine it with the earlier proposed -40 C / four-bit-counter layout.
+
+VERIFICATION AND SCOPE
+The exact packaged CAPL sources passed a simplified C host scheduler check:
+21,000 modeled frames, four alert episodes, four recovery events, no unexpected
+rule violations and a comparison with the existing offline detector.
+Host_Verification.json records source SHA-256 hashes and the limitations.
+This is NOT a native CANoe compiler or runtime test. Compile and verify on the
+Windows CANoe PC. Actual arbitration, event delivery and timings can differ.
+One CAPL source represents four traffic streams; this is not four independent
+ECUs and does not demonstrate physical sender identification or the proposed
+journal contribution. The observer uses the existing fixed demonstration rules.
+There is no native .cfg or .xvp in this minimal package.

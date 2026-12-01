@@ -1,0 +1,431 @@
+/*@!Encoding:1252*/
+// ECU Fingerprinting Write-window observer. Panel demonstration revision 20 October 2026.
+// Install as a separate CAPL network node on simulated CAN1.
+// No DBC required. Do not paste into the transmitting Engine/Brake programs.
+// Banner presentation layout; injection announcements belong to the traffic source.
+// CAPL compile/run in your CANoe version is still required.
+// this.time/timeNow use 10-us units: intended for short demos (< 11 hours).
+includes
+{
+}
+
+variables
+{
+  msTimer statusTimer;
+  long gIds[4] = {0x100, 0x120, 0x140, 0x200};
+  char gNames[4][20] = {"EngineECU", "BrakeECU", "BodyECU", "DashboardECU"};
+  char gRules[11][24] = {"PERIOD", "COUNTER_REPEAT", "COUNTER_SEQUENCE", "DLC_OR_RTR", "RPM_RANGE", "TEMP_RANGE", "SPEED_RANGE", "MISSING_STREAM", "RPM_STEP", "SPEED_STEP", "RESERVED_BITS"};
+  double gPeriods[4] = {10.0, 10.0, 100.0, 100.0};
+  long gSeen[4];
+  long gTimeValid[4];
+  long gCounterValid[4];
+  long gPreviousCounter[4];
+  long gActive[4][11];
+  long gGood[4][11];
+  dword gFrames[4];
+  dword gViolations[4][11];
+  dword gEpisodes[4][11];
+  double gLastMs[4];
+  double gAnchorMs[4];
+  double gLastAnyMs;
+  long gAnySeen;
+  dword gGapCount;
+  long gPayloadValid[4];
+  long gPreviousValue[4];
+  long gRPM;
+  long gSpeed;
+}
+
+// Project-specific live demonstration, not a port of every offline detector rule.
+// All time arguments are measurement-relative milliseconds.
+void resetMonitor()
+{
+  long i;
+  long r;
+  gAnySeen = 0;
+  gLastAnyMs = 0.0;
+  gGapCount = 0;
+  gRPM = 0;
+  gSpeed = 0;
+  for (i = 0; i < 4; i++)
+  {
+    gSeen[i] = 0;
+    gPayloadValid[i] = 0;
+    gPreviousValue[i] = 0;
+    gTimeValid[i] = 0;
+    gCounterValid[i] = 0;
+    gPreviousCounter[i] = 0;
+    gFrames[i] = 0;
+    gLastMs[i] = 0.0;
+    gAnchorMs[i] = 0.0;
+    for (r = 0; r < 11; r++)
+    {
+      gActive[i][r] = 0;
+      gGood[i][r] = 0;
+      gViolations[i][r] = 0;
+      gEpisodes[i][r] = 0;
+    }
+  }
+}
+
+// 0=WAITING, 1=NORMAL, 2=ANOMALY, 3=STALE, 4=OBSERVING.
+void publishStatus(long i, double nowMs)
+{
+  long r;
+  long state;
+  long faults;
+  faults = 0;
+  for (r = 0; r < 11; r++) faults += gActive[i][r];
+  state = 1;
+  if (gFrames[i] < 2) state = 4;
+  if (nowMs - gLastMs[i] > 3.0 * gPeriods[i]) state = 3;
+  if (!gSeen[i]) state = 0;
+  if (faults) state = 2;
+  if (i == 0) @sysvar::ECUDemo::Engine_Status = state;
+  if (i == 1) @sysvar::ECUDemo::Brake_Status = state;
+  if (i == 2) @sysvar::ECUDemo::Body_Status = state;
+  if (i == 3) @sysvar::ECUDemo::Dashboard_Status = state;
+}
+
+void printAlert(long i, long r, double value, double low, double high, double nowMs)
+{
+  write("==========================================");
+  write("          ANOMALY DETECTION");
+  write("==========================================");
+  write("");
+  write("ALERT: ANOMALY DETECTED");
+  write("");
+  write("CAN ID          : 0x%X", gIds[i]);
+  write("Associated ECU  : %s", gNames[i]);
+  write("Rule Code       : %s", gRules[r]);
+  write("Detection Time  : %.3f s", nowMs / 1000.0);
+  write("");
+  if (r == 0)
+  {
+    write("Expected Period : %.3f ms", gPeriods[i]);
+    write("Observed Period : %.3f ms", value);
+    write("Allowed Period  : %.3f..%.3f ms", low, high);
+    write("Fault Type      : TIMING ANOMALY");
+  }
+  else if (r == 1)
+  {
+    write("Expected Step   : 1 modulo 256");
+    write("Observed Step   : %.0f", value);
+    write("Fault Type      : FROZEN COUNTER");
+  }
+  else if (r == 2)
+  {
+    write("Expected Step   : 1 modulo 256");
+    write("Observed Step   : %.0f", value);
+    write("Fault Type      : COUNTER SEQUENCE ANOMALY");
+  }
+  else if (r == 7)
+  {
+    write("Observed Silence: %.3f ms", value);
+    write("Timeout Limit   : %.3f ms", high);
+    write("Fault Type      : MISSING MESSAGE STREAM");
+  }
+  else
+  {
+    write("Observed Value  : %.3f", value);
+    write("Allowed Value   : %.3f..%.3f", low, high);
+    if (r == 3) write("Fault Type      : INVALID DLC OR REMOTE FRAME");
+    else if (r == 4) write("Fault Type      : RPM RANGE ANOMALY");
+    else if (r == 5) write("Fault Type      : TEMPERATURE RANGE ANOMALY");
+    else if (r == 6) write("Fault Type      : SPEED RANGE ANOMALY");
+    else if (r == 8) write("Fault Type      : RPM STEP EXCEEDS SIMULATION BASELINE");
+    else if (r == 9) write("Fault Type      : SPEED STEP EXCEEDS SIMULATION BASELINE");
+    else if (r == 10) write("Fault Type      : RESERVED PAYLOAD BITS CHANGED");
+  }
+  write("==========================================");
+  write("");
+}
+
+void printRecovery(long i, long r, double nowMs)
+{
+  write("==========================================");
+  write("                 RECOVERY");
+  write("==========================================");
+  write("RECOVERED: RULE BACK WITHIN BASELINE");
+  write("CAN ID          : 0x%X", gIds[i]);
+  write("Associated ECU  : %s", gNames[i]);
+  write("Rule Code       : %s", gRules[r]);
+  write("Recovery Time   : %.3f s", nowMs / 1000.0);
+  write("Confirmation    : 3 consecutive valid observations");
+  write("==========================================");
+  write("");
+}
+
+void updateRule(long i, long r, long bad, double value, double low, double high, double nowMs)
+{
+  if (bad)
+  {
+    gGood[i][r] = 0;
+    gViolations[i][r]++;
+    if (!gActive[i][r])
+    {
+      gActive[i][r] = 1;
+      gEpisodes[i][r]++;
+      printAlert(i, r, value, low, high, nowMs);
+      publishStatus(i, nowMs);
+    }
+  }
+  else if (gActive[i][r])
+  {
+    gGood[i][r]++;
+    if (gGood[i][r] >= 3)
+    {
+      gActive[i][r] = 0;
+      gGood[i][r] = 0;
+      printRecovery(i, r, nowMs);
+      publishStatus(i, nowMs);
+    }
+  }
+}
+
+void observeFrame(long i, double nowMs, long dlc, long remote,
+                  long b0, long b1, long b2, long b3, long b4)
+{
+  long j;
+  long counterStep;
+  long rpm;
+  long speed;
+  long step;
+  long oldPayloadValid;
+  double anchor;
+  double dt;
+  double elapsed;
+
+  if (!gAnySeen)
+  {
+    for (j = 0; j < 4; j++) gAnchorMs[j] = nowMs;
+    gAnySeen = 1;
+  }
+  else if (nowMs < gLastAnyMs || nowMs - gLastAnyMs > 1000.0)
+  {
+    gGapCount++;
+    write("[%.3f s] [COVERAGE] Discontinuous observation timeline; timing/counter comparisons restarted. Cause unknown.", nowMs / 1000.0);
+    for (j = 0; j < 4; j++)
+    {
+      gTimeValid[j] = 0;
+      gCounterValid[j] = 0;
+      gPayloadValid[j] = 0;
+      gAnchorMs[j] = nowMs;
+    }
+  }
+  gLastAnyMs = nowMs;
+
+  // Attribute missing-stream evidence only while other expected messages arrive.
+  // Whole-bus silence alone does not establish a fault in a particular ECU.
+  for (j = 0; j < 4; j++)
+  {
+    if (j != i)
+    {
+      anchor = gAnchorMs[j];
+      if (gTimeValid[j]) anchor = gLastMs[j];
+      elapsed = nowMs - anchor;
+      if (elapsed > 3.0 * gPeriods[j])
+        updateRule(j, 7, 1, elapsed, 0.0, 3.0 * gPeriods[j], nowMs);
+    }
+  }
+
+  gFrames[i]++;
+  if (!gSeen[i])
+    write("[%.3f s] [SEEN] %s ID=0x%X; observing baseline rules", nowMs / 1000.0, gNames[i], gIds[i]);
+  gSeen[i] = 1;
+  updateRule(i, 7, 0, 0.0, 0.0, 3.0 * gPeriods[i], nowMs);
+  dt = -1.0;
+  if (gTimeValid[i])
+  {
+    dt = nowMs - gLastMs[i];
+    updateRule(i, 0, dt < 0.95 * gPeriods[i] || dt > 1.05 * gPeriods[i],
+               dt, 0.95 * gPeriods[i], 1.05 * gPeriods[i], nowMs);
+  }
+  gLastMs[i] = nowMs;
+  gTimeValid[i] = 1;
+
+  updateRule(i, 3, dlc != 8 || remote != 0, dlc, 8.0, 8.0, nowMs);
+  if (dlc != 8 || remote != 0)
+  {
+    gCounterValid[i] = 0;
+    gPayloadValid[i] = 0;
+    return;
+  }
+  if (i == 0)
+  {
+    rpm = b0 + 256 * b1;
+    gRPM = rpm;
+    oldPayloadValid = gPayloadValid[i];
+    gPayloadValid[i] = rpm >= 900 && rpm <= 2500;
+    if (oldPayloadValid && gPayloadValid[i] && dt > 0.0 && dt <= 10.5)
+    {
+      step = rpm - gPreviousValue[i];
+      if (step < 0) step = -step;
+      updateRule(i, 8, step > 50, step, 0.0, 50.0, nowMs);
+    }
+    gPreviousValue[i] = rpm;
+    updateRule(i, 4, rpm < 900 || rpm > 2500, rpm, 900.0, 2500.0, nowMs);
+    updateRule(i, 5, b3 != 85, b3, 85.0, 85.0, nowMs);
+  }
+  if (i == 1)
+  {
+    speed = b1 + 256 * b2;
+    gSpeed = speed;
+    oldPayloadValid = gPayloadValid[i];
+    gPayloadValid[i] = speed >= 0 && speed <= 50;
+    if (oldPayloadValid && gPayloadValid[i] && dt > 0.0 && dt <= 10.5)
+    {
+      step = speed - gPreviousValue[i];
+      if (step < 0) step = -step;
+      updateRule(i, 9, step > 2, step, 0.0, 2.0, nowMs);
+    }
+    gPreviousValue[i] = speed;
+    updateRule(i, 6, speed < 0 || speed > 50, speed, 0.0, 50.0, nowMs);
+  }
+  // The DBC uses only bit 0 in Body/Dashboard byte 0. This simulation
+  // requires the other seven bits in that byte to remain zero.
+  if (i >= 2)
+    updateRule(i, 10, (b0 & 254) != 0, b0 & 254, 0.0, 0.0, nowMs);
+  if (i < 2)
+  {
+    if (gCounterValid[i])
+    {
+      counterStep = (b4 - gPreviousCounter[i] + 256) % 256;
+      updateRule(i, 1, counterStep == 0, counterStep, 1.0, 1.0, nowMs);
+      updateRule(i, 2, counterStep != 0 && counterStep != 1, counterStep, 1.0, 1.0, nowMs);
+    }
+    gPreviousCounter[i] = b4;
+    gCounterValid[i] = 1;
+  }
+  publishStatus(i, nowMs);
+}
+
+void printStatus(double nowMs)
+{
+  long i;
+  long r;
+  long faults;
+  write("ECU STATUS");
+  write("Snapshot Time   : %.3f s", nowMs / 1000.0);
+  write("");
+  for (i = 0; i < 4; i++)
+  {
+    faults = 0;
+    for (r = 0; r < 11; r++) faults += gActive[i][r];
+    if (faults)
+      write("%-16s ANOMALY", gNames[i]);
+    else if (!gSeen[i])
+      write("%-16s WAITING", gNames[i]);
+    else if (nowMs - gLastMs[i] > 3.0 * gPeriods[i])
+      write("%-16s STALE", gNames[i]);
+    else if (gFrames[i] < 2)
+      write("%-16s OBSERVING", gNames[i]);
+    else
+      write("%-16s NORMAL", gNames[i]);
+    publishStatus(i, nowMs);
+  }
+  write("");
+  if (!gAnySeen)
+    write("Waiting for expected CAN1 traffic; NORMAL has not been established.");
+  else if (nowMs - gLastAnyMs > 300.0)
+    write("[COVERAGE] NO_TRAFFIC: last values are stale; replay may have ended. Cause unknown.");
+  else
+    write("Last RPM=%d rpm, Speed=%d km/h; NORMAL refers only to the checked baseline rules.", gRPM, gSpeed);
+  write("==========================================");
+  write("");
+}
+
+void printSummary(double nowMs)
+{
+  long i;
+  long r;
+  write("[SUMMARY] ECU behavioral monitor stopped at %.3f s; coverage discontinuities=%u", nowMs / 1000.0, gGapCount);
+  printStatus(nowMs);
+  for (i = 0; i < 4; i++)
+    for (r = 0; r < 11; r++)
+      if (gViolations[i][r] > 0)
+        write("[SUMMARY] %s %s violating_observations=%u alert_episodes=%u active_at_stop=%d",
+              gNames[i], gRules[r], gViolations[i][r], gEpisodes[i][r], gActive[i][r]);
+  write("[SUMMARY] Checked CAN1 standard Classical CAN expected IDs only. Counts are rule observations, not independent faults or authentication evidence.");
+}
+
+on start
+{
+  resetMonitor();
+  @sysvar::ECUDemo::Engine_Status = 0;
+  @sysvar::ECUDemo::Brake_Status = 0;
+  @sysvar::ECUDemo::Body_Status = 0;
+  @sysvar::ECUDemo::Dashboard_Status = 0;
+  write("==========================================");
+  write("       ECU BEHAVIOR FINGERPRINTING");
+  write("==========================================");
+  write("");
+  write("[START] CAN1 receive-only behavioral observer");
+  write("[POLICY] Period tolerance 5 percent; counters +1 modulo 256; expected DLC 8");
+  write("[POLICY] RPM 900..2500, temperature 85, speed 0..50; recovery after 3 valid observations");
+  write("[HELP] Status every 5 seconds; press s for status. Values and alerts come from observed traffic.");
+  write("[POLICY] Valid consecutive in-range frames: RPM step <=50, speed step <=2. Simulation-specific, not physical limits.");
+  setTimer(statusTimer, 500);
+}
+
+on timer statusTimer
+{
+  printStatus(timeNow() / 100.0);
+  setTimer(statusTimer, 5000);
+}
+
+on key 's'
+{
+  printStatus(timeNow() / 100.0);
+}
+
+on stopMeasurement
+{
+  printSummary(timeNow() / 100.0);
+}
+
+on message CAN1.0x100
+{
+  if (this.dir != rx) return;
+  if (this.dlc != 8 || this.rtr != 0)
+    observeFrame(0, this.time / 100.0, this.dlc, this.rtr, 0, 0, 0, 0, 0);
+  else
+    observeFrame(0, this.time / 100.0, this.dlc, this.rtr,
+                 this.byte(0), this.byte(1), this.byte(2), this.byte(3), this.byte(4));
+}
+
+on message CAN1.0x120
+{
+  if (this.dir != rx) return;
+  if (this.dlc != 8 || this.rtr != 0)
+    observeFrame(1, this.time / 100.0, this.dlc, this.rtr, 0, 0, 0, 0, 0);
+  else
+    observeFrame(1, this.time / 100.0, this.dlc, this.rtr,
+                 this.byte(0), this.byte(1), this.byte(2), this.byte(3), this.byte(4));
+}
+
+on message CAN1.0x140
+{
+  if (this.dir != rx) return;
+  if (this.dlc != 8 || this.rtr != 0)
+    observeFrame(2, this.time / 100.0, this.dlc, this.rtr, 0, 0, 0, 0, 0);
+  else
+    observeFrame(2, this.time / 100.0, this.dlc, this.rtr,
+                 this.byte(0), this.byte(1), this.byte(2), this.byte(3), this.byte(4));
+}
+
+on message CAN1.0x200
+{
+  if (this.dir != rx) return;
+  if (this.dlc != 8 || this.rtr != 0)
+    observeFrame(3, this.time / 100.0, this.dlc, this.rtr, 0, 0, 0, 0, 0);
+  else
+    observeFrame(3, this.time / 100.0, this.dlc, this.rtr,
+                 this.byte(0), this.byte(1), this.byte(2), this.byte(3), this.byte(4));
+}
+
+
+on sysvar ECUDemo::ShowStatus
+{
+  if (@sysvar::ECUDemo::ShowStatus) printStatus(timeNow() / 100.0);
+}

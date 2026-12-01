@@ -1,0 +1,14 @@
+# Local generated output
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+~$*
+run-results/
+.coverage
+.pytest_cache/
+# Keep archived source evidence and measured Results tracked.

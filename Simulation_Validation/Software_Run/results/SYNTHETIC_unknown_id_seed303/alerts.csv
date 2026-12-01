@@ -1,0 +1,2 @@
+kind,severity,channel,can_id,signal,first_s,last_s,occurrences,examples
+unknown_can_id,anomaly,1,0x555,,40.00125,49.90125,100,"[{""channel"":1,""extended"":false,""direction"":""Tx""},{""channel"":1,""extended"":false,""direction"":""Tx""},{""channel"":1,""extended"":false,""direction"":""Tx""},{""channel"":1,""extended"":false,""direction"":""Tx""},{""channel"":1,""extended"":false,""direction"":""Tx""}]"

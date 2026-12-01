@@ -1,0 +1,210 @@
+{
+  "source": "Evidence/03_CAN_Logs/Localization_v2/Localization.blf",
+  "source_sha256": "ac3803eb3eff63889e510008ff9fb4dc630ab8e3f13b0bdbdde974f9767ca132",
+  "study_window_s": [
+    0,
+    80
+  ],
+  "frames_in_study_window": 8298,
+  "evaluation_transition_guard_s": 0.5,
+  "synthetic_faults_added": false,
+  "long_capture_not_counted_as_another_trial": true,
+  "unit_check_cases_not_in_recorded_metrics": 6,
+  "unmodified_dependency_evaluator_sha256": "b1c33e9b89f22f4358e33b8279d11807a03432f61f6d16998246b1b1447427c9",
+  "declared_injection_plan_sha256": "f9bf69cc7131afc7c2815d90d681334d93dd1cc679c16fe744cc6dcf83eda2db",
+  "metrics": [
+    {
+      "method": "Independent checks + owner mapping",
+      "single_origin_exact_matches": 1,
+      "single_origin_cases": 2,
+      "downstream_overattribution_cases": 1,
+      "upstream_propagation_cases": 1,
+      "complete_data_cases_with_attribution": 3,
+      "complete_data_cases": 3,
+      "exact_matches_on_complete_data_cases": 2,
+      "correct_when_attribution_returned": 2,
+      "all_scripted_conditions_with_attribution": 3,
+      "all_scripted_conditions": 4,
+      "normal_scored_dashboard_snapshots": 475,
+      "normal_snapshots_with_attribution": 0,
+      "normal_snapshots_unresolved": 0,
+      "scope": "Descriptive counts from one shared scripted test; no general accuracy/FPR estimate or independent-trial confidence interval"
+    },
+    {
+      "method": "Upstream-first heuristic",
+      "single_origin_exact_matches": 2,
+      "single_origin_cases": 2,
+      "downstream_overattribution_cases": 0,
+      "upstream_propagation_cases": 1,
+      "complete_data_cases_with_attribution": 3,
+      "complete_data_cases": 3,
+      "exact_matches_on_complete_data_cases": 2,
+      "correct_when_attribution_returned": 2,
+      "all_scripted_conditions_with_attribution": 3,
+      "all_scripted_conditions": 4,
+      "normal_scored_dashboard_snapshots": 475,
+      "normal_snapshots_with_attribution": 0,
+      "normal_snapshots_unresolved": 0,
+      "scope": "Descriptive counts from one shared scripted test; no general accuracy/FPR estimate or independent-trial confidence interval"
+    },
+    {
+      "method": "Dependency-aware observer",
+      "single_origin_exact_matches": 2,
+      "single_origin_cases": 2,
+      "downstream_overattribution_cases": 0,
+      "upstream_propagation_cases": 1,
+      "complete_data_cases_with_attribution": 2,
+      "complete_data_cases": 3,
+      "exact_matches_on_complete_data_cases": 2,
+      "correct_when_attribution_returned": 2,
+      "all_scripted_conditions_with_attribution": 2,
+      "all_scripted_conditions": 4,
+      "normal_scored_dashboard_snapshots": 475,
+      "normal_snapshots_with_attribution": 0,
+      "normal_snapshots_unresolved": 0,
+      "scope": "Descriptive counts from one shared scripted test; no general accuracy/FPR estimate or independent-trial confidence interval"
+    }
+  ],
+  "cases": [
+    {
+      "method": "Independent checks + owner mapping",
+      "phase_start_s": 10,
+      "condition": "Brake speed 200",
+      "declared_origin_set": "Brake",
+      "stable_outcome": "ATTRIBUTION",
+      "selected_owners": "Brake+Dashboard",
+      "exact_declared_set_match": false,
+      "dashboard_snapshots": 95,
+      "incorrect_downstream_Dashboard_selection": true
+    },
+    {
+      "method": "Independent checks + owner mapping",
+      "phase_start_s": 30,
+      "condition": "Dashboard speed 200",
+      "declared_origin_set": "Dashboard",
+      "stable_outcome": "ATTRIBUTION",
+      "selected_owners": "Dashboard",
+      "exact_declared_set_match": true,
+      "dashboard_snapshots": 95,
+      "incorrect_downstream_Dashboard_selection": false
+    },
+    {
+      "method": "Independent checks + owner mapping",
+      "phase_start_s": 50,
+      "condition": "Brake speed 200 and Dashboard speed 150",
+      "declared_origin_set": "Brake+Dashboard",
+      "stable_outcome": "ATTRIBUTION",
+      "selected_owners": "Brake+Dashboard",
+      "exact_declared_set_match": true,
+      "dashboard_snapshots": 45,
+      "incorrect_downstream_Dashboard_selection": false
+    },
+    {
+      "method": "Independent checks + owner mapping",
+      "phase_start_s": 65,
+      "condition": "Brake silence",
+      "declared_origin_set": "not scored: missing-input cause unresolved",
+      "stable_outcome": "UNRESOLVED",
+      "selected_owners": "",
+      "exact_declared_set_match": null,
+      "dashboard_snapshots": 45,
+      "incorrect_downstream_Dashboard_selection": false
+    },
+    {
+      "method": "Upstream-first heuristic",
+      "phase_start_s": 10,
+      "condition": "Brake speed 200",
+      "declared_origin_set": "Brake",
+      "stable_outcome": "ATTRIBUTION",
+      "selected_owners": "Brake",
+      "exact_declared_set_match": true,
+      "dashboard_snapshots": 95,
+      "incorrect_downstream_Dashboard_selection": false
+    },
+    {
+      "method": "Upstream-first heuristic",
+      "phase_start_s": 30,
+      "condition": "Dashboard speed 200",
+      "declared_origin_set": "Dashboard",
+      "stable_outcome": "ATTRIBUTION",
+      "selected_owners": "Dashboard",
+      "exact_declared_set_match": true,
+      "dashboard_snapshots": 95,
+      "incorrect_downstream_Dashboard_selection": false
+    },
+    {
+      "method": "Upstream-first heuristic",
+      "phase_start_s": 50,
+      "condition": "Brake speed 200 and Dashboard speed 150",
+      "declared_origin_set": "Brake+Dashboard",
+      "stable_outcome": "ATTRIBUTION",
+      "selected_owners": "Brake",
+      "exact_declared_set_match": false,
+      "dashboard_snapshots": 45,
+      "incorrect_downstream_Dashboard_selection": false
+    },
+    {
+      "method": "Upstream-first heuristic",
+      "phase_start_s": 65,
+      "condition": "Brake silence",
+      "declared_origin_set": "not scored: missing-input cause unresolved",
+      "stable_outcome": "UNRESOLVED",
+      "selected_owners": "",
+      "exact_declared_set_match": null,
+      "dashboard_snapshots": 45,
+      "incorrect_downstream_Dashboard_selection": false
+    },
+    {
+      "method": "Dependency-aware observer",
+      "phase_start_s": 10,
+      "condition": "Brake speed 200",
+      "declared_origin_set": "Brake",
+      "stable_outcome": "ATTRIBUTION",
+      "selected_owners": "Brake",
+      "exact_declared_set_match": true,
+      "dashboard_snapshots": 95,
+      "incorrect_downstream_Dashboard_selection": false
+    },
+    {
+      "method": "Dependency-aware observer",
+      "phase_start_s": 30,
+      "condition": "Dashboard speed 200",
+      "declared_origin_set": "Dashboard",
+      "stable_outcome": "ATTRIBUTION",
+      "selected_owners": "Dashboard",
+      "exact_declared_set_match": true,
+      "dashboard_snapshots": 95,
+      "incorrect_downstream_Dashboard_selection": false
+    },
+    {
+      "method": "Dependency-aware observer",
+      "phase_start_s": 50,
+      "condition": "Brake speed 200 and Dashboard speed 150",
+      "declared_origin_set": "Brake+Dashboard",
+      "stable_outcome": "UNRESOLVED",
+      "selected_owners": "",
+      "exact_declared_set_match": false,
+      "dashboard_snapshots": 45,
+      "incorrect_downstream_Dashboard_selection": false
+    },
+    {
+      "method": "Dependency-aware observer",
+      "phase_start_s": 65,
+      "condition": "Brake silence",
+      "declared_origin_set": "not scored: missing-input cause unresolved",
+      "stable_outcome": "UNRESOLVED",
+      "selected_owners": "",
+      "exact_declared_set_match": null,
+      "dashboard_snapshots": 45,
+      "incorrect_downstream_Dashboard_selection": false
+    }
+  ],
+  "limitations": [
+    "Owner-mapping baselines are engineering heuristics, not reproduced published algorithms.",
+    "A flagged downstream data value is genuinely abnormal data; calling its owner an origin is the attribution error.",
+    "Known injection labels are declared by the supplied test plan, not inferred physical sender identities.",
+    "One fixed sequence does not establish generalization or statistical superiority.",
+    "Dependency-aware abstention is not counted as exact localization.",
+    "Upstream-first already matches the two single-origin cases; this is reported explicitly."
+  ]
+}

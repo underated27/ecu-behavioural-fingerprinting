@@ -1,0 +1,234 @@
+[
+  {
+    "duration_s": 155.3333,
+    "frames": [
+      {
+        "seconds": 6.213,
+        "file": "v1_01.png"
+      },
+      {
+        "seconds": 18.64,
+        "file": "v1_02.png"
+      },
+      {
+        "seconds": 31.067,
+        "file": "v1_03.png"
+      },
+      {
+        "seconds": 43.493,
+        "file": "v1_04.png"
+      },
+      {
+        "seconds": 55.92,
+        "file": "v1_05.png"
+      },
+      {
+        "seconds": 68.347,
+        "file": "v1_06.png"
+      },
+      {
+        "seconds": 80.773,
+        "file": "v1_07.png"
+      },
+      {
+        "seconds": 93.2,
+        "file": "v1_08.png"
+      },
+      {
+        "seconds": 105.627,
+        "file": "v1_09.png"
+      },
+      {
+        "seconds": 118.053,
+        "file": "v1_10.png"
+      },
+      {
+        "seconds": 130.48,
+        "file": "v1_11.png"
+      },
+      {
+        "seconds": 142.907,
+        "file": "v1_12.png"
+      }
+    ],
+    "height": 1030,
+    "video": "Multi_Fault.mp4",
+    "width": 1918,
+    "decoder": "ffmpeg software via imageio-ffmpeg 0.6.0",
+    "native_decoder_note": "AVFoundation could read metadata but failed to decode; software decoder succeeded"
+  },
+  {
+    "duration_s": 175.2,
+    "frames": [
+      {
+        "seconds": 7.008,
+        "file": "v2_01.png"
+      },
+      {
+        "seconds": 21.024,
+        "file": "v2_02.png"
+      },
+      {
+        "seconds": 35.04,
+        "file": "v2_03.png"
+      },
+      {
+        "seconds": 49.056,
+        "file": "v2_04.png"
+      },
+      {
+        "seconds": 63.072,
+        "file": "v2_05.png"
+      },
+      {
+        "seconds": 77.088,
+        "file": "v2_06.png"
+      },
+      {
+        "seconds": 91.104,
+        "file": "v2_07.png"
+      },
+      {
+        "seconds": 105.12,
+        "file": "v2_08.png"
+      },
+      {
+        "seconds": 119.136,
+        "file": "v2_09.png"
+      },
+      {
+        "seconds": 133.152,
+        "file": "v2_10.png"
+      },
+      {
+        "seconds": 147.168,
+        "file": "v2_11.png"
+      },
+      {
+        "seconds": 161.184,
+        "file": "v2_12.png"
+      }
+    ],
+    "height": 1034,
+    "video": "Screen Recording 2026-10-19 114427.mp4",
+    "width": 1920,
+    "decoder": "ffmpeg software via imageio-ffmpeg 0.6.0",
+    "native_decoder_note": "AVFoundation could read metadata but failed to decode; software decoder succeeded"
+  },
+  {
+    "duration_s": 161.26663333333335,
+    "frames": [
+      {
+        "seconds": 6.451,
+        "file": "v3_01.png"
+      },
+      {
+        "seconds": 19.352,
+        "file": "v3_02.png"
+      },
+      {
+        "seconds": 32.253,
+        "file": "v3_03.png"
+      },
+      {
+        "seconds": 45.155,
+        "file": "v3_04.png"
+      },
+      {
+        "seconds": 58.056,
+        "file": "v3_05.png"
+      },
+      {
+        "seconds": 70.957,
+        "file": "v3_06.png"
+      },
+      {
+        "seconds": 83.859,
+        "file": "v3_07.png"
+      },
+      {
+        "seconds": 96.76,
+        "file": "v3_08.png"
+      },
+      {
+        "seconds": 109.661,
+        "file": "v3_09.png"
+      },
+      {
+        "seconds": 122.563,
+        "file": "v3_10.png"
+      },
+      {
+        "seconds": 135.464,
+        "file": "v3_11.png"
+      },
+      {
+        "seconds": 148.365,
+        "file": "v3_12.png"
+      }
+    ],
+    "height": 1032,
+    "video": "Screen Recording 2026-10-19 115902.mp4",
+    "width": 1920,
+    "decoder": "ffmpeg software via imageio-ffmpeg 0.6.0",
+    "native_decoder_note": "AVFoundation could read metadata but failed to decode; software decoder succeeded"
+  },
+  {
+    "duration_s": 101.3,
+    "frames": [
+      {
+        "seconds": 4.052,
+        "file": "v4_01.png"
+      },
+      {
+        "seconds": 12.156,
+        "file": "v4_02.png"
+      },
+      {
+        "seconds": 20.26,
+        "file": "v4_03.png"
+      },
+      {
+        "seconds": 28.364,
+        "file": "v4_04.png"
+      },
+      {
+        "seconds": 36.468,
+        "file": "v4_05.png"
+      },
+      {
+        "seconds": 44.572,
+        "file": "v4_06.png"
+      },
+      {
+        "seconds": 52.676,
+        "file": "v4_07.png"
+      },
+      {
+        "seconds": 60.78,
+        "file": "v4_08.png"
+      },
+      {
+        "seconds": 68.884,
+        "file": "v4_09.png"
+      },
+      {
+        "seconds": 76.988,
+        "file": "v4_10.png"
+      },
+      {
+        "seconds": 85.092,
+        "file": "v4_11.png"
+      },
+      {
+        "seconds": 93.196,
+        "file": "v4_12.png"
+      }
+    ],
+    "height": 1030,
+    "video": "Single_Fault.mp4",
+    "width": 1920,
+    "decoder": "ffmpeg software via imageio-ffmpeg 0.6.0",
+    "native_decoder_note": "AVFoundation could read metadata but failed to decode; software decoder succeeded"
+  }
+]

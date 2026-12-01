@@ -1,0 +1,99 @@
+/*@!Encoding:1252*/
+variables
+{
+  msTimer engineTimer;
+  msTimer scenarioTimer;
+
+  message 0x100 engineMsg;
+
+  int engineRPM = 900;
+  int engineTemp = 85;
+  int counter = 0;
+
+  int scenario = 0;
+  int scenarioCount = 0;
+  int targetRPM = 900;
+}
+
+on start
+{
+  engineMsg.dlc = 8;
+
+  write("Engine ECU Started");
+
+  setTimer(engineTimer, 10);
+  setTimer(scenarioTimer, 100);
+}
+
+on timer engineTimer
+{
+  engineMsg.byte(0) = engineRPM & 0xFF;
+  engineMsg.byte(1) = (engineRPM >> 8) & 0xFF;
+
+  engineMsg.byte(2) = 0;
+  engineMsg.byte(3) = engineTemp;
+  engineMsg.byte(4) = counter;
+
+  engineMsg.byte(5) = 0;
+  engineMsg.byte(6) = 0;
+  engineMsg.byte(7) = 0;
+
+  output(engineMsg);
+
+  counter = (counter + 1) % 256;
+
+  setTimer(engineTimer, 10);
+}
+
+on timer scenarioTimer
+{
+  scenarioCount++;
+
+  if (scenarioCount >= 50)
+  {
+    scenarioCount = 0;
+    scenario = (scenario + 1) % 5;
+
+    write("Engine Scenario: %d", scenario);
+  }
+
+  switch (scenario)
+  {
+    case 0:
+      targetRPM = 900;
+      break;
+
+    case 1:
+      targetRPM = 2500;
+      break;
+
+    case 2:
+      targetRPM = 2500;
+      break;
+
+    case 3:
+      targetRPM = 900;
+      break;
+
+    case 4:
+      targetRPM = 900;
+      break;
+  }
+
+  if (engineRPM < targetRPM)
+  {
+    engineRPM += 50;
+
+    if (engineRPM > targetRPM)
+      engineRPM = targetRPM;
+  }
+  else if (engineRPM > targetRPM)
+  {
+    engineRPM -= 50;
+
+    if (engineRPM < targetRPM)
+      engineRPM = targetRPM;
+  }
+
+  setTimer(scenarioTimer, 100);
+}

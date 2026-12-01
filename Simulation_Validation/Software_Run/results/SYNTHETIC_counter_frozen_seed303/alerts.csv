@@ -1,0 +1,2 @@
+kind,severity,channel,can_id,signal,first_s,last_s,occurrences,examples
+counter_repeat,anomaly,1,0x100,,40.000245,49.990236,1000,"[{""previous"":203,""current"":203,""modular_step"":0},{""previous"":203,""current"":203,""modular_step"":0},{""previous"":203,""current"":203,""modular_step"":0},{""previous"":203,""current"":203,""modular_step"":0},{""previous"":203,""current"":203,""modular_step"":0}]"

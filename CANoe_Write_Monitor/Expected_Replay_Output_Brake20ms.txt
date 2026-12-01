@@ -1,0 +1,325 @@
+HOST-LOGIC EXAMPLE FROM SYNTHETIC INPUT; NOT CAPTURED IN CANoe.
+CAPL startup lines are not exercised by this host harness.
+Actual CANoe replay timestamps may differ.
+
+[0.010 s] [SEEN] EngineECU ID=0x100; observing baseline rules
+[0.010 s] [SEEN] BrakeECU ID=0x120; observing baseline rules
+[0.101 s] [SEEN] BodyECU ID=0x140; observing baseline rules
+[0.101 s] [SEEN] DashboardECU ID=0x200; observing baseline rules
+ECU STATUS
+Snapshot Time   : 5.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 10.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 15.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 20.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 25.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 30.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 35.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 40.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+==========================================
+          ANOMALY DETECTION
+==========================================
+
+ALERT: ANOMALY DETECTED
+
+CAN ID          : 0x120
+Associated ECU  : BrakeECU
+Rule Code       : PERIOD
+Detection Time  : 40.020 s
+
+Expected Period : 10.000 ms
+Observed Period : 20.010 ms
+Allowed Period  : 9.500..10.500 ms
+Fault Type      : TIMING ANOMALY
+==========================================
+
+ECU STATUS
+Snapshot Time   : 45.000 s
+
+EngineECU        NORMAL
+BrakeECU         ANOMALY
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 50.000 s
+
+EngineECU        NORMAL
+BrakeECU         ANOMALY
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+==========================================
+                 RECOVERY
+==========================================
+RECOVERED: RULE BACK WITHIN BASELINE
+CAN ID          : 0x120
+Associated ECU  : BrakeECU
+Rule Code       : PERIOD
+Recovery Time   : 50.031 s
+Confirmation    : 3 consecutive valid observations
+==========================================
+
+ECU STATUS
+Snapshot Time   : 55.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 60.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 65.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 70.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 75.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 80.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 85.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 90.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 95.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 100.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 105.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 110.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 115.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 120.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 125.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+[SUMMARY] ECU behavioral monitor stopped at 125.001 s; coverage discontinuities=0
+ECU STATUS
+Snapshot Time   : 125.001 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+[SUMMARY] BrakeECU PERIOD violating_observations=500 alert_episodes=1 active_at_stop=0
+[SUMMARY] Checked CAN1 standard Classical CAN expected IDs only. Counts are rule observations, not independent faults or authentication evidence.

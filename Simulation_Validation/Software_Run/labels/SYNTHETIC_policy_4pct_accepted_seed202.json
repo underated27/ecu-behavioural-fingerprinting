@@ -1,0 +1,20 @@
+{
+  "provenance": "SYNTHETIC - SOFTWARE TEST, NOT MEASURED CANOE OR HARDWARE",
+  "case": "policy_4pct_accepted",
+  "seed": 202,
+  "duration_nominal_s": 125,
+  "role": "policy_boundary_control",
+  "fault_window_nominal_s": null,
+  "expected_primary_rules": [],
+  "allowed_secondary_rules": [],
+  "scenario_model_enabled": false,
+  "generator_limitations": "Timer-level synthetic data with bounded timestamp perturbation. No wire-level arbitration, clock drift, electrical errors or CANoe execution is modeled.",
+  "nominal_epoch": "2026-10-16T00:00:00Z; assigned synthetic timestamp anchor, not a capture clock",
+  "normal_profile": {
+    "dwell_100ms_ticks": 50,
+    "rpm_high": 2500,
+    "speed_high": 50
+  },
+  "blf_sha256": "70cbdcf6023a893296917950cb25439e6fa235806dfe90973bacac4394b85ae0",
+  "frame_count": 27461
+}

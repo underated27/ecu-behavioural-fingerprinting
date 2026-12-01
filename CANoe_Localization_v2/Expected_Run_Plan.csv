@@ -1,0 +1,10 @@
+start_s,end_s,injection,expected_diagnosis,interpretation
+0,10,none,NORMAL,allow startup and three consistent Dashboard observations
+10,20,Brake speed 200,BRAKE_DATA_PATH_PROBABLE_ORIGIN,Dashboard faithfully forwards abnormal input
+20,30,none,NORMAL,allow three consistent Dashboard observations for recovery
+30,40,Dashboard speed 200,DASHBOARD_OUTPUT_PROBABLE_ORIGIN,normal matched Brake input but corrupted child output
+40,50,none,NORMAL,allow recovery
+50,55,Brake speed 200 and Dashboard speed 150,MULTIPLE_OR_UNRESOLVED,conflicting evidence rather than a forced single source
+55,65,none,NORMAL,allow recovery
+65,70,Brake silence,INPUT_REFERENCE_UNRESOLVED,missing input does not prove a particular fault cause
+70,80,none,NORMAL,allow recovery then stop and save BLF

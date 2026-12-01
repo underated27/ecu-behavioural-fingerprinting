@@ -1,0 +1,355 @@
+{
+  "status": "passed",
+  "method": "Compile C-compatible functions and transformed ECU event bodies with clang; drive timers and shared panel variables in a software scheduler. Then feed recorded normal BLF to the observer.",
+  "limitations": [
+    "Not a CAPL compiler. CANoe scheduling, event routing, system-variable import and native panel bindings were not executed.",
+    "No new CANoe fault recordings have been captured. Host examples are synthetic software evidence."
+  ],
+  "CANoe_compilation_performed": false,
+  "native_panel_created": false,
+  "system_variable_count": 31,
+  "cases_passed": 32,
+  "results": [
+    {
+      "case": "original_normal_driving_150s",
+      "status": "passed",
+      "alert_rules": []
+    },
+    {
+      "case": "door_open_and_warning_lamp_are_normal",
+      "status": "passed",
+      "alert_rules": []
+    },
+    {
+      "case": "Engine_Timing",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "EngineECU",
+          "PERIOD"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Engine_Freeze",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "EngineECU",
+          "COUNTER_REPEAT"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Engine_CounterJump",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "EngineECU",
+          "COUNTER_SEQUENCE"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Engine_RPMHigh",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "EngineECU",
+          "RPM_RANGE"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Engine_RPMJump",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "EngineECU",
+          "RPM_STEP"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Engine_TempHigh",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "EngineECU",
+          "TEMP_RANGE"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Engine_Silence",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "EngineECU",
+          "MISSING_STREAM"
+        ],
+        [
+          "EngineECU",
+          "PERIOD"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Engine_DLC",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "EngineECU",
+          "DLC_OR_RTR"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Brake_Timing",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "BrakeECU",
+          "PERIOD"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Brake_Freeze",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "BrakeECU",
+          "COUNTER_REPEAT"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Brake_CounterJump",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "BrakeECU",
+          "COUNTER_SEQUENCE"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Brake_SpeedHigh",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "BrakeECU",
+          "SPEED_RANGE"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Brake_SpeedJump",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "BrakeECU",
+          "SPEED_STEP"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Brake_Silence",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "BrakeECU",
+          "MISSING_STREAM"
+        ],
+        [
+          "BrakeECU",
+          "PERIOD"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Brake_DLC",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "BrakeECU",
+          "DLC_OR_RTR"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Body_Timing",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "BodyECU",
+          "PERIOD"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Body_Silence",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "BodyECU",
+          "MISSING_STREAM"
+        ],
+        [
+          "BodyECU",
+          "PERIOD"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Body_DLC",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "BodyECU",
+          "DLC_OR_RTR"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Body_Reserved",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "BodyECU",
+          "RESERVED_BITS"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Dashboard_Timing",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "DashboardECU",
+          "PERIOD"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Dashboard_Silence",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "DashboardECU",
+          "MISSING_STREAM"
+        ],
+        [
+          "DashboardECU",
+          "PERIOD"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Dashboard_DLC",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "DashboardECU",
+          "DLC_OR_RTR"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Dashboard_Reserved",
+      "status": "passed",
+      "alert_rules": [
+        [
+          "DashboardECU",
+          "RESERVED_BITS"
+        ]
+      ],
+      "recovery_confirmed": true,
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "four_ECU_simultaneous_faults_and_clear_all",
+      "status": "passed",
+      "all_statuses_normal_after_clear": true
+    },
+    {
+      "case": "Engine_freeze_overrides_counter_jump",
+      "status": "passed"
+    },
+    {
+      "case": "Brake_freeze_overrides_counter_jump",
+      "status": "passed"
+    },
+    {
+      "case": "Engine_high_value_overrides_jump",
+      "status": "passed"
+    },
+    {
+      "case": "Brake_high_value_overrides_jump",
+      "status": "passed"
+    },
+    {
+      "case": "counter_wrap_and_shared_observation_gap",
+      "status": "passed"
+    },
+    {
+      "case": "recorded_normal_BLF_regression",
+      "status": "passed",
+      "file": "Logs/Normal_CAN_Traffic.blf",
+      "frames": 537042,
+      "sha256": "7a69e2873af110d92344afc2740038af4936c98f91c04b2bde1b86541d8095f5"
+    }
+  ],
+  "CAPL_sha256": {
+    "BodyECU.can": "9d535cb4430fa1a4ce4ce99f4e9a3aef529aae40d479ac1a2afebb38cfcac670",
+    "BrakeECU.can": "e8a6adabf5e2eed1eaa3550f79fdfb65cbc0cb8677f05f68710bb37767aeeded",
+    "EngineECU.can": "eb8880fb35a798734f568b2d5fcf144bcca5d1584d06a76b9ec25708831382f6",
+    "Monitor.can": "b5af0810cf8cc9b8f0d4766af9f1bc777cddeae18455f1dc5b9987696dbdbb2f",
+    "DashboardECU.can": "47510b5c0ad6eb1d78c017b1d8dc3e274e692b25977384edc4edc3aed1014d99"
+  }
+}

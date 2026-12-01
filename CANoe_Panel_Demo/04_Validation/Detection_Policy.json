@@ -1,0 +1,55 @@
+{
+  "scope": "four expected standard Classical CAN IDs on simulated CAN1; received traffic only",
+  "state": "software verified; target CANoe validation pending",
+  "periods_ms": {
+    "0x100": 10,
+    "0x120": 10,
+    "0x140": 100,
+    "0x200": 100
+  },
+  "period_tolerance_fraction": 0.05,
+  "DLC": 8,
+  "counter_rule": "+1 modulo 256; Engine/Brake byte4",
+  "RPM_range": [
+    900,
+    2500
+  ],
+  "speed_range_kmh": [
+    0,
+    50
+  ],
+  "temperature_range_C": [
+    85,
+    85
+  ],
+  "missing_stream_timeout": "greater than 3 expected periods; evidence requires other expected stream arrivals",
+  "shared_gap_reset_ms": 1000,
+  "recovery_valid_observations": 3,
+  "new_rules": {
+    "RPM_STEP": {
+      "maximum_absolute_change": 50,
+      "units": "rpm",
+      "conditions": "both consecutive values within 900..2500; valid DLC; 0 < interval <=10.5 ms"
+    },
+    "SPEED_STEP": {
+      "maximum_absolute_change": 2,
+      "units": "km/h",
+      "conditions": "both consecutive values within 0..50; valid DLC; 0 < interval <=10.5 ms"
+    },
+    "RESERVED_BITS": {
+      "streams": [
+        "0x140",
+        "0x200"
+      ],
+      "condition": "byte0 bits1..7 must be zero; bit0 may be 0 or 1"
+    }
+  },
+  "limitations": [
+    "Limits describe the supplied simulation, not general vehicle physics.",
+    "Random changes that satisfy all rules can pass.",
+    "Range/invalid-length/silence conditions can suspend step checks; not all overlapping faults are independently observable.",
+    "CAN ID maps to expected ECU; no physical sender authentication.",
+    "Unknown IDs, CAN FD, extended frames and other channels are not covered by this observer.",
+    "Short demos only: inherited timeNow/this.time handling wraps after approximately 11.9 hours."
+  ]
+}

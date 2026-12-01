@@ -1,0 +1,195 @@
+/*@!Encoding:1252*/
+// Four-node panel demo. Import ECUDemo system variables before compiling.
+// Original normal driving scenario retained. One transmitter per CAN ID.
+// CANoe compilation and panel wiring must be validated on the Windows PC.
+variables
+{
+  msTimer engineTimer;
+  msTimer scenarioTimer;
+
+  message 0x100 engineMsg;
+
+  int engineRPM = 900;
+  int engineTemp = 85;
+  int counter = 0;
+  int jumpPhase = 0;
+
+  int scenario = 0;
+  int scenarioCount = 0;
+  int targetRPM = 900;
+}
+
+on start
+{
+  // Reset this ECU's controls at each measurement start.
+  @sysvar::ECUDemo::Engine_Timing = 0;
+  @sysvar::ECUDemo::Engine_Freeze = 0;
+  @sysvar::ECUDemo::Engine_CounterJump = 0;
+  @sysvar::ECUDemo::Engine_RPMHigh = 0;
+  @sysvar::ECUDemo::Engine_RPMJump = 0;
+  @sysvar::ECUDemo::Engine_TempHigh = 0;
+  @sysvar::ECUDemo::Engine_Silence = 0;
+  @sysvar::ECUDemo::Engine_DLC = 0;
+
+  engineMsg.dlc = 8;
+
+  write("Engine ECU Started");
+
+  setTimer(engineTimer, 10);
+  setTimer(scenarioTimer, 100);
+}
+
+on timer engineTimer
+{
+  long observedValue;
+  long nextPeriod;
+
+  nextPeriod = 10;
+  if (@sysvar::ECUDemo::Engine_Timing) nextPeriod = 20;
+  if (@sysvar::ECUDemo::Engine_Silence)
+  {
+    setTimer(engineTimer, nextPeriod);
+    return;
+  }
+  observedValue = engineRPM;
+  if (@sysvar::ECUDemo::Engine_RPMJump)
+  {
+    jumpPhase = !jumpPhase;
+    observedValue = 1000;
+    if (jumpPhase) observedValue = 2400;
+  }
+  if (@sysvar::ECUDemo::Engine_RPMHigh) observedValue = 7000;
+  engineMsg.dlc = 8;
+  if (@sysvar::ECUDemo::Engine_DLC) engineMsg.dlc = 4;
+
+  engineMsg.byte(0) = observedValue & 0xFF;
+  engineMsg.byte(1) = (observedValue >> 8) & 0xFF;
+
+  engineMsg.byte(2) = 0;
+  engineMsg.byte(3) = engineTemp;
+  if (@sysvar::ECUDemo::Engine_TempHigh) engineMsg.byte(3) = 120;
+  engineMsg.byte(4) = counter;
+
+  engineMsg.byte(5) = 0;
+  engineMsg.byte(6) = 0;
+  engineMsg.byte(7) = 0;
+
+  output(engineMsg);
+
+  // Freeze wins over step +5 if both controls are enabled.
+  if (!@sysvar::ECUDemo::Engine_Freeze)
+  {
+    if (@sysvar::ECUDemo::Engine_CounterJump) counter = (counter + 5) % 256;
+    else counter = (counter + 1) % 256;
+  }
+
+  setTimer(engineTimer, nextPeriod);
+}
+
+on timer scenarioTimer
+{
+  scenarioCount++;
+
+  if (scenarioCount >= 50)
+  {
+    scenarioCount = 0;
+    scenario = (scenario + 1) % 5;
+
+    write("Engine Scenario: %d", scenario);
+  }
+
+  switch (scenario)
+  {
+    case 0:
+      targetRPM = 900;
+      break;
+
+    case 1:
+      targetRPM = 2500;
+      break;
+
+    case 2:
+      targetRPM = 2500;
+      break;
+
+    case 3:
+      targetRPM = 900;
+      break;
+
+    case 4:
+      targetRPM = 900;
+      break;
+  }
+
+  if (engineRPM < targetRPM)
+  {
+    engineRPM += 50;
+
+    if (engineRPM > targetRPM)
+      engineRPM = targetRPM;
+  }
+  else if (engineRPM > targetRPM)
+  {
+    engineRPM -= 50;
+
+    if (engineRPM < targetRPM)
+      engineRPM = targetRPM;
+  }
+
+  setTimer(scenarioTimer, 100);
+}
+
+// These are injection announcements, not detector decisions.
+on sysvar ECUDemo::Engine_Timing
+{
+  write("[INJECTION CONTROL] EngineECU: 20 ms period = %d", @sysvar::ECUDemo::Engine_Timing);
+}
+
+on sysvar ECUDemo::Engine_Freeze
+{
+  write("[INJECTION CONTROL] EngineECU: Freeze counter = %d", @sysvar::ECUDemo::Engine_Freeze);
+}
+
+on sysvar ECUDemo::Engine_CounterJump
+{
+  write("[INJECTION CONTROL] EngineECU: Counter step +5 = %d", @sysvar::ECUDemo::Engine_CounterJump);
+}
+
+on sysvar ECUDemo::Engine_RPMHigh
+{
+  write("[INJECTION CONTROL] EngineECU: RPM 7000 = %d", @sysvar::ECUDemo::Engine_RPMHigh);
+}
+
+on sysvar ECUDemo::Engine_RPMJump
+{
+  write("[INJECTION CONTROL] EngineECU: RPM jumps inside range = %d", @sysvar::ECUDemo::Engine_RPMJump);
+}
+
+on sysvar ECUDemo::Engine_TempHigh
+{
+  write("[INJECTION CONTROL] EngineECU: Temperature 120 C = %d", @sysvar::ECUDemo::Engine_TempHigh);
+}
+
+on sysvar ECUDemo::Engine_Silence
+{
+  write("[INJECTION CONTROL] EngineECU: Stop messages = %d", @sysvar::ECUDemo::Engine_Silence);
+}
+
+on sysvar ECUDemo::Engine_DLC
+{
+  write("[INJECTION CONTROL] EngineECU: Wrong message length = %d", @sysvar::ECUDemo::Engine_DLC);
+}
+
+on sysvar ECUDemo::ClearFaults
+{
+  if (!@sysvar::ECUDemo::ClearFaults) return;
+  @sysvar::ECUDemo::Engine_Timing = 0;
+  @sysvar::ECUDemo::Engine_Freeze = 0;
+  @sysvar::ECUDemo::Engine_CounterJump = 0;
+  @sysvar::ECUDemo::Engine_RPMHigh = 0;
+  @sysvar::ECUDemo::Engine_RPMJump = 0;
+  @sysvar::ECUDemo::Engine_TempHigh = 0;
+  @sysvar::ECUDemo::Engine_Silence = 0;
+  @sysvar::ECUDemo::Engine_DLC = 0;
+  write("[INJECTION CONTROL] EngineECU faults cleared; monitor will confirm recovery from traffic.");
+}

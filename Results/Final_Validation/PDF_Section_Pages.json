@@ -1,0 +1,94 @@
+[
+  [
+    "Reading guide and evidence labels",
+    2
+  ],
+  [
+    "1. What the project is",
+    3
+  ],
+  [
+    "2. Network, DBC and normal fingerprint",
+    4
+  ],
+  [
+    "3. How the normal ECU CAPL code works",
+    5
+  ],
+  [
+    "4. How the demo sources and monitor work",
+    6
+  ],
+  [
+    "5. What was actually uploaded and checked",
+    7
+  ],
+  [
+    "6. Single fault: measured Brake timing validation",
+    8
+  ],
+  [
+    "7. Multi fault: measured Engine and Brake timing",
+    9
+  ],
+  [
+    "8. Multi fault: frozen counter and RPM 7000",
+    10
+  ],
+  [
+    "9. Normal validation: clean data, incomplete holdout",
+    11
+  ],
+  [
+    "10. Actual CANoe evidence: timing and recovery",
+    12
+  ],
+  [
+    "11. Actual CANoe evidence: counter and RPM",
+    13
+  ],
+  [
+    "12. How to present the validation to your guide",
+    14
+  ],
+  [
+    "13. Questions your guide may ask",
+    15
+  ],
+  [
+    "14. Final validation checklist and next phase",
+    16
+  ],
+  [
+    "15. Reproducibility, provenance and references",
+    17
+  ],
+  [
+    "Appendix A1 - EngineECU.can",
+    18
+  ],
+  [
+    "Appendix A2 - BrakeECU.can",
+    20
+  ],
+  [
+    "Appendix A3 - BodyECU.can",
+    22
+  ],
+  [
+    "Appendix A4 - DashboardECU.can",
+    23
+  ],
+  [
+    "Appendix A5 - Monitor.can",
+    24
+  ],
+  [
+    "Appendix A6 - Single_Fault.can",
+    30
+  ],
+  [
+    "Appendix A7 - Multi_Fault.can",
+    33
+  ]
+]

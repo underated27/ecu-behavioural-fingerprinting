@@ -1,0 +1,68 @@
+{
+  "source": "/Users/harris/Downloads/Localization.blf",
+  "source_sha256": "ac3803eb3eff63889e510008ff9fb4dc630ab8e3f13b0bdbdde974f9767ca132",
+  "scope": "recorded CAN BLF",
+  "direction": "Tx",
+  "frames": 10765,
+  "transitions": [
+    {
+      "time_s": 0.0,
+      "state": 0,
+      "label": "WAITING"
+    },
+    {
+      "time_s": 0.30524,
+      "state": 1,
+      "label": "NORMAL"
+    },
+    {
+      "time_s": 10.10524,
+      "state": 2,
+      "label": "BRAKE_DATA_PATH_PROBABLE_ORIGIN"
+    },
+    {
+      "time_s": 20.20524,
+      "state": 1,
+      "label": "NORMAL"
+    },
+    {
+      "time_s": 30.105240000000002,
+      "state": 3,
+      "label": "DASHBOARD_OUTPUT_PROBABLE_ORIGIN"
+    },
+    {
+      "time_s": 40.205239999999996,
+      "state": 1,
+      "label": "NORMAL"
+    },
+    {
+      "time_s": 50.00524,
+      "state": 4,
+      "label": "MULTIPLE_OR_UNRESOLVED"
+    },
+    {
+      "time_s": 55.205239999999996,
+      "state": 1,
+      "label": "NORMAL"
+    },
+    {
+      "time_s": 65.10524,
+      "state": 5,
+      "label": "INPUT_REFERENCE_UNRESOLVED"
+    },
+    {
+      "time_s": 70.20524,
+      "state": 1,
+      "label": "NORMAL"
+    }
+  ],
+  "final_state": "NORMAL",
+  "limits": [
+    "Specified Brake-to-Dashboard speed dependency only.",
+    "Speed envelope 0..50 km/h is scenario-specific and provisional.",
+    "Outputs are probable data-path origins, not physical sender authentication.",
+    "No injection schedule or switches are read by the classifier.",
+    "No classification after EOF: total recording silence has unknown cause.",
+    "Event order at an exact watchdog/frame tie must be checked in native CANoe."
+  ]
+}

@@ -1,0 +1,32 @@
+symbol,label,group,role,control,default,minimum,maximum
+ECUDemo::Engine_Timing,20 ms period,Engine,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Engine_Freeze,Freeze counter,Engine,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Engine_CounterJump,Counter step +5,Engine,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Engine_RPMHigh,RPM 7000,Engine,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Engine_RPMJump,RPM jumps inside range,Engine,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Engine_TempHigh,Temperature 120 C,Engine,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Engine_Silence,Stop messages,Engine,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Engine_DLC,Wrong message length,Engine,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Brake_Timing,20 ms period,Brake,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Brake_Freeze,Freeze counter,Brake,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Brake_CounterJump,Counter step +5,Brake,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Brake_SpeedHigh,Speed 200 km/h,Brake,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Brake_SpeedJump,Speed jumps inside range,Brake,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Brake_Silence,Stop messages,Brake,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Brake_DLC,Wrong message length,Brake,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Body_Timing,200 ms period,Body,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Body_Silence,Stop messages,Body,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Body_DLC,Wrong message length,Body,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Body_Reserved,Set reserved payload bit,Body,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Dashboard_Timing,200 ms period,Dashboard,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Dashboard_Silence,Stop messages,Dashboard,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Dashboard_DLC,Wrong message length,Dashboard,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Dashboard_Reserved,Set reserved payload bit,Dashboard,fault input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Body_DoorOpen,Door open (normal),Body,normal input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::Dashboard_LampOn,Warning lamp on (normal),Dashboard,normal input,"Switch/Indicator; latched 0=OFF, 1=ON",0,0,1
+ECUDemo::ClearFaults,CLEAR ALL FAULTS,Global,command,"Push Button; momentary press=1, release=0",0,0,1
+ECUDemo::ShowStatus,SHOW ECU STATUS,Global,command,"Push Button; momentary press=1, release=0",0,0,1
+ECUDemo::Engine_Status,EngineECU observed status,Engine,monitor output,Read-only numeric/text display,0,0,4
+ECUDemo::Brake_Status,BrakeECU observed status,Brake,monitor output,Read-only numeric/text display,0,0,4
+ECUDemo::Body_Status,BodyECU observed status,Body,monitor output,Read-only numeric/text display,0,0,4
+ECUDemo::Dashboard_Status,DashboardECU observed status,Dashboard,monitor output,Read-only numeric/text display,0,0,4

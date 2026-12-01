@@ -1,0 +1,5 @@
+ecu,can_id,frames,mean_period_ms,min_period_ms,max_period_ms,jitter_std_us,rate_hz,counter_violations,signal_ranges
+EngineECU,0x100,317571,9.999999993702222,9.994,10.006,2.3116207278615866,100.00000006297779,0,"{""EngineRPM"": {""min"": 7000, ""max"": 7000}, ""EngineTemp"": {""min"": 85, ""max"": 85}}"
+BrakeECU,0x120,317571,9.999999993701774,9.988,10.012,3.769320603600167,100.00000006298225,0,"{""VehicleSpeed"": {""min"": 0, ""max"": 50}, ""BrakeApplied"": {""min"": 0, ""max"": 1}}"
+BodyECU,0x140,31757,100.00000012596077,99.988,100.012,3.6535988375581883,9.999999987403923,0,"{""DoorStatus"": {""min"": 0, ""max"": 0}}"
+DashboardECU,0x200,31757,100.00000012596077,99.988,100.012,3.6535988375581883,9.999999987403923,0,"{""WarningLamp"": {""min"": 0, ""max"": 0}}"

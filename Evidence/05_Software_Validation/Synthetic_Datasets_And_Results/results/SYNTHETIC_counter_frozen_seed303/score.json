@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "objectives": [
+    {
+      "kind": "counter_repeat",
+      "can_id": "0x100",
+      "signal": null,
+      "found": true,
+      "first_observation_s": 40.000245,
+      "modeled_trace_response_ms": 0.24499999999960664,
+      "acceptance_limit_ms": 50.0,
+      "within_predeclared_limit": true,
+      "flagged_observations": 1000
+    }
+  ],
+  "unexpected_alert_observations": 0,
+  "unexpected_examples": [],
+  "response_matching_window_s": [
+    40.0,
+    50.06
+  ],
+  "latency_scope": "Modeled injection-to-observation timestamp delay in a generated trace, NOT CPU/online/hardware latency"
+}

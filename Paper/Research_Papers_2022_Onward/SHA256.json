@@ -1,0 +1,38 @@
+[
+  {
+    "file": "01_Timing_Detector_Comparison_2023.pdf",
+    "citation": "[1]",
+    "year": 2023,
+    "sha256": "07949c79a6b160f298ddf79b53304d56fd2182b6099f5b7d269dabf3abbd0b10"
+  },
+  {
+    "file": "02_CANShield_2023.pdf",
+    "citation": "[2]",
+    "year": 2023,
+    "sha256": "27f7b82f97b21c845f26ecfd96cd8a0ff59c64cc65315132034b795f4705b365"
+  },
+  {
+    "file": "04_ECU_Identification_Distortion_2024.pdf",
+    "citation": "[3]",
+    "year": 2024,
+    "sha256": "a2f982655231ecb0ea494230affd459f4917a0da4714096f82f1935e9fad384f"
+  },
+  {
+    "file": "06_Correlation_Based_Anomaly_Detection_2022.pdf",
+    "citation": "[4]",
+    "year": 2022,
+    "sha256": "c0f044e4360fc64a7ab890610620ba562472aba4c49a9921e518d0cb98a5c462"
+  },
+  {
+    "file": "03_CADD_Vehicle_Dynamics_2024.pdf",
+    "citation": "[5]",
+    "year": 2024,
+    "sha256": "e402b9cb0532ef25bf349033f0a4b872795cf938e87e97682a26630bda62f85e"
+  },
+  {
+    "file": "05_ROAD_Dataset_2024.pdf",
+    "citation": "[6]",
+    "year": 2024,
+    "sha256": "8545b9a9b404bfae6f912f20e2be808e7c776239bd2d5441e45c5f1f292bbb5d"
+  }
+]

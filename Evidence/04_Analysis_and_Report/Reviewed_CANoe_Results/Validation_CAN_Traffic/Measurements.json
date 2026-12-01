@@ -1,0 +1,215 @@
+{
+  "name": "Validation_CAN_Traffic",
+  "path": "Updated file/SEND_TO_OTHER_PC/02_Logs/Validation_CAN_Traffic.blf",
+  "sha256": "823cf1d7b3c2ce91cfe483f0503b373d40e37a41241e1518e4b4eeaaf911a06e",
+  "bytes": 2404782,
+  "frames": 238284,
+  "first_s": 0.010244,
+  "last_s": 1083.110486,
+  "observed_span_s": 1083.100242,
+  "reader_audit": {
+    "format": "BLF",
+    "complete": true,
+    "object_types": {
+      "65": 5,
+      "86": 238284,
+      "4": 1083,
+      "128": 1,
+      "115": 4
+    },
+    "header_versions": {
+      "1": 239376,
+      "3": 1
+    },
+    "containers": 105,
+    "frames": 238284,
+    "can_statistics_records": 1083,
+    "statistic_error_frame_sum": 0,
+    "statistic_overload_frame_sum": 0,
+    "bus_load_percent_min": 5.29,
+    "bus_load_percent_max": 5.41,
+    "header_object_count": 239372,
+    "header_file_bytes": 2404782,
+    "header_span_s": 1083.12,
+    "header_timezone": "unspecified",
+    "parsed_inner_objects": 239377,
+    "object_count_note": "Header and parsed object counts may use different metadata counting conventions. Inventory is retained; CAN extraction errors fail explicitly."
+  },
+  "anomaly_groups": 0,
+  "coverage_groups": 0,
+  "events": [],
+  "observation_gaps": [],
+  "streams": [
+    {
+      "channel": 1,
+      "CAN_ID": "0x100",
+      "extended": false,
+      "direction": "Tx",
+      "frames": 108311,
+      "first_s": 0.010244,
+      "last_s": 1083.11024,
+      "dlc_counts": {
+        "8": 108311
+      },
+      "period_ms": {
+        "expected": 10,
+        "count": 108310,
+        "min": 9.99,
+        "max": 10.01,
+        "mean": 9.99999996306897,
+        "std_population": 0.0021890352148266467,
+        "p01": 9.996,
+        "p50": 10.0,
+        "p99": 10.006,
+        "outside_5pct": 0,
+        "mean_interval_rate_hz": 100.00000036931031,
+        "excluded_global_gap_intervals": 0
+      },
+      "signals": {
+        "rpm": {
+          "min": 900,
+          "max": 2500,
+          "unique_values": 33,
+          "changes": 2784
+        },
+        "temp": {
+          "min": 85,
+          "max": 85,
+          "unique_values": 1,
+          "changes": 0
+        }
+      },
+      "counter": {
+        "transitions": 108310,
+        "correct_plus_one": 108310,
+        "repeats": 0,
+        "other_discontinuities": 0,
+        "wraps": 423,
+        "first": 0,
+        "last": 22
+      },
+      "timing_episodes": []
+    },
+    {
+      "channel": 1,
+      "CAN_ID": "0x120",
+      "extended": false,
+      "direction": "Tx",
+      "frames": 108311,
+      "first_s": 0.010494,
+      "last_s": 1083.110486,
+      "dlc_counts": {
+        "8": 108311
+      },
+      "period_ms": {
+        "expected": 10,
+        "count": 108310,
+        "min": 9.986,
+        "max": 10.014,
+        "mean": 9.999999926137939,
+        "std_population": 0.003548323695363571,
+        "p01": 9.992,
+        "p50": 10.0,
+        "p99": 10.008,
+        "outside_5pct": 0,
+        "mean_interval_rate_hz": 100.00000073862061,
+        "excluded_global_gap_intervals": 0
+      },
+      "signals": {
+        "speed": {
+          "min": 0,
+          "max": 50,
+          "unique_values": 26,
+          "changes": 2175
+        },
+        "bit": {
+          "min": 0,
+          "max": 1,
+          "unique_values": 2,
+          "changes": 86
+        }
+      },
+      "counter": {
+        "transitions": 108310,
+        "correct_plus_one": 108310,
+        "repeats": 0,
+        "other_discontinuities": 0,
+        "wraps": 423,
+        "first": 0,
+        "last": 22
+      },
+      "timing_episodes": []
+    },
+    {
+      "channel": 1,
+      "CAN_ID": "0x140",
+      "extended": false,
+      "direction": "Tx",
+      "frames": 10831,
+      "first_s": 0.10074,
+      "last_s": 1083.10074,
+      "dlc_counts": {
+        "8": 10831
+      },
+      "period_ms": {
+        "expected": 100,
+        "count": 10830,
+        "min": 99.986,
+        "max": 100.016,
+        "mean": 100.0,
+        "std_population": 0.0035693369419243066,
+        "p01": 99.992,
+        "p50": 100.0,
+        "p99": 100.008,
+        "outside_5pct": 0,
+        "mean_interval_rate_hz": 10.0,
+        "excluded_global_gap_intervals": 0
+      },
+      "signals": {
+        "bit": {
+          "min": 0,
+          "max": 0,
+          "unique_values": 1,
+          "changes": 0
+        }
+      },
+      "timing_episodes": []
+    },
+    {
+      "channel": 1,
+      "CAN_ID": "0x200",
+      "extended": false,
+      "direction": "Tx",
+      "frames": 10831,
+      "first_s": 0.100992,
+      "last_s": 1083.100992,
+      "dlc_counts": {
+        "8": 10831
+      },
+      "period_ms": {
+        "expected": 100,
+        "count": 10830,
+        "min": 99.986,
+        "max": 100.016,
+        "mean": 100.0,
+        "std_population": 0.0035693369419243066,
+        "p01": 99.992,
+        "p50": 100.0,
+        "p99": 100.008,
+        "outside_5pct": 0,
+        "mean_interval_rate_hz": 10.0,
+        "excluded_global_gap_intervals": 0
+      },
+      "signals": {
+        "bit": {
+          "min": 0,
+          "max": 0,
+          "unique_values": 1,
+          "changes": 0
+        }
+      },
+      "timing_episodes": []
+    }
+  ],
+  "payload_sequence_sha256": "da0eb84117afbf99d7687fb9b39d1695b122ac026c9c86ebb52f25e5acfc2d6f"
+}

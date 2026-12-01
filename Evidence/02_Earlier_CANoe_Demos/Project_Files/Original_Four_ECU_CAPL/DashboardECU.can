@@ -1,0 +1,42 @@
+/*@!Encoding:1252*/
+variables
+{
+  msTimer dashboardTimer;
+
+  message 0x200 dashboardMsg;
+
+  int warningLamp = 0;
+}
+
+on start
+{
+  dashboardMsg.dlc = 8;
+
+  write("Dashboard ECU Started");
+
+  setTimer(dashboardTimer, 100);
+}
+
+on timer dashboardTimer
+{
+  dashboardMsg.byte(0) = warningLamp;
+
+  dashboardMsg.byte(1) = 0;
+  dashboardMsg.byte(2) = 0;
+  dashboardMsg.byte(3) = 0;
+  dashboardMsg.byte(4) = 0;
+  dashboardMsg.byte(5) = 0;
+  dashboardMsg.byte(6) = 0;
+  dashboardMsg.byte(7) = 0;
+
+  output(dashboardMsg);
+
+  setTimer(dashboardTimer, 100);
+}
+
+on key 'w'
+{
+  warningLamp = !warningLamp;
+
+  write("Warning Lamp Changed: %d", warningLamp);
+}

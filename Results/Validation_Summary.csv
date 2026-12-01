@@ -1,0 +1,5 @@
+ecu,can_id,frames,first_relative_s,last_relative_s,mean_period_ms,min_period_ms,max_period_ms,jitter_std_us,rate_interval_hz,missing_interior_nominal_slots,duplicate_nominal_slots,negative_intervals,intervals_outside_baseline_observed_envelope,dlc_mismatch_frames,stream_identity_mismatch_frames,signal_ranges,counter_discontinuities,counter_wraps
+EngineECU,0x100,39,0.010244,0.390242,9.999947368421054,9.996,10.004,2.270489958960315,100.00052631855957,0,0,0,0,0,0,EngineRPM=900..900; EngineTemp=85..85,0,0
+BrakeECU,0x120,39,0.010494,0.39049,9.999894736842105,9.994,10.006,3.5820420057207483,100.0010526426594,0,0,0,0,0,0,VehicleSpeed=0..0; BrakeApplied=0..0,0,0
+BodyECU,0x140,3,0.10074,0.300738,99.999,99.998,100.0,1.0,10.000100001000009,0,0,0,0,0,0,DoorStatus=0..0,,
+DashboardECU,0x200,3,0.100992,0.30099,99.999,99.998,100.0,1.0,10.000100001000009,0,0,0,0,0,0,WarningLamp=0..0,,

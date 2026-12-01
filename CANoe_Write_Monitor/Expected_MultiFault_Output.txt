@@ -1,0 +1,440 @@
+SIMPLIFIED HOST-SCHEDULER EXAMPLE ONLY; NOT RECORDED IN CANoe.
+Actual CANoe event dispatch, arbitration and timestamps remain to be validated.
+
+==========================================
+       ECU BEHAVIOR FINGERPRINTING
+==========================================
+
+[START] CAN1 receive-only behavioral observer
+[POLICY] Period tolerance 5 percent; counters +1 modulo 256; expected DLC 8
+[POLICY] RPM 900..2500, temperature 85, speed 0..50; recovery after 3 valid observations
+[HELP] Status every 5 seconds; press s for status. Values and alerts come from observed traffic.
+[DEMO SOURCE] Four project IDs; four sequential faults with recovery windows. One CAPL source, not four physical ECUs.
+[DEMO SOURCE] Run at least 100 simulation seconds. Disable this source before independent normal validation.
+[0.010 s] [SEEN] EngineECU ID=0x100; observing baseline rules
+[0.010 s] [SEEN] BrakeECU ID=0x120; observing baseline rules
+[0.100 s] [SEEN] BodyECU ID=0x140; observing baseline rules
+[0.100 s] [SEEN] DashboardECU ID=0x200; observing baseline rules
+ECU STATUS
+Snapshot Time   : 0.500 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 5.500 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=1200 rpm, Speed=12 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 10.500 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 15.500 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2200 rpm, Speed=38 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+==========================================
+             FAULT INJECTION
+==========================================
+
+Inject Engine ECU Timing Fault
+CAN ID          : 0x100
+Commanded Period: 20 ms (previously 10 ms)
+Injection Time  : 20.000 s
+Source          : live CAPL multi-fault demo traffic generator
+==========================================
+
+==========================================
+          ANOMALY DETECTION
+==========================================
+
+ALERT: ANOMALY DETECTED
+
+CAN ID          : 0x100
+Associated ECU  : EngineECU
+Rule Code       : PERIOD
+Detection Time  : 20.020 s
+
+Expected Period : 10.000 ms
+Observed Period : 20.000 ms
+Allowed Period  : 9.500..10.500 ms
+Fault Type      : TIMING ANOMALY
+==========================================
+
+ECU STATUS
+Snapshot Time   : 20.500 s
+
+EngineECU        ANOMALY
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 25.500 s
+
+EngineECU        ANOMALY
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+==========================================
+              FAULT REMOVAL
+==========================================
+Remove Engine ECU Timing Fault
+Restoration Time: 30.000 s
+Recovery is confirmed independently by the observer.
+==========================================
+
+==========================================
+                 RECOVERY
+==========================================
+RECOVERED: RULE BACK WITHIN BASELINE
+CAN ID          : 0x100
+Associated ECU  : EngineECU
+Rule Code       : PERIOD
+Recovery Time   : 30.030 s
+Confirmation    : 3 consecutive valid observations
+==========================================
+
+ECU STATUS
+Snapshot Time   : 30.500 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=1200 rpm, Speed=12 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 35.500 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+==========================================
+             FAULT INJECTION
+==========================================
+
+Inject Brake ECU Timing Fault
+CAN ID          : 0x120
+Commanded Period: 20 ms (previously 10 ms)
+Injection Time  : 40.000 s
+Source          : live CAPL multi-fault demo traffic generator
+==========================================
+
+==========================================
+          ANOMALY DETECTION
+==========================================
+
+ALERT: ANOMALY DETECTED
+
+CAN ID          : 0x120
+Associated ECU  : BrakeECU
+Rule Code       : PERIOD
+Detection Time  : 40.020 s
+
+Expected Period : 10.000 ms
+Observed Period : 20.000 ms
+Allowed Period  : 9.500..10.500 ms
+Fault Type      : TIMING ANOMALY
+==========================================
+
+ECU STATUS
+Snapshot Time   : 40.500 s
+
+EngineECU        NORMAL
+BrakeECU         ANOMALY
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2200 rpm, Speed=38 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 45.500 s
+
+EngineECU        NORMAL
+BrakeECU         ANOMALY
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+==========================================
+              FAULT REMOVAL
+==========================================
+Remove Brake ECU Timing Fault
+Restoration Time: 50.000 s
+Recovery is confirmed independently by the observer.
+==========================================
+
+==========================================
+                 RECOVERY
+==========================================
+RECOVERED: RULE BACK WITHIN BASELINE
+CAN ID          : 0x120
+Associated ECU  : BrakeECU
+Rule Code       : PERIOD
+Recovery Time   : 50.030 s
+Confirmation    : 3 consecutive valid observations
+==========================================
+
+ECU STATUS
+Snapshot Time   : 50.500 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 55.500 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=1200 rpm, Speed=12 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+==========================================
+             FAULT INJECTION
+==========================================
+
+Inject Engine Counter Frozen
+CAN ID          : 0x100
+Command         : hold EngineCounter constant while transmitting
+Injection Time  : 60.000 s
+Source          : live CAPL multi-fault demo traffic generator
+==========================================
+
+==========================================
+          ANOMALY DETECTION
+==========================================
+
+ALERT: ANOMALY DETECTED
+
+CAN ID          : 0x100
+Associated ECU  : EngineECU
+Rule Code       : COUNTER_REPEAT
+Detection Time  : 60.010 s
+
+Expected Step   : 1 modulo 256
+Observed Step   : 0
+Fault Type      : FROZEN COUNTER
+==========================================
+
+ECU STATUS
+Snapshot Time   : 60.500 s
+
+EngineECU        ANOMALY
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2500 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 65.500 s
+
+EngineECU        ANOMALY
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2200 rpm, Speed=38 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+==========================================
+              FAULT REMOVAL
+==========================================
+Remove Engine Counter Frozen
+Restoration Time: 70.000 s
+Recovery is confirmed independently by the observer.
+==========================================
+
+==========================================
+                 RECOVERY
+==========================================
+RECOVERED: RULE BACK WITHIN BASELINE
+CAN ID          : 0x100
+Associated ECU  : EngineECU
+Rule Code       : COUNTER_REPEAT
+Recovery Time   : 70.030 s
+Confirmation    : 3 consecutive valid observations
+==========================================
+
+ECU STATUS
+Snapshot Time   : 70.500 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 75.500 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+==========================================
+             FAULT INJECTION
+==========================================
+
+Inject Engine RPM 7000
+CAN ID          : 0x100
+Commanded RPM   : 7000
+Injection Time  : 80.000 s
+Source          : live CAPL multi-fault demo traffic generator
+==========================================
+
+==========================================
+          ANOMALY DETECTION
+==========================================
+
+ALERT: ANOMALY DETECTED
+
+CAN ID          : 0x100
+Associated ECU  : EngineECU
+Rule Code       : RPM_RANGE
+Detection Time  : 80.000 s
+
+Observed Value  : 7000.000
+Allowed Value   : 900.000..2500.000
+Fault Type      : RPM RANGE ANOMALY
+==========================================
+
+ECU STATUS
+Snapshot Time   : 80.500 s
+
+EngineECU        ANOMALY
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=7000 rpm, Speed=12 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 85.500 s
+
+EngineECU        ANOMALY
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=7000 rpm, Speed=50 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+==========================================
+              FAULT REMOVAL
+==========================================
+Remove Engine RPM 7000
+Restoration Time: 90.000 s
+Recovery is confirmed independently by the observer.
+==========================================
+
+==========================================
+                 RECOVERY
+==========================================
+RECOVERED: RULE BACK WITHIN BASELINE
+CAN ID          : 0x100
+Associated ECU  : EngineECU
+Rule Code       : RPM_RANGE
+Recovery Time   : 90.020 s
+Confirmation    : 3 consecutive valid observations
+==========================================
+
+ECU STATUS
+Snapshot Time   : 90.500 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=2200 rpm, Speed=38 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+ECU STATUS
+Snapshot Time   : 95.500 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+[SUMMARY] ECU behavioral monitor stopped at 100.000 s; coverage discontinuities=0
+ECU STATUS
+Snapshot Time   : 100.000 s
+
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================
+
+[SUMMARY] EngineECU PERIOD violating_observations=500 alert_episodes=1 active_at_stop=0
+[SUMMARY] EngineECU COUNTER_REPEAT violating_observations=1000 alert_episodes=1 active_at_stop=0
+[SUMMARY] EngineECU RPM_RANGE violating_observations=1000 alert_episodes=1 active_at_stop=0
+[SUMMARY] BrakeECU PERIOD violating_observations=500 alert_episodes=1 active_at_stop=0
+[SUMMARY] Checked CAN1 standard Classical CAN expected IDs only. Counts are rule observations, not independent faults or authentication evidence.

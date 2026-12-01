@@ -1,0 +1,5 @@
+can_id,configured_test_period_ms,continuous_interval_count,continuous_interval_rate_hz,continuous_jitter_std_us,continuous_max_period_ms,continuous_mean_period_ms,continuous_min_period_ms,count,counter_discontinuities_within_segments,dlc_mismatch_frames,ecu,expected_normal_period_ms,first_interval_flag_time_s,gap_interval_count,interior_slot_errors_excluding_gap,signal_ranges,simple_baseline_envelope_flags_excluding_gap,stream_identity_mismatch_frames
+0x100,20,138085,50.000000144838324,2.1943648257187096,20.01,19.99999994206467,19.99,138087,0,0,EngineECU,10,0.04024,1,0,EngineRPM=900..2500; EngineTemp=85..85,138085,0
+0x120,10,276172,100.00000021725592,239.9628074018341,10.252,9.999999978274408,9.748,276174,0,0,BrakeECU,10,,1,0,VehicleSpeed=0..50; BrakeApplied=0..1,276172,0
+0x140,100,27615,10.00000001448488,3.4407953944704266,100.014,99.99999985515119,99.986,27617,,0,BodyECU,100,,1,0,DoorStatus=0..0,0,0
+0x200,100,27615,10.00000001448488,3.4407953944704266,100.014,99.99999985515119,99.986,27617,,0,DashboardECU,100,,1,0,WarningLamp=0..0,0,0

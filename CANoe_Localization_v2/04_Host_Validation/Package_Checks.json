@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "DBC_signal_bit_overlap_check": true,
+  "monitor_injection_control_independence_check": true,
+  "legacy_recording_rejection": {
+    "frames_examined": 268521,
+    "result": "SCHEMA_UNRESOLVED",
+    "false_origin_attributions": 0
+  },
+  "native_CANoe_validation": "pending Windows compilation, event routing and 80-second recording"
+}

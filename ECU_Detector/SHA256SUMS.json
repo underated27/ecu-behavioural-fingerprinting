@@ -1,0 +1,21 @@
+{
+  "ECU_Fingerprints.json": "f09509078beb9574184e36dee6659182ec4768b68d3af731dff30bbde984362f",
+  "Evaluation_Summary.csv": "d4bca044926e4ad8052770ae0f0cf8bc6c2b2a6b965718c3c344e7b9ce5b61c4",
+  "Evaluation_Summary.json": "1d1b564a0460533900f7a94b9f87cbda7f938e737d4e96a1ddda16edba76fc83",
+  "RPM7000_Fault_Results.json": "89890337fe2c52c82b58f46f25710c6bc67787c1c62547a1183da25122914c39",
+  "Reader_Verification.json": "030a7fa4d689174af871b1b362fc83314e48bcf8b686d4c7686272ae8ed8e493",
+  "datasets.json": "5bae7ad051d1e754156e95654d12d53b998409d9a627e0a005e41c80cfef6c48",
+  "ecu_detector.py": "03f61a25d82e0cde543c4b0b57a6512e420c7946c3e2f40303fbda18e1e3ef44",
+  "evaluate.py": "ec0851786a702a0da4123a3d9472d095177852ba754e49fde54ce0ee459a6f11",
+  "evaluation/counter_frozen/alerts.csv": "1b77cb6068d2e07ee92e63dce28b34abf5d46f35da429ba2a26f01b9df51fb66",
+  "evaluation/counter_frozen/result.json": "32663278a2fdf3c3792c5ac635c307fc0284a2dd9c78cefd1643f86c64b86c5c",
+  "evaluation/engine_period/alerts.csv": "b8bc8d0b1a7db8dec21ce38ded71b6c3a2bb7858b5888ba69fb22917d436a330",
+  "evaluation/engine_period/result.json": "fad96ac4e85b40c7df90cdb2a2a3e1dd3d9002779dc595c65c58d4c170a02c05",
+  "evaluation/normal/alerts.csv": "fa28680e53da7c1bf8ff06e8c209b4dd9002d8c4463db66efaa47579ea796934",
+  "evaluation/normal/result.json": "4c74e874dd1e6933e9d2662ce727752d2d6b8e8f4cbaf123bd76e5980beb0b11",
+  "evaluation/rpm7000/alerts.csv": "2bfab2c25cc876883f29eba593776952f56fbc0f30a25f91a1a8fa7539459800",
+  "evaluation/rpm7000/result.json": "6487ea753016883a6c0f709e767cb7123fad0ab34863535bea72dc93104114a3",
+  "examples/Normal_125s_training_excerpt.csv": "6860c31256413d19f476702295b46ee52aae3b81aab8a8861775bb7d6a2e3c99",
+  "examples/RPM7000_125s.csv": "50058450caf3fc12200cffde1eb45f90e8b2d131e2d196ef8f39194839d7599f",
+  "tests/test_detector.py": "976d45a381c042397e472f6b1b1f00088b04eef83425c71cc10d9cd1f4921347"
+}

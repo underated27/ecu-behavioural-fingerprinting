@@ -1,0 +1,2 @@
+kind,severity,channel,can_id,signal,first_s,last_s,occurrences,examples
+signal_range,anomaly,1,0x100,EngineRPM,0.010244,3175.710242,317571,"[{""value"":7000,""minimum"":900,""maximum"":2500},{""value"":7000,""minimum"":900,""maximum"":2500},{""value"":7000,""minimum"":900,""maximum"":2500},{""value"":7000,""minimum"":900,""maximum"":2500},{""value"":7000,""minimum"":900,""maximum"":2500}]"

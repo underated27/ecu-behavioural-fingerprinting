@@ -1,0 +1,430 @@
+{
+  "recordings": [
+    {
+      "recording": "Localization.blf",
+      "source_sha256": "ac3803eb3eff63889e510008ff9fb4dc630ab8e3f13b0bdbdde974f9767ca132",
+      "source_path": "/Users/harris/Downloads/Localization.blf",
+      "retained_copy": "Evidence/03_CAN_Logs/Localization_v2/Localization.blf",
+      "frames": 10765,
+      "first_frame_s": 0.01025,
+      "last_frame_s": 102.410248,
+      "measurement_span_s": 102.399998,
+      "largest_global_interarrival_ms": 100.008,
+      "counts": [
+        {
+          "channel": 1,
+          "can_id": "0x120",
+          "direction": "Tx",
+          "dlc": 8,
+          "frames": 9741
+        },
+        {
+          "channel": 1,
+          "can_id": "0x200",
+          "direction": "Tx",
+          "dlc": 8,
+          "frames": 1024
+        }
+      ],
+      "stream_timing": {
+        "0x120": {
+          "intervals": 9740,
+          "mean_ms": 10.513346817248456,
+          "min_ms": 9.992,
+          "max_ms": 5010.002,
+          "jitter_std_us": 50660.37551037908,
+          "interval_rate_hz": 95.11718935775764
+        },
+        "0x200": {
+          "intervals": 1023,
+          "mean_ms": 99.99999804496561,
+          "min_ms": 99.992,
+          "max_ms": 100.008,
+          "jitter_std_us": 2.1103469182300487,
+          "interval_rate_hz": 10.000000195503443
+        }
+      },
+      "timing_excluding_intervals_100ms_or_longer": {
+        "0x120": {
+          "intervals": 9739,
+          "mean_ms": 9.999999589280243,
+          "min_ms": 9.992,
+          "max_ms": 10.008,
+          "jitter_std_us": 2.341603933224502,
+          "interval_rate_hz": 100.00000410719773
+        },
+        "0x200": {
+          "intervals": 309,
+          "mean_ms": 99.99746925566342,
+          "min_ms": 99.992,
+          "max_ms": 99.998,
+          "jitter_std_us": 1.0687650206030734,
+          "interval_rate_hz": 10.000253080838487
+        }
+      },
+      "dashboard_versions": {
+        "2": 1024
+      },
+      "dashboard_validity": {
+        "1": 975,
+        "0": 49
+      },
+      "parent_match_counts_when_input_valid": {
+        "1": 975
+      },
+      "parent_match_error_mean_ms": 0.9996820512821456,
+      "parent_match_error_max_ms": 1.0100000000020373,
+      "Brake_counter_transitions": 9740,
+      "Brake_counter_violations": 0,
+      "Brake_counter_wraps": 38,
+      "independent_reader": {
+        "name": "python-can",
+        "version": "4.6.1",
+        "all_frame_fields_match": true,
+        "max_epoch_float_timestamp_error_ns": 118.83544921875,
+        "allowed_timestamp_error_ns": 600
+      },
+      "reader_audit": {
+        "format": "BLF",
+        "complete": true,
+        "object_types": {
+          "65": 5,
+          "86": 10765,
+          "4": 102,
+          "115": 2
+        },
+        "header_versions": {
+          "1": 10874
+        },
+        "containers": 7,
+        "frames": 10765,
+        "can_statistics_records": 102,
+        "statistic_error_frame_sum": 0,
+        "statistic_overload_frame_sum": 0,
+        "bus_load_percent_min": 0.24,
+        "bus_load_percent_max": 2.73,
+        "header_object_count": 10871,
+        "header_file_bytes": 105410,
+        "header_span_s": 102.41,
+        "header_timezone": "unspecified",
+        "parsed_inner_objects": 10874,
+        "object_count_note": "Header and parsed object counts may use different metadata counting conventions. Inventory is retained; CAN extraction errors fail explicitly."
+      },
+      "expected_state_sequence_verified": true,
+      "cases": [
+        {
+          "case": "Brake-origin fault",
+          "scheduled_start_s": 10,
+          "scheduled_end_s": 20,
+          "offline_confirmed_state": 2,
+          "offline_confirmation_s": 10.10524,
+          "normal_recovery_s": 20.20524,
+          "scope": "Trace-derived observer decisions; not captured live Write/CPU latency"
+        },
+        {
+          "case": "Dashboard-origin fault",
+          "scheduled_start_s": 30,
+          "scheduled_end_s": 40,
+          "offline_confirmed_state": 3,
+          "offline_confirmation_s": 30.105240000000002,
+          "normal_recovery_s": 40.205239999999996,
+          "scope": "Trace-derived observer decisions; not captured live Write/CPU latency"
+        },
+        {
+          "case": "Conflicting faults",
+          "scheduled_start_s": 50,
+          "scheduled_end_s": 55,
+          "offline_confirmed_state": 4,
+          "offline_confirmation_s": 50.00524,
+          "normal_recovery_s": 55.205239999999996,
+          "scope": "Trace-derived observer decisions; not captured live Write/CPU latency"
+        },
+        {
+          "case": "Brake input missing",
+          "scheduled_start_s": 65,
+          "scheduled_end_s": 70,
+          "offline_confirmed_state": 5,
+          "offline_confirmation_s": 65.10524,
+          "normal_recovery_s": 70.20524,
+          "scope": "Trace-derived observer decisions; not captured live Write/CPU latency"
+        }
+      ],
+      "all_transitions": [
+        {
+          "time_s": 0.0,
+          "state": 0,
+          "label": "WAITING"
+        },
+        {
+          "time_s": 0.30524,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 10.10524,
+          "state": 2,
+          "label": "BRAKE_DATA_PATH_PROBABLE_ORIGIN"
+        },
+        {
+          "time_s": 20.20524,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 30.105240000000002,
+          "state": 3,
+          "label": "DASHBOARD_OUTPUT_PROBABLE_ORIGIN"
+        },
+        {
+          "time_s": 40.205239999999996,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 50.00524,
+          "state": 4,
+          "label": "MULTIPLE_OR_UNRESOLVED"
+        },
+        {
+          "time_s": 55.205239999999996,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 65.10524,
+          "state": 5,
+          "label": "INPUT_REFERENCE_UNRESOLVED"
+        },
+        {
+          "time_s": 70.20524,
+          "state": 1,
+          "label": "NORMAL"
+        }
+      ]
+    },
+    {
+      "recording": "Localizationfast.blf",
+      "source_sha256": "cea1c9f7cfc429fae2b0d97446500fd2a4294f1183bccd61af11fd2df55e8720",
+      "source_path": "/Users/harris/Downloads/Localizationfast.blf",
+      "retained_copy": "Evidence/03_CAN_Logs/Localization_v2/Localizationfast.blf",
+      "frames": 1619886,
+      "first_frame_s": 0.01025,
+      "last_frame_s": 14730.790248,
+      "measurement_span_s": 14730.779998,
+      "largest_global_interarrival_ms": 100.008,
+      "counts": [
+        {
+          "channel": 1,
+          "can_id": "0x120",
+          "direction": "Tx",
+          "dlc": 8,
+          "frames": 1472579
+        },
+        {
+          "channel": 1,
+          "can_id": "0x200",
+          "direction": "Tx",
+          "dlc": 8,
+          "frames": 147307
+        }
+      ],
+      "stream_timing": {
+        "0x120": {
+          "intervals": 1472578,
+          "mean_ms": 10.003395404522205,
+          "min_ms": 9.99,
+          "max_ms": 5010.002,
+          "jitter_std_us": 4120.320002547934,
+          "interval_rate_hz": 99.96605747963666
+        },
+        "0x200": {
+          "intervals": 147306,
+          "mean_ms": 99.9999999456918,
+          "min_ms": 99.992,
+          "max_ms": 100.008,
+          "jitter_std_us": 2.126796768401704,
+          "interval_rate_hz": 10.00000000543082
+        }
+      },
+      "timing_excluding_intervals_100ms_or_longer": {
+        "0x120": {
+          "intervals": 1472577,
+          "mean_ms": 9.999999997285638,
+          "min_ms": 9.99,
+          "max_ms": 10.008,
+          "jitter_std_us": 2.3388896091119933,
+          "interval_rate_hz": 100.00000002714361
+        },
+        "0x200": {
+          "intervals": 47426,
+          "mean_ms": 99.9974987137856,
+          "min_ms": 99.992,
+          "max_ms": 99.998,
+          "jitter_std_us": 1.0032463388412811,
+          "interval_rate_hz": 10.000250134878028
+        }
+      },
+      "dashboard_versions": {
+        "2": 147307
+      },
+      "dashboard_validity": {
+        "1": 147258,
+        "0": 49
+      },
+      "parent_match_counts_when_input_valid": {
+        "1": 147258
+      },
+      "parent_match_error_mean_ms": 0.9995491586281968,
+      "parent_match_error_max_ms": 1.0100000000093132,
+      "Brake_counter_transitions": 1472578,
+      "Brake_counter_violations": 0,
+      "Brake_counter_wraps": 5752,
+      "independent_reader": {
+        "name": "python-can",
+        "version": "4.6.1",
+        "all_frame_fields_match": true,
+        "max_epoch_float_timestamp_error_ns": 118.8359375,
+        "allowed_timestamp_error_ns": 600
+      },
+      "reader_audit": {
+        "format": "BLF",
+        "complete": true,
+        "object_types": {
+          "65": 5,
+          "86": 1619886,
+          "4": 14730,
+          "115": 11
+        },
+        "header_versions": {
+          "1": 1634632
+        },
+        "containers": 702,
+        "frames": 1619886,
+        "can_statistics_records": 14730,
+        "statistic_error_frame_sum": 0,
+        "statistic_overload_frame_sum": 0,
+        "bus_load_percent_min": 0.24,
+        "bus_load_percent_max": 2.73,
+        "header_object_count": 1634620,
+        "header_file_bytes": 15644056,
+        "header_span_s": 14730.79,
+        "header_timezone": "unspecified",
+        "parsed_inner_objects": 1634632,
+        "object_count_note": "Header and parsed object counts may use different metadata counting conventions. Inventory is retained; CAN extraction errors fail explicitly."
+      },
+      "expected_state_sequence_verified": true,
+      "cases": [
+        {
+          "case": "Brake-origin fault",
+          "scheduled_start_s": 10,
+          "scheduled_end_s": 20,
+          "offline_confirmed_state": 2,
+          "offline_confirmation_s": 10.10524,
+          "normal_recovery_s": 20.20524,
+          "scope": "Trace-derived observer decisions; not captured live Write/CPU latency"
+        },
+        {
+          "case": "Dashboard-origin fault",
+          "scheduled_start_s": 30,
+          "scheduled_end_s": 40,
+          "offline_confirmed_state": 3,
+          "offline_confirmation_s": 30.105240000000002,
+          "normal_recovery_s": 40.205239999999996,
+          "scope": "Trace-derived observer decisions; not captured live Write/CPU latency"
+        },
+        {
+          "case": "Conflicting faults",
+          "scheduled_start_s": 50,
+          "scheduled_end_s": 55,
+          "offline_confirmed_state": 4,
+          "offline_confirmation_s": 50.00524,
+          "normal_recovery_s": 55.205239999999996,
+          "scope": "Trace-derived observer decisions; not captured live Write/CPU latency"
+        },
+        {
+          "case": "Brake input missing",
+          "scheduled_start_s": 65,
+          "scheduled_end_s": 70,
+          "offline_confirmed_state": 5,
+          "offline_confirmation_s": 65.10524,
+          "normal_recovery_s": 70.20524,
+          "scope": "Trace-derived observer decisions; not captured live Write/CPU latency"
+        }
+      ],
+      "all_transitions": [
+        {
+          "time_s": 0.0,
+          "state": 0,
+          "label": "WAITING"
+        },
+        {
+          "time_s": 0.30524,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 10.10524,
+          "state": 2,
+          "label": "BRAKE_DATA_PATH_PROBABLE_ORIGIN"
+        },
+        {
+          "time_s": 20.20524,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 30.105240000000002,
+          "state": 3,
+          "label": "DASHBOARD_OUTPUT_PROBABLE_ORIGIN"
+        },
+        {
+          "time_s": 40.205239999999996,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 50.00524,
+          "state": 4,
+          "label": "MULTIPLE_OR_UNRESOLVED"
+        },
+        {
+          "time_s": 55.205239999999996,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 65.10524,
+          "state": 5,
+          "label": "INPUT_REFERENCE_UNRESOLVED"
+        },
+        {
+          "time_s": 70.20524,
+          "state": 1,
+          "label": "NORMAL"
+        }
+      ],
+      "comparison_to_short_recording": {
+        "frames_compared": 10765,
+        "first_metadata_or_payload_difference_index": null,
+        "first_timestamp_or_metadata_or_payload_difference_index": null,
+        "caution": "Same scripted scenario; matching content or additional simulation time does not establish independent scenario diversity or wall-clock realtime performance."
+      }
+    }
+  ],
+  "total_frame_records_read": 1630651,
+  "short_capture_is_exact_frame_timestamp_prefix_of_long_capture": true,
+  "nonduplicated_frame_records_across_these_files": 1619886,
+  "expected_state_sequence": [
+    0,
+    1,
+    2,
+    1,
+    3,
+    1,
+    4,
+    1,
+    5,
+    1
+  ],
+  "scope": "Two actual CANoe recordings of the same automatic scripted dependency test; offline diagnosis reproduced and independently decoded. Native online observer display/timing and broader generalization not independently measured."
+}

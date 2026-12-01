@@ -1,0 +1,105 @@
+{
+  "status": "passed",
+  "provenance": "SYNTHETIC HOST MODEL; not CANoe or hardware measurements",
+  "method": "Converted source/observer functions and timer bodies to C; synchronous 100-second scheduler; frame-by-frame checks and unchanged offline detector comparison. No bus arbitration.",
+  "source_hashes": {
+    "ECU_Write_Monitor.can": "0814416d439fe3f259ffddaa1a807784c8276cef1c6d183f8f2f95c631c1ec66",
+    "Multi_Fault_Demo_Source.can": "58b66565b14f6cbd34090e868d0a9e48ce3c0e4c268e1bd5a8a49b800081194f"
+  },
+  "CAPL_compiled_in_CANoe": false,
+  "executed_in_CANoe": false,
+  "modeled_duration_s": 100,
+  "frames": 21000,
+  "modeled_counts": {
+    "0x100": 9500,
+    "0x120": 9500,
+    "0x140": 1000,
+    "0x200": 1000
+  },
+  "fault_windows_s": {
+    "Engine_timing": [
+      20,
+      30
+    ],
+    "Brake_timing": [
+      40,
+      50
+    ],
+    "Engine_counter_frozen": [
+      60,
+      70
+    ],
+    "Engine_RPM_7000": [
+      80,
+      90
+    ]
+  },
+  "host_alerts": [
+    {
+      "time_s": 20.02,
+      "ECU": "EngineECU",
+      "CAN_ID": "0x100",
+      "rule": "PERIOD"
+    },
+    {
+      "time_s": 40.02,
+      "ECU": "BrakeECU",
+      "CAN_ID": "0x120",
+      "rule": "PERIOD"
+    },
+    {
+      "time_s": 60.01,
+      "ECU": "EngineECU",
+      "CAN_ID": "0x100",
+      "rule": "COUNTER_REPEAT"
+    },
+    {
+      "time_s": 80.0,
+      "ECU": "EngineECU",
+      "CAN_ID": "0x100",
+      "rule": "RPM_RANGE"
+    }
+  ],
+  "host_recoveries": [
+    {
+      "time_s": 30.03,
+      "ECU": "EngineECU",
+      "CAN_ID": "0x100",
+      "rule": "PERIOD"
+    },
+    {
+      "time_s": 50.03,
+      "ECU": "BrakeECU",
+      "CAN_ID": "0x120",
+      "rule": "PERIOD"
+    },
+    {
+      "time_s": 70.03,
+      "ECU": "EngineECU",
+      "CAN_ID": "0x100",
+      "rule": "COUNTER_REPEAT"
+    },
+    {
+      "time_s": 90.02,
+      "ECU": "EngineECU",
+      "CAN_ID": "0x100",
+      "rule": "RPM_RANGE"
+    }
+  ],
+  "alert_episodes": 4,
+  "recovery_events": 4,
+  "unexpected_rule_violations": 0,
+  "all_rule_states_normal_at_end": true,
+  "offline_comparison": {
+    "anomaly_event_groups": 4,
+    "coverage_event_groups": 0,
+    "no_unexpected_keys_or_windows": true
+  },
+  "BLF": "Multi_Fault_Replay/SYNTHETIC_four_faults_hostmodel.blf",
+  "BLF_sha256": "230464bce7a4fda40bcc6b64df1ef84fdc32f890ec6cead2a7d4af0c53c95b28",
+  "limitations": [
+    "Host-model times are not measured CANoe/hardware latency.",
+    "The source is one CAPL node representing four message streams.",
+    "Replay encodes faults but does not issue live injection announcements."
+  ]
+}

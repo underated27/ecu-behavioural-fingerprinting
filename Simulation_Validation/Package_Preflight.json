@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "generated_BLF_hashes_verified": 45,
+  "labels_present": 45,
+  "original_detector_matches_frozen_hash": true,
+  "original_baseline_matches_frozen_hash": true,
+  "software_runs_passed": 45,
+  "generated_frames": 1234092,
+  "CANoe_replay_performed": false,
+  "hardware_ready": false
+}

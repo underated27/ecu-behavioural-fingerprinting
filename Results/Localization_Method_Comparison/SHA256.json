@@ -1,0 +1,11 @@
+{
+  "Comparison.md": "5e42fdf4f190221a63f8f3953c99deda1d467c743e2f6272c767a78bf1e14f88",
+  "Comparison_Summary.json": "7315e04e4587b9973f330febb35fb85d87f726b559a7dc71bf5a26e5187bfdf5",
+  "compare_methods.py": "c6788957a5cceb70d23db6bc63599b62d7152918d98e1817e1967733375e51f6",
+  "comparison_metrics.csv": "c7ba8fc44bb2327374319c57ede94ef4a628d889a596e7f820bedf09611006b0",
+  "dashboard_decisions_80s.csv": "cb1ec296804766f9f4968b2486a24c082e9ff86d09b5f5877a090714ebfa275d",
+  "dependency_aware_transitions.csv": "f30ed7c6e04dd4849cb9d1e90a21cc85f7fe670f36d42e800d18559a19dccf36",
+  "independent_checks_transitions.csv": "1b0e9c30fb3e3a98592e163ec89ac55d4d2f3dec49839880dcb436eafc0281eb",
+  "per_case_comparison.csv": "ea4eb1ed670c108e32cc0c1445b4db263a4121d0fb77dcd079acda7b4f39fdf2",
+  "upstream_first_transitions.csv": "2b932acf0f0b1c7621128e26daced5e5d9d2707cf7ddde589d9d3dcd592264a7"
+}

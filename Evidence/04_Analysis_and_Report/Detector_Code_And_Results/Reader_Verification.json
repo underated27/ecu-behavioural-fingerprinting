@@ -1,0 +1,25 @@
+{
+  "status": "all_match",
+  "cases": [
+    {
+      "dataset": "normal",
+      "exact_frame_matches": 238284,
+      "reference": "integer scan crosschecked with python-can 4.6.1"
+    },
+    {
+      "dataset": "engine_period",
+      "exact_frame_matches": 469495,
+      "reference": "integer scan crosschecked with python-can 4.6.1"
+    },
+    {
+      "dataset": "counter_frozen",
+      "exact_frame_matches": 1518510,
+      "reference": "integer scan crosschecked with python-can 4.6.1"
+    },
+    {
+      "dataset": "rpm7000",
+      "exact_frame_matches": 698656,
+      "reference": "integer scan crosschecked with python-can 4.6.1"
+    }
+  ]
+}

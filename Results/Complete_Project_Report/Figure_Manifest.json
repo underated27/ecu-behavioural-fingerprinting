@@ -1,0 +1,142 @@
+[
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Screenshots/03_Fault_Injection_Panel_Controls.jpeg",
+    "caption": "Actual supplied panel screenshot. Six initial fault controls and two commands are visible; optional input-value boxes help confirm the bound variables."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Screenshots/02_Four_ECUs_With_Separate_Monitor.jpeg",
+    "caption": "Latest architecture screenshot: Engine, Brake, Body and Dashboard remain separate simulation nodes, with a fifth passive Monitor connected to CAN1."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Selected_Video_Frames/01_All_Four_ECUs_Normal.png",
+    "caption": "Actual close-view video frame at playback 11.863 s. The Write window shows a NORMAL snapshot for all four ECUs; panel inputs are OFF. Trace and the snapshot are not necessarily at identical times."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Selected_Video_Frames/01_All_Four_ECUs_Normal.png",
+    "crop_top_left_px": [
+      0,
+      32,
+      710,
+      350
+    ],
+    "caption": "Enlarged Write portion of the same unaltered source frame; no result text was recreated."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Screenshots/05_Engine_Frozen_Counter_Write_Alert.jpeg",
+    "caption": "Actual uploaded Write alert: CAN ID 0x100, EngineECU, COUNTER_REPEAT, observed step 0; displayed detection time 48.340 s."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Selected_Video_Frames/09_Frozen_Counter_Alert_With_Four_Nodes.png",
+    "caption": "A separate activation in the full-view video (playback 167.173 s) shows all nodes, the panel input at 1, the alert and the frozen-counter trace/graph."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Selected_Video_Frames/02_Engine_RPM_7000_And_Anomaly.png",
+    "caption": "Close-view video playback 30.844 s: EngineRPM 7000 is decoded in Trace and EngineECU is ANOMALY."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Selected_Video_Frames/03_In_Range_RPM_Jumps_And_Anomaly.png",
+    "caption": "Playback 40.334 s: RPM-jump control is enabled; oscillation appears in the graph and EngineECU is ANOMALY while the other statuses remain normal."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Selected_Video_Frames/04_Body_Messages_Stopped_And_Anomaly.png",
+    "caption": "Playback 59.315 s: BodyECU is ANOMALY while Engine, Brake and Dashboard remain NORMAL; the last Body Trace row is older than the ongoing streams."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Selected_Video_Frames/05_Brake_Speed_200_And_Anomaly.png",
+    "caption": "Playback 68.805 s: VehicleSpeed 200 km/h is visible and BrakeECU is identified as ANOMALY."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Selected_Video_Frames/07_Dashboard_Reserved_Bit_And_Anomaly.png",
+    "caption": "Playback 87.786 s: Dashboard byte0 is 02 and DashboardECU is ANOMALY. WarningLamp remains 0 because the changed bit is reserved bit1."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Screenshots/08_Engine_Counter_Recovery_Write_Message.jpeg",
+    "caption": "Actual screenshot displays COUNTER_REPEAT recovery at 38.120 s and confirmation after three valid observations. It is not a chronological pair with the separate 48.340-s alert screenshot."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Selected_Video_Frames/06_Brake_Speed_Range_Recovery.png",
+    "crop_top_left_px": [
+      0,
+      28,
+      710,
+      347
+    ],
+    "caption": "Actual video Write enlargement: Brake SPEED_RANGE recovery displayed at measurement time 72.590 s; playback seek position 78.296 s."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Selected_Video_Frames/10_All_Four_Normal_After_Fault_Sequence.png",
+    "caption": "Later full-view video snapshot (playback 191.638 s) shows all four NORMAL after the fault sequence."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Screenshots/01_Original_Four_ECUs_Normal_Driving.jpeg",
+    "caption": "01_Original_Four_ECUs_Normal_Driving.jpeg - Four original ECU nodes, CAN Trace and driving graphs; no monitor visible in this capture."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Screenshots/04_Four_CAN_IDs_Decoded_Trace.jpeg",
+    "caption": "04_Four_CAN_IDs_Decoded_Trace.jpeg - Trace showing IDs 0x100, 0x120, 0x140, 0x200 and decoded signals."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Screenshots/06_Engine_Frozen_Counter_Write_Alert_Alternative.jpeg",
+    "caption": "06_Engine_Frozen_Counter_Write_Alert_Alternative.jpeg - Alternative crop of the Engine COUNTER_REPEAT alert; not an independent fault run."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Screenshots/07_Engine_Anomaly_Other_ECUs_Normal.jpeg",
+    "caption": "07_Engine_Anomaly_Other_ECUs_Normal.jpeg - Write snapshot identifies EngineECU ANOMALY; other three NORMAL. Snapshot and Trace timestamps differ."
+  },
+  {
+    "path": "Evidence/01_Latest_Panel_Demo/Screenshots/09_Panel_Demo_End_Of_Run_Summary.jpeg",
+    "caption": "09_Panel_Demo_End_Of_Run_Summary.jpeg - End-of-measurement summary lists multiple rule types; truncated counts are not transcribed as measured totals."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Screenshots/01_Earlier_Combined_Source_And_Monitor.png",
+    "caption": "01_Earlier_Combined_Source_And_Monitor.png - Earlier combined traffic-source/monitor arrangement, not the latest four-transmitter architecture."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Screenshots/02_DBC_Signal_Definitions.png",
+    "caption": "02_DBC_Signal_Definitions.png - DBC signal definitions and message layout."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Screenshots/03_Original_Four_ECU_Driving_Graphs.png",
+    "caption": "03_Original_Four_ECU_Driving_Graphs.png - Original four ECU programs and normal driving graphs."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Selected_Video_Frames/multi_brake_alert.png",
+    "caption": "multi brake alert.png - actual recorded CANoe frame; full-resolution source retained in Evidence."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Selected_Video_Frames/multi_brake_recovery.png",
+    "caption": "multi brake recovery.png - actual recorded CANoe frame; full-resolution source retained in Evidence."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Selected_Video_Frames/multi_counter_alert.png",
+    "caption": "multi counter alert.png - actual recorded CANoe frame; full-resolution source retained in Evidence."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Selected_Video_Frames/multi_counter_recovery.png",
+    "caption": "multi counter recovery.png - actual recorded CANoe frame; full-resolution source retained in Evidence."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Selected_Video_Frames/multi_engine_alert.png",
+    "caption": "multi engine alert.png - actual recorded CANoe frame; full-resolution source retained in Evidence."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Selected_Video_Frames/multi_engine_recovery.png",
+    "caption": "multi engine recovery.png - actual recorded CANoe frame; full-resolution source retained in Evidence."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Selected_Video_Frames/multi_rpm_alert.png",
+    "caption": "multi rpm alert.png - actual recorded CANoe frame; full-resolution source retained in Evidence."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Selected_Video_Frames/multi_rpm_recovery.png",
+    "caption": "multi rpm recovery.png - actual recorded CANoe frame; full-resolution source retained in Evidence."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Selected_Video_Frames/single_brake_alert.png",
+    "caption": "single brake alert.png - actual recorded CANoe frame; full-resolution source retained in Evidence."
+  },
+  {
+    "path": "Evidence/02_Earlier_CANoe_Demos/Selected_Video_Frames/single_brake_recovery.png",
+    "caption": "single brake recovery.png - actual recorded CANoe frame; full-resolution source retained in Evidence."
+  }
+]

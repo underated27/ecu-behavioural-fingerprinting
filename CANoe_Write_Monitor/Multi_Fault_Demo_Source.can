@@ -1,0 +1,174 @@
+/*@!Encoding:1252*/
+// Presentation traffic source: four project IDs from ONE CAPL node.
+// Use simulated CAN1 only. Disable original ECU transmitters and Replay Blocks.
+// Pair with ECU_Write_Monitor.can as a separate observer on the same CAN1.
+// Sequential faults: Engine period 20..30 s; Brake period 40..50 s;
+// Engine counter freeze 60..70 s; Engine RPM 7000 at 80..90 s.
+// Separate normal recovery windows; record at least 100 simulation seconds.
+// Actual CANoe compilation/replay validation is still required.
+includes
+{
+}
+variables
+{
+  msTimer engineTxTimer;
+  msTimer brakeTxTimer;
+  msTimer bodyTxTimer;
+  msTimer dashboardTxTimer;
+  message CAN1.0x100 demoEngine = {dlc = 8};
+  message CAN1.0x120 demoBrake = {dlc = 8};
+  message CAN1.0x140 demoBody = {dlc = 8};
+  message CAN1.0x200 demoDashboard = {dlc = 8};
+  long demoRPM;
+  long demoSpeed;
+  long demoBrakeApplied;
+  long demoEngineCounter;
+  long demoBrakeCounter;
+  long demoBrakePeriod;
+  long demoEnginePeriod;
+  long demoFaultMode;
+  char demoFaultNames[5][40] = {"NONE", "Engine ECU Timing Fault", "Brake ECU Timing Fault", "Engine Counter Frozen", "Engine RPM 7000"};
+}
+
+void updateDemoValues(double nowMs)
+{
+  long tick;
+  long phase;
+  long step;
+  tick = nowMs / 100.0;
+  phase = (tick / 50) % 5;
+  step = tick % 50 + 1;
+  demoRPM = 900;
+  demoSpeed = 0;
+  demoBrakeApplied = phase >= 3;
+  if (phase == 1)
+  {
+    demoRPM = 900 + 50 * step;
+    if (demoRPM > 2500) demoRPM = 2500;
+    demoSpeed = 2 * step;
+    if (demoSpeed > 50) demoSpeed = 50;
+  }
+  else if (phase == 2)
+  {
+    demoRPM = 2500;
+    demoSpeed = 50;
+  }
+  else if (phase == 3)
+  {
+    demoRPM = 2500 - 50 * step;
+    if (demoRPM < 900) demoRPM = 900;
+    demoSpeed = 50 - 2 * step;
+    if (demoSpeed < 0) demoSpeed = 0;
+  }
+  if (demoFaultMode == 4) demoRPM = 7000;
+}
+
+void updateFaultSchedule(double nowMs)
+{
+  long requestedMode;
+  requestedMode = 0;
+  if (nowMs >= 20000.0 && nowMs < 30000.0) requestedMode = 1;
+  else if (nowMs >= 40000.0 && nowMs < 50000.0) requestedMode = 2;
+  else if (nowMs >= 60000.0 && nowMs < 70000.0) requestedMode = 3;
+  else if (nowMs >= 80000.0 && nowMs < 90000.0) requestedMode = 4;
+  if (requestedMode == demoFaultMode) return;
+
+  if (demoFaultMode != 0)
+  {
+    write("==========================================");
+    write("              FAULT REMOVAL");
+    write("==========================================");
+    write("Remove %s", demoFaultNames[demoFaultMode]);
+    write("Restoration Time: %.3f s", nowMs / 1000.0);
+    write("Recovery is confirmed independently by the observer.");
+    write("==========================================");
+    write("");
+  }
+  demoFaultMode = requestedMode;
+  demoEnginePeriod = 10;
+  demoBrakePeriod = 10;
+  if (demoFaultMode == 1) demoEnginePeriod = 20;
+  if (demoFaultMode == 2) demoBrakePeriod = 20;
+
+  if (demoFaultMode != 0)
+  {
+    write("==========================================");
+    write("             FAULT INJECTION");
+    write("==========================================");
+    write("");
+    write("Inject %s", demoFaultNames[demoFaultMode]);
+    if (demoFaultMode == 2) write("CAN ID          : 0x120");
+    else write("CAN ID          : 0x100");
+    if (demoFaultMode == 1 || demoFaultMode == 2)
+      write("Commanded Period: 20 ms (previously 10 ms)");
+    else if (demoFaultMode == 3)
+      write("Command         : hold EngineCounter constant while transmitting");
+    else if (demoFaultMode == 4)
+      write("Commanded RPM   : 7000");
+    write("Injection Time  : %.3f s", nowMs / 1000.0);
+    write("Source          : live CAPL multi-fault demo traffic generator");
+    write("==========================================");
+    write("");
+  }
+}
+
+on start
+{
+  long i;
+  demoEngineCounter = 0;
+  demoBrakeCounter = 0;
+  demoBrakePeriod = 10;
+  demoFaultMode = 0;
+  demoEnginePeriod = 10;
+  for (i = 0; i < 8; i++)
+  {
+    demoEngine.byte(i) = 0;
+    demoBrake.byte(i) = 0;
+    demoBody.byte(i) = 0;
+    demoDashboard.byte(i) = 0;
+  }
+  write("[DEMO SOURCE] Four project IDs; four sequential faults with recovery windows. One CAPL source, not four physical ECUs.");
+  write("[DEMO SOURCE] Run at least 100 simulation seconds. Disable this source before independent normal validation.");
+  setTimer(engineTxTimer, 10);
+  setTimer(brakeTxTimer, 10);
+  setTimer(bodyTxTimer, 100);
+  setTimer(dashboardTxTimer, 100);
+}
+
+on timer engineTxTimer
+{
+  updateFaultSchedule(timeNow() / 100.0);
+  updateDemoValues(timeNow() / 100.0);
+  demoEngine.byte(0) = demoRPM & 0xFF;
+  demoEngine.byte(1) = (demoRPM >> 8) & 0xFF;
+  demoEngine.byte(3) = 85;
+  demoEngine.byte(4) = demoEngineCounter;
+  output(demoEngine);
+  if (demoFaultMode != 3) demoEngineCounter = (demoEngineCounter + 1) % 256;
+  setTimer(engineTxTimer, demoEnginePeriod);
+}
+
+on timer brakeTxTimer
+{
+  updateFaultSchedule(timeNow() / 100.0);
+  updateDemoValues(timeNow() / 100.0);
+  demoBrake.byte(0) = demoBrakeApplied;
+  demoBrake.byte(1) = demoSpeed & 0xFF;
+  demoBrake.byte(2) = (demoSpeed >> 8) & 0xFF;
+  demoBrake.byte(4) = demoBrakeCounter;
+  output(demoBrake);
+  demoBrakeCounter = (demoBrakeCounter + 1) % 256;
+  setTimer(brakeTxTimer, demoBrakePeriod);
+}
+
+on timer bodyTxTimer
+{
+  output(demoBody);
+  setTimer(bodyTxTimer, 100);
+}
+
+on timer dashboardTxTimer
+{
+  output(demoDashboard);
+  setTimer(dashboardTxTimer, 100);
+}

@@ -1,0 +1,2398 @@
+time_s,phase_start_s,phase_end_s,injection,method,state,outcome,selected_owners,stable_scoring_window
+0.10525,0.0,10.0,none,Independent checks + owner mapping,0,WAITING,,False
+0.10525,0.0,10.0,none,Upstream-first heuristic,0,WAITING,,False
+0.10525,0.0,10.0,none,Dependency-aware observer,0,WAITING,,False
+0.20524,0.0,10.0,none,Independent checks + owner mapping,0,WAITING,,False
+0.20524,0.0,10.0,none,Upstream-first heuristic,0,WAITING,,False
+0.20524,0.0,10.0,none,Dependency-aware observer,0,WAITING,,False
+0.30524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,False
+0.30524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,False
+0.30524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,False
+0.40524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,False
+0.40524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,False
+0.40524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,False
+0.50524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+0.50524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+0.50524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+0.60524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+0.60524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+0.60524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+0.70524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+0.70524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+0.70524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+0.80524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+0.80524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+0.80524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+0.90524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+0.90524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+0.90524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+1.00524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+1.00524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+1.00524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+1.10524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+1.10524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+1.10524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+1.20524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+1.20524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+1.20524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+1.30524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+1.30524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+1.30524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+1.40525,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+1.40525,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+1.40525,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+1.50524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+1.50524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+1.50524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+1.60524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+1.60524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+1.60524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+1.70524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+1.70524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+1.70524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+1.80524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+1.80524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+1.80524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+1.90524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+1.90524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+1.90524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+2.00524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+2.00524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+2.00524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+2.10524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+2.10524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+2.10524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+2.20524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+2.20524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+2.20524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+2.30524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+2.30524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+2.30524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+2.40524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+2.40524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+2.40524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+2.50524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+2.50524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+2.50524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+2.60524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+2.60524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+2.60524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+2.70524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+2.70524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+2.70524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+2.80525,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+2.80525,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+2.80525,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+2.90524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+2.90524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+2.90524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+3.00524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+3.00524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+3.00524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+3.10524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+3.10524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+3.10524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+3.20524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+3.20524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+3.20524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+3.30525,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+3.30525,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+3.30525,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+3.40524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+3.40524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+3.40524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+3.50524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+3.50524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+3.50524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+3.60524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+3.60524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+3.60524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+3.70524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+3.70524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+3.70524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+3.80524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+3.80524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+3.80524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+3.90524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+3.90524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+3.90524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+4.00524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+4.00524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+4.00524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+4.10524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+4.10524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+4.10524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+4.20524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+4.20524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+4.20524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+4.30524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+4.30524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+4.30524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+4.40524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+4.40524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+4.40524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+4.50525,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+4.50525,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+4.50525,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+4.60524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+4.60524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+4.60524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+4.70524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+4.70524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+4.70524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+4.80524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+4.80524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+4.80524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+4.90524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+4.90524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+4.90524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+5.00524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+5.00524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+5.00524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+5.10525,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+5.10525,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+5.10525,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+5.20524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+5.20524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+5.20524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+5.30524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+5.30524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+5.30524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+5.40524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+5.40524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+5.40524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+5.50524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+5.50524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+5.50524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+5.60524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+5.60524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+5.60524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+5.70524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+5.70524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+5.70524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+5.80524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+5.80524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+5.80524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+5.90524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+5.90524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+5.90524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+6.00524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+6.00524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+6.00524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+6.10524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+6.10524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+6.10524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+6.20524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+6.20524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+6.20524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+6.30524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+6.30524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+6.30524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+6.40524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+6.40524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+6.40524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+6.50524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+6.50524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+6.50524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+6.60524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+6.60524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+6.60524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+6.70524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+6.70524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+6.70524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+6.80524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+6.80524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+6.80524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+6.90524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+6.90524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+6.90524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+7.00524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+7.00524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+7.00524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+7.10524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+7.10524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+7.10524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+7.20524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+7.20524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+7.20524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+7.30524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+7.30524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+7.30524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+7.40524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+7.40524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+7.40524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+7.50524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+7.50524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+7.50524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+7.60524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+7.60524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+7.60524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+7.70524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+7.70524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+7.70524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+7.80524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+7.80524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+7.80524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+7.90524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+7.90524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+7.90524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+8.00524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+8.00524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+8.00524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+8.10524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+8.10524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+8.10524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+8.20524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+8.20524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+8.20524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+8.30524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+8.30524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+8.30524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+8.40524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+8.40524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+8.40524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+8.50524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+8.50524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+8.50524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+8.60524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+8.60524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+8.60524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+8.70524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+8.70524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+8.70524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+8.80524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+8.80524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+8.80524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+8.90524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+8.90524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+8.90524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+9.00524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+9.00524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+9.00524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+9.10524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+9.10524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+9.10524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+9.20524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+9.20524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+9.20524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+9.30524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+9.30524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+9.30524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+9.40524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+9.40524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+9.40524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+9.50524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+9.50524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+9.50524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+9.60524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+9.60524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+9.60524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+9.70524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+9.70524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+9.70524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+9.80524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+9.80524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+9.80524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+9.90524,0.0,10.0,none,Independent checks + owner mapping,1,NORMAL,,True
+9.90524,0.0,10.0,none,Upstream-first heuristic,1,NORMAL,,True
+9.90524,0.0,10.0,none,Dependency-aware observer,1,NORMAL,,True
+10.00524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,1,NORMAL,,False
+10.00524,10.0,20.0,Brake speed 200,Upstream-first heuristic,1,NORMAL,,False
+10.00524,10.0,20.0,Brake speed 200,Dependency-aware observer,1,NORMAL,,False
+10.10524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,False
+10.10524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,False
+10.10524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,False
+10.20524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,False
+10.20524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,False
+10.20524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,False
+10.30524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,False
+10.30524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,False
+10.30524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,False
+10.40525,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,False
+10.40525,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,False
+10.40525,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,False
+10.50524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+10.50524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+10.50524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+10.60524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+10.60524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+10.60524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+10.70524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+10.70524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+10.70524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+10.80524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+10.80524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+10.80524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+10.90524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+10.90524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+10.90524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+11.00524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+11.00524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+11.00524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+11.10524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+11.10524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+11.10524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+11.20524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+11.20524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+11.20524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+11.30524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+11.30524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+11.30524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+11.40524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+11.40524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+11.40524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+11.50524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+11.50524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+11.50524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+11.60524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+11.60524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+11.60524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+11.70524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+11.70524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+11.70524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+11.80524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+11.80524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+11.80524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+11.90524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+11.90524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+11.90524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+12.00524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+12.00524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+12.00524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+12.10524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+12.10524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+12.10524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+12.20524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+12.20524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+12.20524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+12.30524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+12.30524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+12.30524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+12.40524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+12.40524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+12.40524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+12.50524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+12.50524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+12.50524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+12.60524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+12.60524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+12.60524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+12.70524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+12.70524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+12.70524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+12.80524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+12.80524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+12.80524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+12.90524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+12.90524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+12.90524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+13.00524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+13.00524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+13.00524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+13.10524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+13.10524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+13.10524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+13.20524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+13.20524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+13.20524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+13.30524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+13.30524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+13.30524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+13.40524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+13.40524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+13.40524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+13.50524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+13.50524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+13.50524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+13.60524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+13.60524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+13.60524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+13.70524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+13.70524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+13.70524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+13.80524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+13.80524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+13.80524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+13.90524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+13.90524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+13.90524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+14.00524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+14.00524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+14.00524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+14.10524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+14.10524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+14.10524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+14.20524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+14.20524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+14.20524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+14.30524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+14.30524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+14.30524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+14.40524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+14.40524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+14.40524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+14.50524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+14.50524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+14.50524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+14.60524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+14.60524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+14.60524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+14.70524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+14.70524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+14.70524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+14.80524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+14.80524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+14.80524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+14.90524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+14.90524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+14.90524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+15.00524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+15.00524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+15.00524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+15.10524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+15.10524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+15.10524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+15.20524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+15.20524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+15.20524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+15.30524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+15.30524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+15.30524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+15.40524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+15.40524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+15.40524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+15.50524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+15.50524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+15.50524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+15.60524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+15.60524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+15.60524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+15.70524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+15.70524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+15.70524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+15.80524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+15.80524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+15.80524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+15.90524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+15.90524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+15.90524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+16.00524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+16.00524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+16.00524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+16.10524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+16.10524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+16.10524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+16.20524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+16.20524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+16.20524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+16.30524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+16.30524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+16.30524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+16.40524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+16.40524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+16.40524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+16.50524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+16.50524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+16.50524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+16.60524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+16.60524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+16.60524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+16.70524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+16.70524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+16.70524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+16.80524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+16.80524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+16.80524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+16.90524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+16.90524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+16.90524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+17.00524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+17.00524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+17.00524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+17.10524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+17.10524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+17.10524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+17.20524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+17.20524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+17.20524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+17.30524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+17.30524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+17.30524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+17.40524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+17.40524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+17.40524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+17.50524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+17.50524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+17.50524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+17.60524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+17.60524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+17.60524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+17.70524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+17.70524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+17.70524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+17.80524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+17.80524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+17.80524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+17.90524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+17.90524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+17.90524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+18.00524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+18.00524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+18.00524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+18.10524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+18.10524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+18.10524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+18.20524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+18.20524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+18.20524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+18.30524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+18.30524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+18.30524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+18.40524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+18.40524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+18.40524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+18.50524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+18.50524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+18.50524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+18.60524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+18.60524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+18.60524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+18.70524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+18.70524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+18.70524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+18.80524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+18.80524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+18.80524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+18.90524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+18.90524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+18.90524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+19.00524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+19.00524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+19.00524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+19.10524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+19.10524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+19.10524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+19.20524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+19.20524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+19.20524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+19.30524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+19.30524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+19.30524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+19.40524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+19.40524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+19.40524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+19.50524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+19.50524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+19.50524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+19.60525,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+19.60525,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+19.60525,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+19.70524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+19.70524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+19.70524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+19.80524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+19.80524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+19.80524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+19.90524,10.0,20.0,Brake speed 200,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+19.90524,10.0,20.0,Brake speed 200,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+19.90524,10.0,20.0,Brake speed 200,Dependency-aware observer,2,ATTRIBUTION,Brake,True
+20.00524,20.0,30.0,none,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,False
+20.00524,20.0,30.0,none,Upstream-first heuristic,2,ATTRIBUTION,Brake,False
+20.00524,20.0,30.0,none,Dependency-aware observer,2,ATTRIBUTION,Brake,False
+20.10524,20.0,30.0,none,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,False
+20.10524,20.0,30.0,none,Upstream-first heuristic,2,ATTRIBUTION,Brake,False
+20.10524,20.0,30.0,none,Dependency-aware observer,2,ATTRIBUTION,Brake,False
+20.20524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,False
+20.20524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,False
+20.20524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,False
+20.30524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,False
+20.30524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,False
+20.30524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,False
+20.40524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,False
+20.40524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,False
+20.40524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,False
+20.50524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+20.50524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+20.50524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+20.60525,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+20.60525,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+20.60525,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+20.70525,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+20.70525,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+20.70525,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+20.80525,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+20.80525,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+20.80525,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+20.90524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+20.90524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+20.90524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+21.00524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+21.00524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+21.00524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+21.10524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+21.10524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+21.10524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+21.20524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+21.20524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+21.20524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+21.30524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+21.30524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+21.30524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+21.40524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+21.40524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+21.40524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+21.50524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+21.50524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+21.50524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+21.60524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+21.60524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+21.60524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+21.70524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+21.70524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+21.70524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+21.80524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+21.80524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+21.80524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+21.90524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+21.90524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+21.90524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+22.00524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+22.00524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+22.00524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+22.10524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+22.10524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+22.10524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+22.20524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+22.20524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+22.20524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+22.30524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+22.30524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+22.30524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+22.40524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+22.40524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+22.40524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+22.50524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+22.50524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+22.50524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+22.60524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+22.60524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+22.60524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+22.70524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+22.70524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+22.70524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+22.80524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+22.80524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+22.80524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+22.90524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+22.90524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+22.90524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+23.00524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+23.00524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+23.00524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+23.10525,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+23.10525,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+23.10525,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+23.20524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+23.20524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+23.20524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+23.30525,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+23.30525,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+23.30525,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+23.40524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+23.40524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+23.40524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+23.50524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+23.50524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+23.50524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+23.60525,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+23.60525,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+23.60525,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+23.70524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+23.70524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+23.70524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+23.80524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+23.80524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+23.80524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+23.90524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+23.90524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+23.90524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+24.00524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+24.00524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+24.00524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+24.10524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+24.10524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+24.10524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+24.20524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+24.20524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+24.20524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+24.30525,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+24.30525,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+24.30525,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+24.40524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+24.40524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+24.40524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+24.50524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+24.50524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+24.50524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+24.60524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+24.60524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+24.60524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+24.70524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+24.70524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+24.70524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+24.80524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+24.80524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+24.80524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+24.90524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+24.90524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+24.90524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+25.00524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+25.00524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+25.00524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+25.10524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+25.10524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+25.10524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+25.20524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+25.20524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+25.20524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+25.30524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+25.30524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+25.30524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+25.40524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+25.40524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+25.40524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+25.50524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+25.50524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+25.50524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+25.60524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+25.60524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+25.60524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+25.70525,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+25.70525,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+25.70525,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+25.80524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+25.80524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+25.80524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+25.90524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+25.90524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+25.90524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+26.00524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+26.00524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+26.00524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+26.10524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+26.10524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+26.10524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+26.20524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+26.20524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+26.20524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+26.30524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+26.30524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+26.30524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+26.40524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+26.40524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+26.40524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+26.50524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+26.50524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+26.50524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+26.60524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+26.60524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+26.60524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+26.70524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+26.70524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+26.70524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+26.80524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+26.80524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+26.80524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+26.90524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+26.90524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+26.90524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+27.00525,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+27.00525,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+27.00525,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+27.10524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+27.10524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+27.10524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+27.20524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+27.20524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+27.20524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+27.30524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+27.30524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+27.30524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+27.40524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+27.40524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+27.40524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+27.50524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+27.50524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+27.50524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+27.60524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+27.60524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+27.60524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+27.70524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+27.70524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+27.70524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+27.80524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+27.80524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+27.80524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+27.90524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+27.90524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+27.90524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+28.00524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+28.00524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+28.00524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+28.10524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+28.10524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+28.10524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+28.20524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+28.20524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+28.20524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+28.30524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+28.30524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+28.30524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+28.40525,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+28.40525,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+28.40525,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+28.50524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+28.50524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+28.50524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+28.60524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+28.60524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+28.60524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+28.70524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+28.70524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+28.70524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+28.80524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+28.80524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+28.80524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+28.90525,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+28.90525,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+28.90525,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+29.00524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+29.00524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+29.00524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+29.10524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+29.10524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+29.10524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+29.20524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+29.20524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+29.20524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+29.30524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+29.30524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+29.30524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+29.40524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+29.40524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+29.40524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+29.50524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+29.50524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+29.50524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+29.60524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+29.60524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+29.60524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+29.70524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+29.70524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+29.70524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+29.80524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+29.80524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+29.80524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+29.90524,20.0,30.0,none,Independent checks + owner mapping,1,NORMAL,,True
+29.90524,20.0,30.0,none,Upstream-first heuristic,1,NORMAL,,True
+29.90524,20.0,30.0,none,Dependency-aware observer,1,NORMAL,,True
+30.00524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,1,NORMAL,,False
+30.00524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,1,NORMAL,,False
+30.00524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,1,NORMAL,,False
+30.10524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,False
+30.10524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,False
+30.10524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,False
+30.20524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,False
+30.20524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,False
+30.20524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,False
+30.30524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,False
+30.30524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,False
+30.30524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,False
+30.40524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,False
+30.40524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,False
+30.40524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,False
+30.50524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+30.50524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+30.50524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+30.60524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+30.60524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+30.60524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+30.70524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+30.70524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+30.70524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+30.80524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+30.80524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+30.80524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+30.90524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+30.90524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+30.90524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+31.00524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+31.00524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+31.00524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+31.10524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+31.10524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+31.10524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+31.20524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+31.20524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+31.20524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+31.30524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+31.30524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+31.30524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+31.40524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+31.40524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+31.40524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+31.50524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+31.50524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+31.50524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+31.60524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+31.60524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+31.60524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+31.70524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+31.70524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+31.70524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+31.80524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+31.80524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+31.80524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+31.90524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+31.90524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+31.90524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+32.00524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+32.00524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+32.00524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+32.10524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+32.10524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+32.10524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+32.20524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+32.20524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+32.20524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+32.30524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+32.30524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+32.30524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+32.40525,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+32.40525,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+32.40525,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+32.50524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+32.50524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+32.50524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+32.60524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+32.60524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+32.60524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+32.70524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+32.70524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+32.70524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+32.80524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+32.80524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+32.80524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+32.90524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+32.90524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+32.90524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+33.00524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+33.00524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+33.00524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+33.10524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+33.10524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+33.10524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+33.20524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+33.20524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+33.20524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+33.30524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+33.30524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+33.30524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+33.40524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+33.40524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+33.40524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+33.50524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+33.50524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+33.50524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+33.60524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+33.60524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+33.60524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+33.70524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+33.70524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+33.70524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+33.80524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+33.80524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+33.80524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+33.90524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+33.90524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+33.90524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+34.00524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+34.00524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+34.00524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+34.10524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+34.10524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+34.10524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+34.20524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+34.20524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+34.20524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+34.30524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+34.30524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+34.30524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+34.40524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+34.40524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+34.40524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+34.50524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+34.50524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+34.50524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+34.60524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+34.60524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+34.60524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+34.70524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+34.70524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+34.70524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+34.80524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+34.80524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+34.80524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+34.90524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+34.90524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+34.90524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+35.00524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+35.00524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+35.00524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+35.10524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+35.10524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+35.10524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+35.20524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+35.20524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+35.20524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+35.30524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+35.30524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+35.30524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+35.40524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+35.40524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+35.40524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+35.50524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+35.50524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+35.50524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+35.60524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+35.60524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+35.60524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+35.70524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+35.70524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+35.70524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+35.80524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+35.80524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+35.80524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+35.90524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+35.90524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+35.90524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+36.00525,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+36.00525,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+36.00525,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+36.10524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+36.10524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+36.10524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+36.20524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+36.20524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+36.20524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+36.30524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+36.30524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+36.30524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+36.40524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+36.40524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+36.40524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+36.50524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+36.50524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+36.50524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+36.60524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+36.60524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+36.60524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+36.70524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+36.70524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+36.70524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+36.80524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+36.80524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+36.80524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+36.90524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+36.90524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+36.90524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+37.00524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+37.00524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+37.00524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+37.10524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+37.10524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+37.10524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+37.20524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+37.20524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+37.20524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+37.30524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+37.30524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+37.30524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+37.40524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+37.40524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+37.40524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+37.50524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+37.50524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+37.50524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+37.60524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+37.60524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+37.60524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+37.70524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+37.70524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+37.70524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+37.80524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+37.80524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+37.80524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+37.90524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+37.90524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+37.90524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+38.00524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+38.00524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+38.00524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+38.10524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+38.10524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+38.10524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+38.20524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+38.20524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+38.20524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+38.30524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+38.30524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+38.30524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+38.40524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+38.40524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+38.40524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+38.50524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+38.50524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+38.50524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+38.60524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+38.60524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+38.60524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+38.70524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+38.70524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+38.70524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+38.80524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+38.80524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+38.80524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+38.90524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+38.90524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+38.90524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+39.00524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+39.00524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+39.00524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+39.10524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+39.10524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+39.10524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+39.20524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+39.20524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+39.20524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+39.30524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+39.30524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+39.30524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+39.40524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+39.40524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+39.40524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+39.50524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+39.50524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+39.50524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+39.60524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+39.60524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+39.60524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+39.70524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+39.70524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+39.70524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+39.80524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+39.80524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+39.80524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+39.90524,30.0,40.0,Dashboard speed 200,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,True
+39.90524,30.0,40.0,Dashboard speed 200,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,True
+39.90524,30.0,40.0,Dashboard speed 200,Dependency-aware observer,3,ATTRIBUTION,Dashboard,True
+40.00524,40.0,50.0,none,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,False
+40.00524,40.0,50.0,none,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,False
+40.00524,40.0,50.0,none,Dependency-aware observer,3,ATTRIBUTION,Dashboard,False
+40.10524,40.0,50.0,none,Independent checks + owner mapping,3,ATTRIBUTION,Dashboard,False
+40.10524,40.0,50.0,none,Upstream-first heuristic,3,ATTRIBUTION,Dashboard,False
+40.10524,40.0,50.0,none,Dependency-aware observer,3,ATTRIBUTION,Dashboard,False
+40.20524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,False
+40.20524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,False
+40.20524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,False
+40.30524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,False
+40.30524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,False
+40.30524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,False
+40.40524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,False
+40.40524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,False
+40.40524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,False
+40.50524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+40.50524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+40.50524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+40.60524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+40.60524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+40.60524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+40.70524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+40.70524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+40.70524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+40.80524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+40.80524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+40.80524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+40.90524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+40.90524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+40.90524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+41.00524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+41.00524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+41.00524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+41.10524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+41.10524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+41.10524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+41.20524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+41.20524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+41.20524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+41.30524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+41.30524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+41.30524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+41.40524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+41.40524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+41.40524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+41.50524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+41.50524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+41.50524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+41.60524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+41.60524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+41.60524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+41.70524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+41.70524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+41.70524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+41.80524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+41.80524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+41.80524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+41.90525,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+41.90525,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+41.90525,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+42.00524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+42.00524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+42.00524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+42.10524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+42.10524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+42.10524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+42.20524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+42.20524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+42.20524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+42.30524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+42.30524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+42.30524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+42.40524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+42.40524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+42.40524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+42.50524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+42.50524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+42.50524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+42.60524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+42.60524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+42.60524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+42.70524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+42.70524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+42.70524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+42.80524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+42.80524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+42.80524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+42.90525,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+42.90525,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+42.90525,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+43.00524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+43.00524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+43.00524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+43.10524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+43.10524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+43.10524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+43.20524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+43.20524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+43.20524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+43.30524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+43.30524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+43.30524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+43.40524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+43.40524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+43.40524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+43.50524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+43.50524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+43.50524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+43.60525,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+43.60525,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+43.60525,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+43.70524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+43.70524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+43.70524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+43.80525,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+43.80525,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+43.80525,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+43.90524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+43.90524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+43.90524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+44.00524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+44.00524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+44.00524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+44.10524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+44.10524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+44.10524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+44.20524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+44.20524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+44.20524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+44.30524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+44.30524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+44.30524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+44.40524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+44.40524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+44.40524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+44.50524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+44.50524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+44.50524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+44.60524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+44.60524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+44.60524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+44.70524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+44.70524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+44.70524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+44.80524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+44.80524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+44.80524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+44.90524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+44.90524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+44.90524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+45.00524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+45.00524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+45.00524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+45.10524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+45.10524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+45.10524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+45.20524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+45.20524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+45.20524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+45.30524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+45.30524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+45.30524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+45.40524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+45.40524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+45.40524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+45.50524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+45.50524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+45.50524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+45.60524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+45.60524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+45.60524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+45.70524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+45.70524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+45.70524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+45.80524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+45.80524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+45.80524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+45.90524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+45.90524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+45.90524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+46.00524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+46.00524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+46.00524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+46.10524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+46.10524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+46.10524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+46.20525,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+46.20525,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+46.20525,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+46.30525,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+46.30525,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+46.30525,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+46.40525,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+46.40525,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+46.40525,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+46.50524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+46.50524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+46.50524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+46.60524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+46.60524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+46.60524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+46.70524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+46.70524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+46.70524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+46.80524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+46.80524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+46.80524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+46.90524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+46.90524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+46.90524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+47.00524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+47.00524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+47.00524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+47.10524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+47.10524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+47.10524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+47.20524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+47.20524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+47.20524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+47.30524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+47.30524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+47.30524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+47.40524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+47.40524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+47.40524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+47.50524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+47.50524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+47.50524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+47.60524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+47.60524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+47.60524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+47.70524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+47.70524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+47.70524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+47.80524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+47.80524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+47.80524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+47.90524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+47.90524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+47.90524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+48.00524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+48.00524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+48.00524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+48.10524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+48.10524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+48.10524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+48.20524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+48.20524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+48.20524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+48.30524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+48.30524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+48.30524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+48.40524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+48.40524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+48.40524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+48.50524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+48.50524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+48.50524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+48.60524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+48.60524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+48.60524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+48.70525,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+48.70525,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+48.70525,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+48.80524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+48.80524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+48.80524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+48.90525,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+48.90525,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+48.90525,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+49.00524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+49.00524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+49.00524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+49.10524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+49.10524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+49.10524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+49.20525,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+49.20525,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+49.20525,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+49.30524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+49.30524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+49.30524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+49.40524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+49.40524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+49.40524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+49.50524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+49.50524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+49.50524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+49.60524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+49.60524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+49.60524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+49.70524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+49.70524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+49.70524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+49.80524,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+49.80524,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+49.80524,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+49.90525,40.0,50.0,none,Independent checks + owner mapping,1,NORMAL,,True
+49.90525,40.0,50.0,none,Upstream-first heuristic,1,NORMAL,,True
+49.90525,40.0,50.0,none,Dependency-aware observer,1,NORMAL,,True
+50.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,1,NORMAL,,False
+50.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,1,NORMAL,,False
+50.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,False
+50.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,False
+50.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,False
+50.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,False
+50.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,False
+50.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,False
+50.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,False
+50.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,False
+50.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,False
+50.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,False
+50.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,False
+50.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,False
+50.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,False
+50.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+50.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+50.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+50.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+50.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+50.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+50.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+50.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+50.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+50.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+50.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+50.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+50.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+50.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+50.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+51.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+51.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+51.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+51.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+51.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+51.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+51.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+51.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+51.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+51.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+51.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+51.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+51.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+51.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+51.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+51.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+51.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+51.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+51.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+51.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+51.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+51.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+51.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+51.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+51.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+51.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+51.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+51.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+51.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+51.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+52.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+52.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+52.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+52.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+52.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+52.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+52.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+52.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+52.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+52.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+52.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+52.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+52.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+52.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+52.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+52.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+52.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+52.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+52.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+52.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+52.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+52.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+52.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+52.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+52.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+52.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+52.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+52.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+52.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+52.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+53.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+53.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+53.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+53.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+53.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+53.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+53.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+53.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+53.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+53.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+53.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+53.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+53.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+53.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+53.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+53.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+53.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+53.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+53.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+53.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+53.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+53.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+53.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+53.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+53.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+53.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+53.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+53.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+53.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+53.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+54.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+54.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+54.00524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+54.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+54.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+54.10524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+54.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+54.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+54.20524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+54.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+54.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+54.30524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+54.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+54.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+54.40524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+54.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+54.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+54.50524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+54.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+54.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+54.60524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+54.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+54.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+54.70524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+54.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+54.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+54.80524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+54.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,True
+54.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Upstream-first heuristic,2,ATTRIBUTION,Brake,True
+54.90524,50.0,55.0,Brake speed 200 and Dashboard speed 150,Dependency-aware observer,4,UNRESOLVED,,True
+55.00524,55.0,65.0,none,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,False
+55.00524,55.0,65.0,none,Upstream-first heuristic,2,ATTRIBUTION,Brake,False
+55.00524,55.0,65.0,none,Dependency-aware observer,4,UNRESOLVED,,False
+55.10524,55.0,65.0,none,Independent checks + owner mapping,4,ATTRIBUTION,Brake+Dashboard,False
+55.10524,55.0,65.0,none,Upstream-first heuristic,2,ATTRIBUTION,Brake,False
+55.10524,55.0,65.0,none,Dependency-aware observer,4,UNRESOLVED,,False
+55.20524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,False
+55.20524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,False
+55.20524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,False
+55.30524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,False
+55.30524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,False
+55.30524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,False
+55.40524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,False
+55.40524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,False
+55.40524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,False
+55.50524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+55.50524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+55.50524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+55.60524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+55.60524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+55.60524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+55.70524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+55.70524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+55.70524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+55.80524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+55.80524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+55.80524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+55.90524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+55.90524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+55.90524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+56.00524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+56.00524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+56.00524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+56.10524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+56.10524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+56.10524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+56.20524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+56.20524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+56.20524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+56.30524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+56.30524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+56.30524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+56.40524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+56.40524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+56.40524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+56.50524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+56.50524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+56.50524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+56.60524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+56.60524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+56.60524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+56.70524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+56.70524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+56.70524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+56.80524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+56.80524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+56.80524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+56.90524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+56.90524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+56.90524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+57.00524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+57.00524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+57.00524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+57.10524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+57.10524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+57.10524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+57.20524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+57.20524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+57.20524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+57.30524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+57.30524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+57.30524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+57.40524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+57.40524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+57.40524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+57.50524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+57.50524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+57.50524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+57.60524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+57.60524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+57.60524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+57.70524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+57.70524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+57.70524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+57.80524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+57.80524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+57.80524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+57.90524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+57.90524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+57.90524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+58.00524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+58.00524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+58.00524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+58.10524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+58.10524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+58.10524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+58.20524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+58.20524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+58.20524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+58.30524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+58.30524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+58.30524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+58.40524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+58.40524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+58.40524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+58.50524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+58.50524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+58.50524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+58.60524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+58.60524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+58.60524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+58.70524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+58.70524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+58.70524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+58.80524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+58.80524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+58.80524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+58.90524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+58.90524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+58.90524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+59.00524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+59.00524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+59.00524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+59.10524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+59.10524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+59.10524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+59.20524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+59.20524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+59.20524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+59.30524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+59.30524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+59.30524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+59.40524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+59.40524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+59.40524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+59.50524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+59.50524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+59.50524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+59.60524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+59.60524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+59.60524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+59.70524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+59.70524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+59.70524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+59.80524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+59.80524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+59.80524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+59.90524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+59.90524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+59.90524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+60.00524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+60.00524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+60.00524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+60.10524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+60.10524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+60.10524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+60.20524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+60.20524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+60.20524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+60.30524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+60.30524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+60.30524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+60.40524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+60.40524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+60.40524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+60.50524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+60.50524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+60.50524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+60.60524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+60.60524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+60.60524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+60.70524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+60.70524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+60.70524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+60.80524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+60.80524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+60.80524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+60.90524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+60.90524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+60.90524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+61.00524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+61.00524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+61.00524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+61.10524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+61.10524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+61.10524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+61.20524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+61.20524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+61.20524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+61.30524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+61.30524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+61.30524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+61.40524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+61.40524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+61.40524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+61.50524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+61.50524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+61.50524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+61.60524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+61.60524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+61.60524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+61.70524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+61.70524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+61.70524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+61.80524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+61.80524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+61.80524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+61.90524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+61.90524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+61.90524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+62.00524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+62.00524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+62.00524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+62.10525,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+62.10525,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+62.10525,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+62.20524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+62.20524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+62.20524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+62.30524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+62.30524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+62.30524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+62.40524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+62.40524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+62.40524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+62.50524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+62.50524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+62.50524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+62.60524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+62.60524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+62.60524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+62.70524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+62.70524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+62.70524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+62.80524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+62.80524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+62.80524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+62.90524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+62.90524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+62.90524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+63.00524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+63.00524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+63.00524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+63.10524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+63.10524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+63.10524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+63.20524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+63.20524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+63.20524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+63.30524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+63.30524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+63.30524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+63.40524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+63.40524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+63.40524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+63.50524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+63.50524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+63.50524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+63.60524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+63.60524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+63.60524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+63.70524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+63.70524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+63.70524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+63.80524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+63.80524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+63.80524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+63.90524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+63.90524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+63.90524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+64.00524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+64.00524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+64.00524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+64.10524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+64.10524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+64.10524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+64.20524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+64.20524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+64.20524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+64.30524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+64.30524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+64.30524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+64.40524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+64.40524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+64.40524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+64.50524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+64.50524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+64.50524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+64.60524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+64.60524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+64.60524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+64.70524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+64.70524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+64.70524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+64.80524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+64.80524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+64.80524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+64.90524,55.0,65.0,none,Independent checks + owner mapping,1,NORMAL,,True
+64.90524,55.0,65.0,none,Upstream-first heuristic,1,NORMAL,,True
+64.90524,55.0,65.0,none,Dependency-aware observer,1,NORMAL,,True
+65.00524,65.0,70.0,Brake silence,Independent checks + owner mapping,1,NORMAL,,False
+65.00524,65.0,70.0,Brake silence,Upstream-first heuristic,1,NORMAL,,False
+65.00524,65.0,70.0,Brake silence,Dependency-aware observer,1,NORMAL,,False
+65.10524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,False
+65.10524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,False
+65.10524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,False
+65.20524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,False
+65.20524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,False
+65.20524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,False
+65.30524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,False
+65.30524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,False
+65.30524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,False
+65.40524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,False
+65.40524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,False
+65.40524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,False
+65.50525,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+65.50525,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+65.50525,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+65.60524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+65.60524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+65.60524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+65.70524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+65.70524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+65.70524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+65.80524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+65.80524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+65.80524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+65.90524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+65.90524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+65.90524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+66.00524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+66.00524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+66.00524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+66.10524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+66.10524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+66.10524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+66.20524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+66.20524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+66.20524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+66.30524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+66.30524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+66.30524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+66.40524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+66.40524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+66.40524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+66.50524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+66.50524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+66.50524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+66.60524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+66.60524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+66.60524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+66.70524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+66.70524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+66.70524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+66.80524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+66.80524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+66.80524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+66.90524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+66.90524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+66.90524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+67.00524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+67.00524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+67.00524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+67.10524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+67.10524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+67.10524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+67.20524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+67.20524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+67.20524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+67.30524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+67.30524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+67.30524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+67.40524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+67.40524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+67.40524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+67.50524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+67.50524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+67.50524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+67.60524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+67.60524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+67.60524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+67.70524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+67.70524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+67.70524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+67.80524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+67.80524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+67.80524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+67.90524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+67.90524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+67.90524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+68.00524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+68.00524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+68.00524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+68.10524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+68.10524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+68.10524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+68.20524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+68.20524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+68.20524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+68.30524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+68.30524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+68.30524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+68.40524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+68.40524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+68.40524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+68.50524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+68.50524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+68.50524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+68.60524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+68.60524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+68.60524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+68.70524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+68.70524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+68.70524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+68.80524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+68.80524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+68.80524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+68.90524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+68.90524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+68.90524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+69.00524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+69.00524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+69.00524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+69.10524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+69.10524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+69.10524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+69.20524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+69.20524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+69.20524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+69.30524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+69.30524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+69.30524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+69.40524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+69.40524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+69.40524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+69.50524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+69.50524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+69.50524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+69.60524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+69.60524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+69.60524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+69.70524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+69.70524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+69.70524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+69.80524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+69.80524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+69.80524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+69.90524,65.0,70.0,Brake silence,Independent checks + owner mapping,5,UNRESOLVED,,True
+69.90524,65.0,70.0,Brake silence,Upstream-first heuristic,5,UNRESOLVED,,True
+69.90524,65.0,70.0,Brake silence,Dependency-aware observer,5,UNRESOLVED,,True
+70.00524,70.0,80.0,none,Independent checks + owner mapping,5,UNRESOLVED,,False
+70.00524,70.0,80.0,none,Upstream-first heuristic,5,UNRESOLVED,,False
+70.00524,70.0,80.0,none,Dependency-aware observer,5,UNRESOLVED,,False
+70.10524,70.0,80.0,none,Independent checks + owner mapping,5,UNRESOLVED,,False
+70.10524,70.0,80.0,none,Upstream-first heuristic,5,UNRESOLVED,,False
+70.10524,70.0,80.0,none,Dependency-aware observer,5,UNRESOLVED,,False
+70.20524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,False
+70.20524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,False
+70.20524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,False
+70.30524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,False
+70.30524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,False
+70.30524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,False
+70.40525,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,False
+70.40525,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,False
+70.40525,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,False
+70.50524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+70.50524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+70.50524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+70.60524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+70.60524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+70.60524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+70.70524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+70.70524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+70.70524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+70.80524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+70.80524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+70.80524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+70.90524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+70.90524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+70.90524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+71.00524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+71.00524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+71.00524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+71.10524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+71.10524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+71.10524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+71.20524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+71.20524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+71.20524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+71.30524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+71.30524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+71.30524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+71.40524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+71.40524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+71.40524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+71.50524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+71.50524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+71.50524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+71.60524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+71.60524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+71.60524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+71.70524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+71.70524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+71.70524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+71.80525,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+71.80525,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+71.80525,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+71.90524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+71.90524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+71.90524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+72.00524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+72.00524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+72.00524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+72.10524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+72.10524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+72.10524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+72.20524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+72.20524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+72.20524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+72.30525,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+72.30525,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+72.30525,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+72.40524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+72.40524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+72.40524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+72.50524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+72.50524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+72.50524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+72.60524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+72.60524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+72.60524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+72.70524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+72.70524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+72.70524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+72.80524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+72.80524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+72.80524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+72.90524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+72.90524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+72.90524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+73.00524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+73.00524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+73.00524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+73.10524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+73.10524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+73.10524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+73.20524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+73.20524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+73.20524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+73.30524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+73.30524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+73.30524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+73.40524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+73.40524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+73.40524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+73.50525,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+73.50525,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+73.50525,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+73.60524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+73.60524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+73.60524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+73.70524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+73.70524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+73.70524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+73.80524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+73.80524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+73.80524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+73.90524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+73.90524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+73.90524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+74.00524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+74.00524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+74.00524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+74.10524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+74.10524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+74.10524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+74.20525,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+74.20525,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+74.20525,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+74.30524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+74.30524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+74.30524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+74.40525,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+74.40525,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+74.40525,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+74.50524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+74.50524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+74.50524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+74.60524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+74.60524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+74.60524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+74.70524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+74.70524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+74.70524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+74.80524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+74.80524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+74.80524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+74.90524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+74.90524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+74.90524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+75.00524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+75.00524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+75.00524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+75.10524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+75.10524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+75.10524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+75.20524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+75.20524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+75.20524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+75.30524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+75.30524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+75.30524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+75.40524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+75.40524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+75.40524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+75.50524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+75.50524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+75.50524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+75.60524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+75.60524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+75.60524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+75.70524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+75.70524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+75.70524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+75.80524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+75.80524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+75.80524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+75.90524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+75.90524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+75.90524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+76.00524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+76.00524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+76.00524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+76.10524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+76.10524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+76.10524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+76.20524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+76.20524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+76.20524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+76.30524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+76.30524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+76.30524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+76.40524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+76.40524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+76.40524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+76.50524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+76.50524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+76.50524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+76.60524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+76.60524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+76.60524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+76.70524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+76.70524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+76.70524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+76.80525,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+76.80525,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+76.80525,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+76.90525,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+76.90525,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+76.90525,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+77.00525,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+77.00525,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+77.00525,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+77.10524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+77.10524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+77.10524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+77.20524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+77.20524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+77.20524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+77.30524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+77.30524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+77.30524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+77.40524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+77.40524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+77.40524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+77.50524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+77.50524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+77.50524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+77.60524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+77.60524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+77.60524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+77.70524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+77.70524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+77.70524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+77.80524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+77.80524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+77.80524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+77.90524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+77.90524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+77.90524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+78.00524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+78.00524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+78.00524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+78.10524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+78.10524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+78.10524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+78.20524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+78.20524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+78.20524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+78.30524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+78.30524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+78.30524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+78.40524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+78.40524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+78.40524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+78.50524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+78.50524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+78.50524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+78.60524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+78.60524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+78.60524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+78.70524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+78.70524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+78.70524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+78.80524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+78.80524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+78.80524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+78.90524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+78.90524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+78.90524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+79.00524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+79.00524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+79.00524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+79.10524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+79.10524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+79.10524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+79.20524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+79.20524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+79.20524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+79.30525,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+79.30525,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+79.30525,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+79.40524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+79.40524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+79.40524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+79.50525,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+79.50525,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+79.50525,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+79.60524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+79.60524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+79.60524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+79.70524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+79.70524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+79.70524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+79.80525,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+79.80525,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+79.80525,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True
+79.90524,70.0,80.0,none,Independent checks + owner mapping,1,NORMAL,,True
+79.90524,70.0,80.0,none,Upstream-first heuristic,1,NORMAL,,True
+79.90524,70.0,80.0,none,Dependency-aware observer,1,NORMAL,,True

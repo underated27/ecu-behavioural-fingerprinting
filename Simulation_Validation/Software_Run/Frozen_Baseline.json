@@ -1,0 +1,1148 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "filename": "Normal_CAN_Traffic.blf",
+    "bytes": 5407852,
+    "sha256": "7a69e2873af110d92344afc2740038af4936c98f91c04b2bde1b86541d8095f5",
+    "analysis_date": "2026-10-14",
+    "parser_crosscheck": "python-can 4.6.1",
+    "timestamp_method": "integer nanoseconds relative to BLF measurement start; avoids absolute Unix float rounding"
+  },
+  "measurement": {
+    "header_start_as_recorded": "2026-10-14 16:12:18.496",
+    "header_stop_as_recorded": "2026-10-14 16:52:59.606",
+    "header_timezone": "unspecified",
+    "header_span_s": 2441.11,
+    "first_can_relative_s": 0.010244,
+    "last_can_relative_s": 2441.100986,
+    "can_span_s": 2441.090742,
+    "total_can_frames": 537042,
+    "actual_can_ids": [
+      "0x100",
+      "0x120",
+      "0x140",
+      "0x200"
+    ],
+    "unexpected_can_ids": [],
+    "channels": [
+      1
+    ],
+    "tx_frames": 537042,
+    "rx_frames": 0,
+    "extended_frames": 0,
+    "remote_frames": 0,
+    "global_timestamp_regressions": 0,
+    "all_can_timestamps_on_2_us_grid": true,
+    "total_rate_per_measurement_second_hz": 219.9990987706412
+  },
+  "validation": {
+    "status": "consistent_with_supplied_simulation_design",
+    "scope": "recorded CAN message streams",
+    "can_error_object_count": 0,
+    "overload_object_count": 0,
+    "loss_or_overrun_object_count": 0,
+    "fault_injection_disabled_verified": false,
+    "dbc_content_verified": false
+  },
+  "ecus": [
+    {
+      "ecu": "EngineECU",
+      "message": "EngineStatus",
+      "can_id": "0x100",
+      "can_id_decimal": 256,
+      "channel": 1,
+      "direction": "Tx",
+      "frame_format": "standard 11-bit Classical CAN data",
+      "count": 244110,
+      "first_timestamp_relative_s": 0.010244,
+      "last_timestamp_relative_s": 2441.10024,
+      "stream_span_s": 2441.089996,
+      "dlc_counts": {
+        "8": 244110
+      },
+      "timing": {
+        "expected_period_ms": 10,
+        "intervals": 244109,
+        "period_ms": {
+          "min": 9.99,
+          "max": 10.01,
+          "mean": 9.999999983613877,
+          "std_population": 0.002188769596245056,
+          "median": 10.0,
+          "p01": 9.996,
+          "p99": 10.006
+        },
+        "jitter_std_us": 2.1887695962448652,
+        "period_bias_us": -1.638612259277618e-05,
+        "max_abs_error_us": 10.0,
+        "p99_abs_error_us": 6.0,
+        "rate_interval_hz": 100.00000016386122,
+        "rate_per_measurement_second_hz": 99.99959035029146,
+        "zero_intervals": 0,
+        "negative_intervals": 0,
+        "intervals_outside_5_percent": 0,
+        "missing_nominal_slots": 0,
+        "duplicate_nominal_slots": 0,
+        "nominal_slot_method": "round(relative_timestamp_ns / expected_period_ns); check successive indices differ by one"
+      },
+      "signals": {
+        "EngineRPM": {
+          "unit": "rpm",
+          "decode": "uint16 little-endian bytes 0-1; factor 1, offset 0",
+          "min": 900,
+          "max": 2500,
+          "mean": 1541.9073368563352,
+          "unique_count": 33,
+          "value_counts": {
+            "900": 115929,
+            "950": 1950,
+            "1000": 1950,
+            "1050": 1950,
+            "1100": 1950,
+            "1150": 1950,
+            "1200": 1950,
+            "1250": 1950,
+            "1300": 1950,
+            "1350": 1950,
+            "1400": 1950,
+            "1450": 1950,
+            "1500": 1950,
+            "1550": 1950,
+            "1600": 1950,
+            "1650": 1950,
+            "1700": 1950,
+            "1750": 1950,
+            "1800": 1950,
+            "1850": 1950,
+            "1900": 1951,
+            "1950": 1960,
+            "2000": 1960,
+            "2050": 1960,
+            "2100": 1960,
+            "2150": 1960,
+            "2200": 1960,
+            "2250": 1960,
+            "2300": 1960,
+            "2350": 1960,
+            "2400": 1960,
+            "2450": 1960,
+            "2500": 67620
+          },
+          "changes": 6252
+        },
+        "EngineTemp": {
+          "unit": "degC assumed from project",
+          "decode": "uint8 byte 3; factor 1, offset 0",
+          "min": 85,
+          "max": 85,
+          "mean": 85.0,
+          "unique_count": 1,
+          "value_counts": {
+            "85": 244110
+          },
+          "changes": 0
+        }
+      },
+      "rolling_counter": {
+        "signal": "EngineCounter",
+        "byte": 4,
+        "modulus": 256,
+        "min": 0,
+        "max": 255,
+        "first": 0,
+        "last": 141,
+        "transitions": 244109,
+        "correct_transitions": 244109,
+        "discontinuities": 0,
+        "repeats": 0,
+        "wraps": 953,
+        "modular_delta_counts": {
+          "1": 244109
+        }
+      },
+      "payload_byte_ranges": [
+        {
+          "byte": 0,
+          "min": 2,
+          "max": 252
+        },
+        {
+          "byte": 1,
+          "min": 3,
+          "max": 9
+        },
+        {
+          "byte": 2,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 3,
+          "min": 85,
+          "max": 85
+        },
+        {
+          "byte": 4,
+          "min": 0,
+          "max": 255
+        },
+        {
+          "byte": 5,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 6,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 7,
+          "min": 0,
+          "max": 0
+        }
+      ],
+      "validation_status": "consistent_with_simulated_baseline"
+    },
+    {
+      "ecu": "BrakeECU",
+      "message": "BrakeStatus",
+      "can_id": "0x120",
+      "can_id_decimal": 288,
+      "channel": 1,
+      "direction": "Tx",
+      "frame_format": "standard 11-bit Classical CAN data",
+      "count": 244110,
+      "first_timestamp_relative_s": 0.010494,
+      "last_timestamp_relative_s": 2441.100482,
+      "stream_span_s": 2441.089988,
+      "dlc_counts": {
+        "8": 244110
+      },
+      "timing": {
+        "expected_period_ms": 10,
+        "intervals": 244109,
+        "period_ms": {
+          "min": 9.986,
+          "max": 10.014,
+          "mean": 9.999999950841632,
+          "std_population": 0.0035471464716969854,
+          "median": 10.0,
+          "p01": 9.992,
+          "p99": 10.008
+        },
+        "jitter_std_us": 3.5471464716970136,
+        "period_bias_us": -4.9158367778328536e-05,
+        "max_abs_error_us": 14.0,
+        "p99_abs_error_us": 8.0,
+        "rate_interval_hz": 100.00000049158368,
+        "rate_per_measurement_second_hz": 99.99959035029146,
+        "zero_intervals": 0,
+        "negative_intervals": 0,
+        "intervals_outside_5_percent": 0,
+        "missing_nominal_slots": 0,
+        "duplicate_nominal_slots": 0,
+        "nominal_slot_method": "round(relative_timestamp_ns / expected_period_ns); check successive indices differ by one"
+      },
+      "signals": {
+        "VehicleSpeed": {
+          "unit": "km/h assumed from project",
+          "decode": "uint16 little-endian bytes 1-2; factor 1, offset 0",
+          "min": 0,
+          "max": 50,
+          "mean": 20.06556880095039,
+          "unique_count": 26,
+          "value_counts": {
+            "0": 122719,
+            "2": 1950,
+            "4": 1950,
+            "6": 1950,
+            "8": 1950,
+            "10": 1950,
+            "12": 1950,
+            "14": 1950,
+            "16": 1950,
+            "18": 1950,
+            "20": 1950,
+            "22": 1950,
+            "24": 1950,
+            "26": 1951,
+            "28": 1960,
+            "30": 1960,
+            "32": 1960,
+            "34": 1960,
+            "36": 1960,
+            "38": 1960,
+            "40": 1960,
+            "42": 1960,
+            "44": 1960,
+            "46": 1960,
+            "48": 1960,
+            "50": 74480
+          },
+          "changes": 4887
+        },
+        "BrakeApplied": {
+          "unit": "boolean",
+          "decode": "byte 0 bit 0",
+          "min": 0,
+          "max": 1,
+          "mean": 0.3978165581090492,
+          "unique_count": 2,
+          "value_counts": {
+            "0": 146999,
+            "1": 97111
+          },
+          "changes": 195
+        }
+      },
+      "rolling_counter": {
+        "signal": "BrakeCounter",
+        "byte": 4,
+        "modulus": 256,
+        "min": 0,
+        "max": 255,
+        "first": 0,
+        "last": 141,
+        "transitions": 244109,
+        "correct_transitions": 244109,
+        "discontinuities": 0,
+        "repeats": 0,
+        "wraps": 953,
+        "modular_delta_counts": {
+          "1": 244109
+        }
+      },
+      "payload_byte_ranges": [
+        {
+          "byte": 0,
+          "min": 0,
+          "max": 1
+        },
+        {
+          "byte": 1,
+          "min": 0,
+          "max": 50
+        },
+        {
+          "byte": 2,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 3,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 4,
+          "min": 0,
+          "max": 255
+        },
+        {
+          "byte": 5,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 6,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 7,
+          "min": 0,
+          "max": 0
+        }
+      ],
+      "validation_status": "consistent_with_simulated_baseline"
+    },
+    {
+      "ecu": "BodyECU",
+      "message": "BodyStatus",
+      "can_id": "0x140",
+      "can_id_decimal": 320,
+      "channel": 1,
+      "direction": "Tx",
+      "frame_format": "standard 11-bit Classical CAN data",
+      "count": 24411,
+      "first_timestamp_relative_s": 0.10074,
+      "last_timestamp_relative_s": 2441.100734,
+      "stream_span_s": 2440.999994,
+      "dlc_counts": {
+        "8": 24411
+      },
+      "timing": {
+        "expected_period_ms": 100,
+        "intervals": 24410,
+        "period_ms": {
+          "min": 99.986,
+          "max": 100.016,
+          "mean": 99.9999997541991,
+          "std_population": 0.0035644243282318645,
+          "median": 100.0,
+          "p01": 99.992,
+          "p99": 100.008
+        },
+        "jitter_std_us": 3.5644243282319383,
+        "period_bias_us": -0.0002458009012699713,
+        "max_abs_error_us": 16.0,
+        "p99_abs_error_us": 10.0,
+        "rate_interval_hz": 10.00000002458009,
+        "rate_per_measurement_second_hz": 9.999959035029146,
+        "zero_intervals": 0,
+        "negative_intervals": 0,
+        "intervals_outside_5_percent": 0,
+        "missing_nominal_slots": 0,
+        "duplicate_nominal_slots": 0,
+        "nominal_slot_method": "round(relative_timestamp_ns / expected_period_ns); check successive indices differ by one"
+      },
+      "signals": {
+        "DoorStatus": {
+          "unit": "boolean",
+          "decode": "byte 0 bit 0",
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "unique_count": 1,
+          "value_counts": {
+            "0": 24411
+          },
+          "changes": 0
+        }
+      },
+      "rolling_counter": null,
+      "payload_byte_ranges": [
+        {
+          "byte": 0,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 1,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 2,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 3,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 4,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 5,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 6,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 7,
+          "min": 0,
+          "max": 0
+        }
+      ],
+      "validation_status": "consistent_with_simulated_baseline"
+    },
+    {
+      "ecu": "DashboardECU",
+      "message": "DashboardStatus",
+      "can_id": "0x200",
+      "can_id_decimal": 512,
+      "channel": 1,
+      "direction": "Tx",
+      "frame_format": "standard 11-bit Classical CAN data",
+      "count": 24411,
+      "first_timestamp_relative_s": 0.100992,
+      "last_timestamp_relative_s": 2441.100986,
+      "stream_span_s": 2440.999994,
+      "dlc_counts": {
+        "8": 24411
+      },
+      "timing": {
+        "expected_period_ms": 100,
+        "intervals": 24410,
+        "period_ms": {
+          "min": 99.986,
+          "max": 100.016,
+          "mean": 99.9999997541991,
+          "std_population": 0.0035644243282318645,
+          "median": 100.0,
+          "p01": 99.992,
+          "p99": 100.008
+        },
+        "jitter_std_us": 3.5644243282319383,
+        "period_bias_us": -0.0002458009012699713,
+        "max_abs_error_us": 16.0,
+        "p99_abs_error_us": 10.0,
+        "rate_interval_hz": 10.00000002458009,
+        "rate_per_measurement_second_hz": 9.999959035029146,
+        "zero_intervals": 0,
+        "negative_intervals": 0,
+        "intervals_outside_5_percent": 0,
+        "missing_nominal_slots": 0,
+        "duplicate_nominal_slots": 0,
+        "nominal_slot_method": "round(relative_timestamp_ns / expected_period_ns); check successive indices differ by one"
+      },
+      "signals": {
+        "WarningLamp": {
+          "unit": "boolean",
+          "decode": "byte 0 bit 0",
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "unique_count": 1,
+          "value_counts": {
+            "0": 24411
+          },
+          "changes": 0
+        }
+      },
+      "rolling_counter": null,
+      "payload_byte_ranges": [
+        {
+          "byte": 0,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 1,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 2,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 3,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 4,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 5,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 6,
+          "min": 0,
+          "max": 0
+        },
+        {
+          "byte": 7,
+          "min": 0,
+          "max": 0
+        }
+      ],
+      "validation_status": "consistent_with_simulated_baseline"
+    }
+  ],
+  "driving_scenarios": {
+    "model": "five 5-second phases: idle, acceleration, cruise, braking, stopped; repeat every 25 seconds; 100-ms updates from the provided CAPL sequence",
+    "complete_25_second_measurement_windows": 97,
+    "final_partial_window_s": 16.110000000000127,
+    "rpm_model_mismatch_frames": 0,
+    "speed_model_mismatch_frames": 0,
+    "brake_phase_mismatch_frames": 0,
+    "speed_increases_while_brake_applied": 0,
+    "speed_decreases_without_brake": 0,
+    "engine_brake_frame_pair_offset_us": {
+      "min": 242.0,
+      "max": 254.0,
+      "mean": 246.60691491540697,
+      "std_population": 2.423796727548099,
+      "median": 246.0,
+      "p01": 242.0,
+      "p99": 252.0
+    },
+    "rpm_dynamics": {
+      "frame_to_frame_step_counts": {
+        "-50": 3116,
+        "0": 237857,
+        "50": 3136
+      },
+      "acceleration_starts_s": [
+        5.000244,
+        30.000242,
+        55.000238,
+        80.000244,
+        105.000242,
+        130.000238,
+        155.00024,
+        180.00024,
+        205.00024,
+        230.000244,
+        255.000238,
+        280.000242,
+        305.000242,
+        330.00024,
+        355.000242,
+        380.000242,
+        405.000238,
+        430.000242,
+        455.000238,
+        480.000242,
+        505.00024,
+        530.00024,
+        555.00024,
+        580.000238,
+        605.00024,
+        630.00024,
+        655.000238,
+        680.000244,
+        705.00024,
+        730.000238,
+        755.00024,
+        780.00024,
+        805.000238,
+        830.00024,
+        855.00024,
+        880.000244,
+        905.000242,
+        930.00024,
+        955.00024,
+        980.00024,
+        1005.00024,
+        1030.000242,
+        1055.000238,
+        1080.000242,
+        1105.00024,
+        1130.000238,
+        1155.000242,
+        1180.00024,
+        1205.00024,
+        1230.00024,
+        1255.000238,
+        1280.000242,
+        1305.00024,
+        1330.000238,
+        1355.000242,
+        1380.00024,
+        1405.000242,
+        1430.00024,
+        1455.000238,
+        1480.000244,
+        1505.00024,
+        1530.000238,
+        1555.00024,
+        1580.00024,
+        1605.000244,
+        1630.000242,
+        1655.000238,
+        1680.000244,
+        1705.000242,
+        1730.000238,
+        1755.00024,
+        1780.00024,
+        1805.00024,
+        1830.000244,
+        1855.000238,
+        1880.000242,
+        1905.000242,
+        1930.00024,
+        1955.000242,
+        1980.000242,
+        2005.000238,
+        2030.000242,
+        2055.000238,
+        2080.000242,
+        2105.00024,
+        2130.00024,
+        2155.00024,
+        2180.000238,
+        2205.00024,
+        2230.00024,
+        2255.000238,
+        2280.000244,
+        2305.00024,
+        2330.000238,
+        2355.00024,
+        2380.00024,
+        2405.000238,
+        2430.00024
+      ],
+      "deceleration_starts_s": [
+        15.00024,
+        40.000242,
+        65.000242,
+        90.00024,
+        115.00024,
+        140.000238,
+        165.000238,
+        190.00024,
+        215.000244,
+        240.000242,
+        265.000242,
+        290.00024,
+        315.000242,
+        340.000238,
+        365.000238,
+        390.00024,
+        415.00024,
+        440.000244,
+        465.000242,
+        490.000242,
+        515.00024,
+        540.00024,
+        565.000238,
+        590.00024,
+        615.000238,
+        640.000244,
+        665.00024,
+        690.000238,
+        715.00024,
+        740.000238,
+        765.000238,
+        790.000244,
+        815.00024,
+        840.000242,
+        865.00024,
+        890.00024,
+        915.00024,
+        940.000238,
+        965.00024,
+        990.00024,
+        1015.000238,
+        1040.000242,
+        1065.000242,
+        1090.00024,
+        1115.00024,
+        1140.00024,
+        1165.000238,
+        1190.00024,
+        1215.00024,
+        1240.000244,
+        1265.000242,
+        1290.00024,
+        1315.00024,
+        1340.000238,
+        1365.000238,
+        1390.000242,
+        1415.00024,
+        1440.000242,
+        1465.00024,
+        1490.000242,
+        1515.00024,
+        1540.000238,
+        1565.000238,
+        1590.000242,
+        1615.00024,
+        1640.000242,
+        1665.000242,
+        1690.00024,
+        1715.00024,
+        1740.000238,
+        1765.000238,
+        1790.00024,
+        1815.000244,
+        1840.000242,
+        1865.000242,
+        1890.00024,
+        1915.000242,
+        1940.000238,
+        1965.000238,
+        1990.00024,
+        2015.00024,
+        2040.000244,
+        2065.000242,
+        2090.000242,
+        2115.00024,
+        2140.00024,
+        2165.000238,
+        2190.00024,
+        2215.000238,
+        2240.000244,
+        2265.00024,
+        2290.000238,
+        2315.00024,
+        2340.000238,
+        2365.000238,
+        2390.000244,
+        2415.00024,
+        2440.000242
+      ],
+      "acceleration_episode_count": 98,
+      "deceleration_episode_count": 98,
+      "acceleration_recurrence_s": {
+        "min": 24.999994,
+        "max": 25.000006,
+        "mean": 24.999999958762885,
+        "std_population": 2.9284157980008586e-06,
+        "median": 25.0,
+        "p01": 24.999994,
+        "p99": 25.000006
+      },
+      "nonzero_update_intervals_within_ramps_ms": {
+        "min": 99.99,
+        "max": 100.012,
+        "mean": 99.99998745046236,
+        "std_population": 0.0029471076610629292,
+        "median": 100.0,
+        "p01": 99.994,
+        "p99": 100.006
+      }
+    },
+    "speed_dynamics": {
+      "frame_to_frame_step_counts": {
+        "-2": 2437,
+        "0": 239222,
+        "2": 2450
+      },
+      "acceleration_starts_s": [
+        5.000488,
+        30.000488,
+        55.000484,
+        80.000492,
+        105.00049,
+        130.000484,
+        155.000486,
+        180.000484,
+        205.000486,
+        230.00049,
+        255.000486,
+        280.000492,
+        305.00049,
+        330.000486,
+        355.00049,
+        380.000488,
+        405.000484,
+        430.000488,
+        455.000482,
+        480.00049,
+        505.000486,
+        530.000486,
+        555.000486,
+        580.000482,
+        605.000484,
+        630.000488,
+        655.000484,
+        680.000492,
+        705.000486,
+        730.000484,
+        755.000486,
+        780.000486,
+        805.000482,
+        830.00049,
+        855.000486,
+        880.000494,
+        905.000492,
+        930.000484,
+        955.000488,
+        980.000484,
+        1005.000484,
+        1030.000488,
+        1055.000486,
+        1080.000492,
+        1105.000488,
+        1130.000486,
+        1155.000488,
+        1180.000486,
+        1205.000484,
+        1230.000486,
+        1255.000484,
+        1280.00049,
+        1305.000486,
+        1330.000484,
+        1355.000488,
+        1380.000486,
+        1405.000486,
+        1430.000488,
+        1455.000484,
+        1480.000496,
+        1505.000486,
+        1530.000484,
+        1555.000486,
+        1580.000484,
+        1605.000488,
+        1630.000488,
+        1655.000484,
+        1680.000492,
+        1705.00049,
+        1730.000484,
+        1755.000486,
+        1780.000484,
+        1805.000486,
+        1830.00049,
+        1855.000486,
+        1880.000492,
+        1905.00049,
+        1930.000486,
+        1955.00049,
+        1980.000488,
+        2005.000484,
+        2030.000488,
+        2055.000482,
+        2080.00049,
+        2105.000486,
+        2130.000486,
+        2155.000486,
+        2180.000482,
+        2205.000484,
+        2230.000488,
+        2255.000484,
+        2280.000492,
+        2305.000486,
+        2330.000484,
+        2355.000486,
+        2380.000486,
+        2405.000482,
+        2430.00049
+      ],
+      "deceleration_starts_s": [
+        15.000486,
+        40.000492,
+        65.000488,
+        90.000486,
+        115.000484,
+        140.000486,
+        165.000484,
+        190.000484,
+        215.000492,
+        240.000488,
+        265.000488,
+        290.000488,
+        315.000486,
+        340.000486,
+        365.000484,
+        390.000484,
+        415.000486,
+        440.000492,
+        465.000486,
+        490.000488,
+        515.000484,
+        540.000486,
+        565.000484,
+        590.000484,
+        615.000484,
+        640.00049,
+        665.000486,
+        690.000484,
+        715.000484,
+        740.000484,
+        765.000484,
+        790.000488,
+        815.000488,
+        840.000492,
+        865.000484,
+        890.000486,
+        915.000484,
+        940.000484,
+        965.00049,
+        990.000484,
+        1015.000484,
+        1040.000488,
+        1065.000488,
+        1090.000488,
+        1115.000484,
+        1140.000486,
+        1165.000486,
+        1190.000484,
+        1215.000488,
+        1240.000494,
+        1265.000486,
+        1290.000488,
+        1315.000486,
+        1340.000486,
+        1365.000486,
+        1390.000488,
+        1415.000486,
+        1440.000488,
+        1465.000484,
+        1490.00049,
+        1515.000484,
+        1540.000486,
+        1565.000486,
+        1590.000488,
+        1615.000486,
+        1640.000492,
+        1665.000488,
+        1690.000486,
+        1715.000484,
+        1740.000486,
+        1765.000484,
+        1790.000484,
+        1815.000492,
+        1840.000488,
+        1865.000488,
+        1890.000488,
+        1915.000486,
+        1940.000486,
+        1965.000484,
+        1990.000484,
+        2015.000486,
+        2040.000492,
+        2065.000486,
+        2090.000488,
+        2115.000484,
+        2140.000486,
+        2165.000484,
+        2190.000484,
+        2215.000484,
+        2240.00049,
+        2265.000486,
+        2290.000484,
+        2315.000484,
+        2340.000484,
+        2365.000484,
+        2390.000488,
+        2415.000488,
+        2440.000492
+      ],
+      "acceleration_episode_count": 98,
+      "deceleration_episode_count": 98,
+      "acceleration_recurrence_s": {
+        "min": 24.99999,
+        "max": 25.000012,
+        "mean": 25.000000020618554,
+        "std_population": 4.425743298210877e-06,
+        "median": 24.999998,
+        "p01": 24.99999192,
+        "p99": 25.00000816
+      },
+      "nonzero_update_intervals_within_ramps_ms": {
+        "min": 99.986,
+        "max": 100.01599999999999,
+        "mean": 100.00004945640588,
+        "std_population": 0.004366021740140729,
+        "median": 100.0,
+        "p01": 99.99,
+        "p99": 100.01
+      }
+    }
+  },
+  "blf_audit": {
+    "file_bytes": 5407852,
+    "header_objects": 539488,
+    "header_start": [
+      2026,
+      10,
+      3,
+      14,
+      16,
+      12,
+      18,
+      496
+    ],
+    "header_stop": [
+      2026,
+      10,
+      3,
+      14,
+      16,
+      52,
+      59,
+      606
+    ],
+    "outer_object_counts": {
+      "10": 233
+    },
+    "inner_object_counts": {
+      "65": 5,
+      "86": 537042,
+      "4": 2441,
+      "128": 1,
+      "115": 8
+    },
+    "timestamp_flags": {
+      "2": 539492,
+      "0": 4
+    },
+    "header_versions": {
+      "1": 539496,
+      "3": 1
+    },
+    "compression_methods": {
+      "2": 233
+    },
+    "objects_parsed": 539497,
+    "frames": 537042,
+    "object_min_ns": 0,
+    "object_max_ns": 2441110000000,
+    "python_can_crosschecked_frames": 537042,
+    "statistics_records": 2441,
+    "statistics_field_ranges": {
+      "channel": [
+        1,
+        1
+      ],
+      "bus_load_0_01_percent": [
+        529,
+        541
+      ],
+      "standard_data_frames": [
+        216,
+        220
+      ],
+      "extended_data_frames": [
+        0,
+        0
+      ],
+      "standard_remote_frames": [
+        0,
+        0
+      ],
+      "extended_remote_frames": [
+        0,
+        0
+      ],
+      "error_frames": [
+        0,
+        0
+      ],
+      "overload_frames": [
+        0,
+        0
+      ],
+      "reserved": [
+        491,
+        491
+      ]
+    },
+    "header_count_note": "539497 inner records were parsed. Removing 8 type-115 restore-point records and the 1 type-128 header-version-3 record yields the header count 539488; no CAN frames were skipped."
+  },
+  "limitations": [
+    "The recorded duration is 2441.11 seconds, not 120 seconds. The timestamps cannot establish elapsed wall-clock recording time or whether CANoe used accelerated simulation. Header start/stop fields have no explicit timezone; shown as recorded.",
+    "All CAN frames are marked Tx on CAN1. This is a behavioral baseline for the recorded message streams; it does not authenticate a physical ECU or establish independent receiver delivery.",
+    "Signal decoding follows the supplied byte map with unsigned factor-1, offset-0 values. The BLF names ECU_Fingerprinting.dbc but does not provide the DBC content, so scaling and units are not independently verified.",
+    "DoorStatus and WarningLamp are always 0 and EngineTemp always 85. The dataset covers only those states; other valid states must be specified or collected before treating them as anomalies.",
+    "No counter skips, nominal transmission gaps, CAN error objects, or data-loss/overrun object types are observed. This does not exclude filtering before logging or loss of exactly 256 counter increments by counters alone; timing was checked separately.",
+    "All 233 compressed containers parse without truncation and all 537042 frames match python-can 4.6.1. The library skips one header-version-3 type-128 trigger-condition record. Its boundary was audited but its contents were not decoded; fault-injection configuration is not established.",
+    "Jitter is the population standard deviation of consecutive same-ID timestamp intervals. Timestamp values use nanosecond storage; every CAN timestamp lies on a 2-microsecond grid. Storage units do not prove physical timestamp precision.",
+    "Small period variations are an observed simulation baseline. Use separate hardware recordings and held-out normal data to choose detector tolerances; these observations are not universal safe limits."
+  ],
+  "methods": {
+    "rate_interval_hz": "(N-1)/(last_same_stream_timestamp-first_same_stream_timestamp)",
+    "rate_per_measurement_second_hz": "N/header_span_s",
+    "jitter_std_us": "population standard deviation of same-stream intervals divided by 1000 ns/us",
+    "period_error_us": "(observed interval - design period)/1000 ns/us",
+    "percentiles": "NumPy linear interpolation",
+    "counter_rule": "(current byte4 - previous byte4) modulo 256 == 1",
+    "stream_grouping": "CAN channel, standard/extended format, direction, ID; only one channel, one format and Tx direction occur"
+  },
+  "next_phase": [
+    "Retain this BLF and JSON as an immutable simulation training baseline. Record a separate normal run for validation, preserving complete scenario cycles in each partition.",
+    "Implement an offline detector keyed by channel, frame format, direction and CAN ID. Check unknown IDs, DLC, period distributions, timeout, modular counters, signal values and scenario-aware changes.",
+    "Choose timing margins on held-out normal traffic rather than demanding exactly 10/100 ms or copying observed maximum jitter as a universal threshold. Keep learned ranges separate from explicitly allowed normal states.",
+    "In the CANoe simulation, inject one controlled fault at a time: missing transmissions, changed period, DLC, counter repeat/skip, out-of-range RPM or speed, frozen signal during a commanded ramp, and brake/speed inconsistency. Save each in a separate labeled log with start/stop markers.",
+    "Compare predicted alerts against labels: false positives, recall and detection delay by fault type. Retrain the timing baseline before ESP32 or physical-bus trials."
+  ]
+}

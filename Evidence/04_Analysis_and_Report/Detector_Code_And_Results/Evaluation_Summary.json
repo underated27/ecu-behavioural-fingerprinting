@@ -1,0 +1,76 @@
+{
+  "analysis_date": "2026-10-16",
+  "scope": "Functional checks on supplied labeled files, not independent accuracy/FPR/latency validation",
+  "policy": {
+    "period_tolerance_percent": 5,
+    "observation_gap_s": 1,
+    "missing_period_multiplier": 3,
+    "status": "provisional, not independently calibrated"
+  },
+  "results": [
+    {
+      "dataset": "normal",
+      "filename": "Validation_CAN_Traffic (2).blf",
+      "frames": 238284,
+      "header_span_s": 1083.12,
+      "expected_kind": "none",
+      "expected_can_id": "",
+      "expected_signal": "",
+      "expected_rule_occurrences": 0,
+      "first_expected_flag_s": "",
+      "other_anomaly_groups": 0,
+      "coverage_groups": 0,
+      "status": "expected_behavior_observed",
+      "dataset_role": "Normal sample that exactly duplicates the training-log prefix; independence not established",
+      "sha256": "823cf1d7b3c2ce91cfe483f0503b373d40e37a41241e1518e4b4eeaaf911a06e"
+    },
+    {
+      "dataset": "engine_period",
+      "filename": "Fault_EnginePeriod_20ms.blf",
+      "frames": 469495,
+      "header_span_s": 13001.35,
+      "expected_kind": "period_deviation",
+      "expected_can_id": "0x100",
+      "expected_signal": "",
+      "expected_rule_occurrences": 138085,
+      "first_expected_flag_s": 0.04024,
+      "other_anomaly_groups": 0,
+      "coverage_groups": 1,
+      "status": "expected_behavior_observed_with_coverage_events",
+      "dataset_role": "Labeled 20-ms engine timing fault in the observed sections; one shared recording gap",
+      "sha256": "d3e519dd8fce52573f417b7cd27fe2b385d22a33113088600a69524a4910feb0"
+    },
+    {
+      "dataset": "counter_frozen",
+      "filename": "Fault_EngineCounter_Frozen.blf",
+      "frames": 1518510,
+      "header_span_s": 6902.32,
+      "expected_kind": "counter_repeat",
+      "expected_can_id": "0x100",
+      "expected_signal": "",
+      "expected_rule_occurrences": 690231,
+      "first_expected_flag_s": 0.020244,
+      "other_anomaly_groups": 0,
+      "coverage_groups": 0,
+      "status": "expected_behavior_observed",
+      "dataset_role": "Labeled engine counter frozen at zero throughout the captured data",
+      "sha256": "a140ce7960ee05c87d1dc4592255fd12f791d1bb5df3e728af91a0ac4216ceea"
+    },
+    {
+      "dataset": "rpm7000",
+      "filename": "Fault_EngineRPM_7000.blf",
+      "frames": 698656,
+      "header_span_s": 3175.71,
+      "expected_kind": "signal_range",
+      "expected_can_id": "0x100",
+      "expected_signal": "EngineRPM",
+      "expected_rule_occurrences": 317571,
+      "first_expected_flag_s": 0.010244,
+      "other_anomaly_groups": 0,
+      "coverage_groups": 0,
+      "status": "expected_behavior_observed",
+      "dataset_role": "Labeled engine RPM fixed at 7000 throughout the captured data",
+      "sha256": "ac4218b0839520858f64dbfc9322caf9c835f7e7d0ef4e9be5d153f5ee39b2ba"
+    }
+  ]
+}

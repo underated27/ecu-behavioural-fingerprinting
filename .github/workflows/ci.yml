@@ -1,0 +1,19 @@
+name: Python functional checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Detector unit tests
+        run: python -m unittest discover -s ECU_Detector/tests -v
+      - name: Comparison logic checks
+        run: python -c "import runpy; m=runpy.run_path('Results/Localization_Method_Comparison/compare_methods.py'); m['unit_checks']()"

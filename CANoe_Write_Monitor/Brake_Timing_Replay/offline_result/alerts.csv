@@ -1,0 +1,2 @@
+kind,severity,channel,can_id,signal,first_s,last_s,occurrences,examples
+period_deviation,anomaly,1,0x120,,40.020492,50.000488,500,"[{""observed_ms"":20.004,""expected_ms"":10.0},{""observed_ms"":20.0,""expected_ms"":10.0},{""observed_ms"":20.004,""expected_ms"":10.0},{""observed_ms"":19.99,""expected_ms"":10.0},{""observed_ms"":20.011,""expected_ms"":10.0}]"

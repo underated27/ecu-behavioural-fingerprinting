@@ -1,0 +1,41 @@
+DUPLICATE CLEANUP - 23 OCTOBER 2026
+=====================================
+Consolidated 1,225 duplicate file copies (about 1.06 GB) and removed 134 empty folders.
+The organised videos, screenshots and logs are in Evidence/.
+Required tool and index paths are retained as relative references to one stored copy.
+Cleanup map and integrity checks: Results/Project_Cleanup/.
+For a standalone export, copy the reference targets as ordinary files.
+
+COMPLETE PROJECT REPORT - 23 OCTOBER 2026
+Open 04_Analysis_and_Report/00_Complete_Project_Report.pdf.
+120 pages with the latest evidence, full CAPL/core Python listings and validation guidance.
+The older report is retained as an earlier revision.
+
+ECU FINGERPRINTING - PRESENTATION EVIDENCE
+Prepared 22 October 2026
+
+Open 00_Evidence_Index.html in a browser for the clickable visual library.
+Use 06_PPT_Plan/PPT_Storyline.txt to structure the presentation.
+Slide_Evidence_Map.csv lists the exact files to use on each slide.
+Video_Cue_Sheet.csv identifies useful playback positions.
+
+01_Latest_Panel_Demo     Latest original screenshots/videos, selected video frames,
+                         returned CAPL/compiled files, variables and source ZIP.
+02_Earlier_CANoe_Demos   Earlier single timing and four-fault sequence videos,
+                         screenshots, selected frames and original source files.
+03_CAN_Logs             All unique actual project BLFs, with accurate filenames.
+04_Analysis_and_Report  Existing PDF, measured summaries, decoded traces and detector.
+05_Software_Validation  Synthetic datasets/results and host logic tests, clearly separate.
+06_PPT_Plan             Twelve-slide outline, evidence map, video cues and evidence notes.
+
+All Latest files are included. Originals elsewhere in the project remain intact.
+Repeated byte-identical actual BLFs are stored once. 00_Source_to_Evidence.csv
+maps original filenames and ZIP members to organised locations and SHA-256 hashes.
+
+IMPORTANT FOR SLIDES
+The latest panel is visible in the recordings, but its native .xvp file and new
+BLF captures were not included. Use the earlier decoded BLFs for measured timing
+results, and the latest media for the four-node panel demonstration.
+Videos demonstrate fault types in sequence; do not call them proven simultaneous
+live injections. The software tests are not CANoe recordings. Read the complete
+notes in 06_PPT_Plan/Evidence_Limitations.txt before making validation claims.

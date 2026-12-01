@@ -1,0 +1,58 @@
+SOFTWARE HOST LOGIC EXAMPLE. Not captured in CANoe.
+[0.010 s] [SEEN] EngineECU ID=0x100; observing baseline rules
+[0.010 s] [SEEN] BrakeECU ID=0x120; observing baseline rules
+[0.100 s] [SEEN] BodyECU ID=0x140; observing baseline rules
+[0.100 s] [SEEN] DashboardECU ID=0x200; observing baseline rules
+==========================================
+          ANOMALY DETECTION
+==========================================
+ALERT: ANOMALY DETECTED
+CAN ID          : 0x120
+Associated ECU  : BrakeECU
+Rule Code       : MISSING_STREAM
+Detection Time  : 1.040 s
+Observed Silence: 40.000 ms
+Timeout Limit   : 30.000 ms
+Fault Type      : MISSING MESSAGE STREAM
+==========================================
+==========================================
+          ANOMALY DETECTION
+==========================================
+ALERT: ANOMALY DETECTED
+CAN ID          : 0x120
+Associated ECU  : BrakeECU
+Rule Code       : PERIOD
+Detection Time  : 3.010 s
+Expected Period : 10.000 ms
+Observed Period : 2010.000 ms
+Allowed Period  : 9.500..10.500 ms
+Fault Type      : TIMING ANOMALY
+==========================================
+==========================================
+                 RECOVERY
+==========================================
+RECOVERED: RULE BACK WITHIN BASELINE
+CAN ID          : 0x120
+Associated ECU  : BrakeECU
+Rule Code       : MISSING_STREAM
+Recovery Time   : 3.030 s
+Confirmation    : 3 consecutive valid observations
+==========================================
+==========================================
+                 RECOVERY
+==========================================
+RECOVERED: RULE BACK WITHIN BASELINE
+CAN ID          : 0x120
+Associated ECU  : BrakeECU
+Rule Code       : PERIOD
+Recovery Time   : 3.040 s
+Confirmation    : 3 consecutive valid observations
+==========================================
+ECU STATUS
+Snapshot Time   : 5.000 s
+EngineECU        NORMAL
+BrakeECU         NORMAL
+BodyECU          NORMAL
+DashboardECU     NORMAL
+Last RPM=900 rpm, Speed=0 km/h; NORMAL refers only to the checked baseline rules.
+==========================================

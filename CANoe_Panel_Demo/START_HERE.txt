@@ -1,0 +1,72 @@
+FOUR ECU PANEL DEMONSTRATION
+Prepared: 20 October 2026
+
+Keep EngineECU, BrakeECU, BodyECU and DashboardECU as four separate transmitting
+nodes on simulated CAN1. Add Monitor as a fifth, receiving-only observer.
+The panel changes each ECU's actual transmitted frames. Monitor detects faults
+from those frames; it does not read fault-switch settings to decide an anomaly.
+
+WHAT IS READY
+  01_CAPL: four revised ECU programs and Monitor.can.
+  02_Panel: system-variable definitions, exact control bindings, layout reference,
+            and instructions for building the native panel in CANoe.
+  03_Database: copy of your original DBC.
+  04_Validation: software check results and a run sheet for real CANoe validation.
+  05_Evidence: place new BLFs, recordings, screenshots and the saved CANoe setup here.
+
+WHAT STILL NEEDS THE WINDOWS PC
+  The native .xvp panel has NOT been created. Build it with CANoe Panel Designer
+  using 02_Panel/Panel_Setup.txt. No .cfg file has been altered.
+  Import the system variables BEFORE compiling the five CAPL programs.
+  The .vsysvar XML is well formed but its import has NOT been tested in CANoe.
+  If your version rejects it, create the same signed 32-bit integer variables
+  manually from Panel_Bindings.csv, using namespace ECUDemo and initial value 0.
+  CANoe compilation, event routing, panel bindings and actual captures remain
+  target-PC validation steps. Host checks are not a substitute for those steps.
+
+FASTEST FIRST DEMONSTRATION
+  1. Save a copy of your working CANoe configuration.
+  2. Disable Single_Fault, Multi_Fault, replay and duplicate transmitters.
+  3. Import 02_Panel/ECU_Panel_Variables.vsysvar in CANoe System Variables.
+  4. Assign the four revised ECU programs to the original four nodes.
+  5. Add Monitor.can to a separate CAN1 simulation node; compile all five.
+  6. Build only these panel controls first:
+       Engine_Freeze, Engine_RPMHigh, Engine_RPMJump, Brake_SpeedHigh,
+       Body_Silence, Dashboard_Reserved, ClearFaults, ShowStatus.
+     Add the other switches after this first end-to-end test works.
+  7. Start measurement, wait for four NORMAL statuses, switch on one fault,
+     inspect Trace and Write, switch it off and confirm recovery.
+  8. Run the complete run sheet before showing the guide.
+
+FAULT COVERAGE
+  Engine: timing, frozen counter, counter jumps, high RPM, in-range RPM jumps,
+          high temperature, message loss, wrong message length.
+  Brake: timing, frozen counter, counter jumps, high speed, in-range speed jumps,
+         message loss, wrong message length.
+  Body / Dashboard: timing, message loss, wrong length, reserved-bit change.
+  Door-open and warning-lamp-on controls demonstrate normal state changes.
+
+LIMITS TO EXPLAIN TO THE GUIDE
+  Rules describe this simulation: RPM 900..2500, speed 0..50, temperature 85.
+  These are not universal vehicle limits or the DBC's full representable ranges.
+  New step rules allow at most 50 RPM or 2 km/h change between consecutive
+  valid, in-range frames separated by at most 10.5 ms. They reflect the supplied
+  scenario's steps, not a physical acceleration model. Larger in-range changes
+  are detected; randomness by itself is not a fault. Timing plus jump faults can
+  suspend step comparisons when intervals exceed 10.5 ms.
+  Reserved-bit rules require unused bits 1..7 of Body/Dashboard byte 0 to stay 0;
+  they do not treat the one-bit DoorStatus or WarningLamp state 1 as abnormal.
+  Associated ECU means the expected ECU mapped to a CAN ID, not authenticated
+  proof of a physical sender. Only the four expected CAN1 standard IDs are checked.
+  Whole-bus silence is a coverage limitation; individual missing-stream alarms
+  require other expected traffic to continue. Time handling is for short demos.
+
+SOFTWARE VERIFICATION
+  See 04_Validation/Logic_Check_Results.json for the exact source hashes and cases.
+  Transformed C-compatible ECU timer/event logic and monitor core were exercised
+  in a software scheduler: 23 single fault switches, recovery, four concurrent
+  ECU faults, control precedence, normal states, counter wrap and coverage gaps.
+  The extended monitor also accepted all 537,042 original normal-log frames.
+  Example Write outputs are explicitly host-generated, not CANoe screenshots.
+
+No original logs, recordings or ECU programs were overwritten.

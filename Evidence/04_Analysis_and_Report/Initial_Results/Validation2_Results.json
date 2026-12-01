@@ -1,0 +1,326 @@
+{
+  "schema_version": "1.0",
+  "status": "consistent_baseline_with_duplicate_prefix",
+  "source": {
+    "filename": "Validation_CAN_Traffic (2).blf",
+    "bytes": 2404782,
+    "sha256": "823cf1d7b3c2ce91cfe483f0503b373d40e37a41241e1518e4b4eeaaf911a06e"
+  },
+  "baseline": {
+    "filename": "ECU_Fingerprints.json",
+    "source_blf_sha256": "7a69e2873af110d92344afc2740038af4936c98f91c04b2bde1b86541d8095f5"
+  },
+  "measurement": {
+    "header_start_as_recorded": "2026-10-14 16:38:59.520000",
+    "header_stop_as_recorded": "2026-10-14 16:57:02.640000",
+    "header_span_s": 1083.12,
+    "requested_minimum_s": 125,
+    "duration_requirement_met": true,
+    "first_can_relative_s": 0.010244,
+    "last_can_relative_s": 1083.110486,
+    "can_span_s": 1083.100242,
+    "frames": 238284,
+    "actual_can_ids": [
+      "0x100",
+      "0x120",
+      "0x140",
+      "0x200"
+    ],
+    "unexpected_can_ids": []
+  },
+  "comparison": {
+    "diagnostic_deviations": 0,
+    "exact_baseline_prefix": true,
+    "exact_matching_prefix_frames": 238284,
+    "independent_normal_validation_established": false,
+    "false_positive_rate_established": false,
+    "rule_scope": "Baseline observed interval min/max, signal ranges, DLC, stream identity, interior nominal slots, modular counters, and supplied CAPL scenario model."
+  },
+  "streams": [
+    {
+      "ecu": "EngineECU",
+      "can_id": "0x100",
+      "frames": 108311,
+      "first_relative_s": 0.010244,
+      "last_relative_s": 1083.11024,
+      "dlc_counts": {
+        "8": 108311
+      },
+      "mean_period_ms": 9.99999996306897,
+      "min_period_ms": 9.99,
+      "max_period_ms": 10.01,
+      "jitter_std_us": 2.189035214826456,
+      "max_abs_period_error_us": 10.0,
+      "rate_interval_hz": 100.00000036931033,
+      "missing_interior_nominal_slots": 0,
+      "duplicate_nominal_slots": 0,
+      "negative_intervals": 0,
+      "intervals_outside_baseline_observed_envelope": 0,
+      "dlc_mismatch_frames": 0,
+      "stream_identity_mismatch_frames": 0,
+      "signals": {
+        "EngineRPM": {
+          "min": 900,
+          "max": 2500,
+          "unique_count": 33,
+          "changes": 2784,
+          "outside_baseline_range_frames": 0
+        },
+        "EngineTemp": {
+          "min": 85,
+          "max": 85,
+          "unique_count": 1,
+          "changes": 0,
+          "outside_baseline_range_frames": 0
+        }
+      },
+      "counter": {
+        "first": 0,
+        "last": 22,
+        "transitions": 108310,
+        "correct_transitions": 108310,
+        "discontinuities": 0,
+        "wraps": 423
+      }
+    },
+    {
+      "ecu": "BrakeECU",
+      "can_id": "0x120",
+      "frames": 108311,
+      "first_relative_s": 0.010494,
+      "last_relative_s": 1083.110486,
+      "dlc_counts": {
+        "8": 108311
+      },
+      "mean_period_ms": 9.999999926137937,
+      "min_period_ms": 9.986,
+      "max_period_ms": 10.014,
+      "jitter_std_us": 3.548323695363599,
+      "max_abs_period_error_us": 14.0,
+      "rate_interval_hz": 100.00000073862064,
+      "missing_interior_nominal_slots": 0,
+      "duplicate_nominal_slots": 0,
+      "negative_intervals": 0,
+      "intervals_outside_baseline_observed_envelope": 0,
+      "dlc_mismatch_frames": 0,
+      "stream_identity_mismatch_frames": 0,
+      "signals": {
+        "VehicleSpeed": {
+          "min": 0,
+          "max": 50,
+          "unique_count": 26,
+          "changes": 2175,
+          "outside_baseline_range_frames": 0
+        },
+        "BrakeApplied": {
+          "min": 0,
+          "max": 1,
+          "unique_count": 2,
+          "changes": 86,
+          "outside_baseline_range_frames": 0
+        }
+      },
+      "counter": {
+        "first": 0,
+        "last": 22,
+        "transitions": 108310,
+        "correct_transitions": 108310,
+        "discontinuities": 0,
+        "wraps": 423
+      }
+    },
+    {
+      "ecu": "BodyECU",
+      "can_id": "0x140",
+      "frames": 10831,
+      "first_relative_s": 0.10074,
+      "last_relative_s": 1083.10074,
+      "dlc_counts": {
+        "8": 10831
+      },
+      "mean_period_ms": 100.0,
+      "min_period_ms": 99.986,
+      "max_period_ms": 100.016,
+      "jitter_std_us": 3.569336941924389,
+      "max_abs_period_error_us": 16.0,
+      "rate_interval_hz": 10.0,
+      "missing_interior_nominal_slots": 0,
+      "duplicate_nominal_slots": 0,
+      "negative_intervals": 0,
+      "intervals_outside_baseline_observed_envelope": 0,
+      "dlc_mismatch_frames": 0,
+      "stream_identity_mismatch_frames": 0,
+      "signals": {
+        "DoorStatus": {
+          "min": 0,
+          "max": 0,
+          "unique_count": 1,
+          "changes": 0,
+          "outside_baseline_range_frames": 0
+        }
+      },
+      "counter": null
+    },
+    {
+      "ecu": "DashboardECU",
+      "can_id": "0x200",
+      "frames": 10831,
+      "first_relative_s": 0.100992,
+      "last_relative_s": 1083.100992,
+      "dlc_counts": {
+        "8": 10831
+      },
+      "mean_period_ms": 100.0,
+      "min_period_ms": 99.986,
+      "max_period_ms": 100.016,
+      "jitter_std_us": 3.569336941924389,
+      "max_abs_period_error_us": 16.0,
+      "rate_interval_hz": 10.0,
+      "missing_interior_nominal_slots": 0,
+      "duplicate_nominal_slots": 0,
+      "negative_intervals": 0,
+      "intervals_outside_baseline_observed_envelope": 0,
+      "dlc_mismatch_frames": 0,
+      "stream_identity_mismatch_frames": 0,
+      "signals": {
+        "WarningLamp": {
+          "min": 0,
+          "max": 0,
+          "unique_count": 1,
+          "changes": 0,
+          "outside_baseline_range_frames": 0
+        }
+      },
+      "counter": null
+    }
+  ],
+  "driving_scenarios": {
+    "complete_25_second_windows": 43,
+    "final_partial_window_s": 8.11999999999989,
+    "all_five_phases_present": true,
+    "rpm_model_mismatch_frames": 0,
+    "speed_model_mismatch_frames": 0,
+    "brake_phase_mismatch_frames": 0,
+    "speed_increases_with_brake": 0,
+    "speed_decreases_without_brake": 0,
+    "rpm_episodes": {
+      "acceleration_starts": 44,
+      "deceleration_starts": 43,
+      "step_counts": {
+        "-50": 1376,
+        "0": 105526,
+        "50": 1408
+      }
+    },
+    "speed_episodes": {
+      "acceleration_starts": 44,
+      "deceleration_starts": 43,
+      "step_counts": {
+        "-2": 1075,
+        "0": 106135,
+        "2": 1100
+      }
+    }
+  },
+  "blf_audit": {
+    "file_bytes": 2404782,
+    "header_objects": 239372,
+    "header_start": [
+      2026,
+      10,
+      3,
+      14,
+      16,
+      38,
+      59,
+      520
+    ],
+    "header_stop": [
+      2026,
+      10,
+      3,
+      14,
+      16,
+      57,
+      2,
+      640
+    ],
+    "outer_object_counts": {
+      "10": 105
+    },
+    "inner_object_counts": {
+      "65": 5,
+      "86": 238284,
+      "4": 1083,
+      "128": 1,
+      "115": 4
+    },
+    "timestamp_flags": {
+      "2": 239372,
+      "0": 4
+    },
+    "header_versions": {
+      "1": 239376,
+      "3": 1
+    },
+    "compression_methods": {
+      "2": 105
+    },
+    "objects_parsed": 239377,
+    "frames": 238284,
+    "object_min_ns": 0,
+    "object_max_ns": 1083120000000,
+    "python_can_crosschecked_frames": 238284,
+    "statistics_records": 1083,
+    "statistics_field_ranges": {
+      "channel": [
+        1,
+        1
+      ],
+      "bus_load_0_01_percent": [
+        529,
+        541
+      ],
+      "standard_data_frames": [
+        216,
+        220
+      ],
+      "extended_data_frames": [
+        0,
+        0
+      ],
+      "standard_remote_frames": [
+        0,
+        0
+      ],
+      "extended_remote_frames": [
+        0,
+        0
+      ],
+      "error_frames": [
+        0,
+        0
+      ],
+      "overload_frames": [
+        0,
+        0
+      ],
+      "reserved": [
+        491,
+        491
+      ]
+    },
+    "header_count_note": "Parsed 239377 inner records; header reports 239372. Excluding 4 type-115 and 1 type-128 records yields 239372. All containers parse completely."
+  },
+  "limitations": [
+    "Every CAN frame exactly matches the corresponding frame in the original baseline prefix: relative nanosecond timestamp, channel, CAN ID, standard/extended flag, direction flags, DLC, and payload. The new file therefore contains no independent CAN-frame observations compared with that prefix. A deterministic fresh simulation, replay, or export could explain this; the log cannot distinguish them.",
+    "Normal baseline consistency checks report zero deviations, but this duplicate frame sequence cannot establish an independent detector false-positive rate or generalization performance.",
+    "DoorStatus and WarningLamp remain 0; EngineTemp remains 85. Other legitimate values are not covered.",
+    "The DBC contents were not supplied. Decoding uses the provided unsigned byte map with factor 1 and offset 0; physical units are assumed from the project.",
+    "All frames are Tx on CAN1. This describes the recorded simulated streams and does not authenticate physical ECU identity or independently verify receiver delivery.",
+    "One header-version-3 type-128 record was boundary-audited but its contents were not decoded. CAN frame extraction is complete; fault-injection configuration is not proven from the BLF.",
+    "Header timestamps have no explicit timezone and do not establish wall-clock time spent recording.",
+    "Observed timing envelopes are descriptive measurements, not calibrated detector tolerances. Physical hardware needs its own baseline."
+  ],
+  "next_action": "Proceed with a controlled CANoe EngineStatus timing-fault experiment and compare its log with the unchanged baseline. Independent normal validation remains outstanding; use a genuinely different normal recording or deliberately varied normal simulation run before assessing generalization or calibrating tolerances."
+}

@@ -1,0 +1,42 @@
+/*@!Encoding:1252*/
+variables
+{
+  msTimer bodyTimer;
+
+  message 0x140 bodyMsg;
+
+  int doorStatus = 0;
+}
+
+on start
+{
+  bodyMsg.dlc = 8;
+
+  write("Body ECU Started");
+
+  setTimer(bodyTimer, 100);
+}
+
+on timer bodyTimer
+{
+  bodyMsg.byte(0) = doorStatus;
+
+  bodyMsg.byte(1) = 0;
+  bodyMsg.byte(2) = 0;
+  bodyMsg.byte(3) = 0;
+  bodyMsg.byte(4) = 0;
+  bodyMsg.byte(5) = 0;
+  bodyMsg.byte(6) = 0;
+  bodyMsg.byte(7) = 0;
+
+  output(bodyMsg);
+
+  setTimer(bodyTimer, 100);
+}
+
+on key 'd'
+{
+  doorStatus = !doorStatus;
+
+  write("Door Status Changed: %d", doorStatus);
+}

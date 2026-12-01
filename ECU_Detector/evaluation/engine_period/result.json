@@ -1,0 +1,235 @@
+{
+  "detector_version": "1.0.0",
+  "mode": "offline",
+  "frames_seen": 469495,
+  "first_frame_s": 0.01025,
+  "last_frame_s": 13001.35025,
+  "policy": {
+    "period_tolerance_percent": 5.0,
+    "observation_gap_s": 1.0,
+    "missing_period_multiplier": 3.0,
+    "scenario_model_enabled": false,
+    "status": "provisional engineering policy; not independently calibrated",
+    "boolean_states": "both 0 and 1 allowed by bit-signal definition",
+    "other_signal_limits": "learned baseline ranges; simulation scope"
+  },
+  "streams": [
+    {
+      "ecu": "EngineECU",
+      "can_id": "0x100",
+      "channel": 1,
+      "extended": false,
+      "direction": "Tx",
+      "count": 138087,
+      "timing_excluding_observation_gaps": {
+        "intervals": 138085,
+        "mean_ms": 19.999999942064985,
+        "min_ms": 19.99,
+        "max_ms": 20.01,
+        "jitter_std_us": 2.1943648257187327,
+        "interval_rate_hz": 50.000000144837536
+      },
+      "baseline_envelope_exceedances_diagnostic_only": 138085,
+      "counter_transitions_excluding_gaps": 138085,
+      "counter_repeats": 0,
+      "counter_rule_violations": 0,
+      "counter_wraps_excluding_gaps": 539,
+      "signal_ranges": {
+        "EngineRPM": {
+          "min": 900,
+          "max": 2500
+        },
+        "EngineTemp": {
+          "min": 85,
+          "max": 85
+        }
+      }
+    },
+    {
+      "ecu": "BrakeECU",
+      "can_id": "0x120",
+      "channel": 1,
+      "extended": false,
+      "direction": "Tx",
+      "count": 276174,
+      "timing_excluding_observation_gaps": {
+        "intervals": 276172,
+        "mean_ms": 9.999999978274277,
+        "min_ms": 9.748,
+        "max_ms": 10.252,
+        "jitter_std_us": 239.96280740183573,
+        "interval_rate_hz": 100.00000021725724
+      },
+      "baseline_envelope_exceedances_diagnostic_only": 276172,
+      "counter_transitions_excluding_gaps": 276172,
+      "counter_repeats": 0,
+      "counter_rule_violations": 0,
+      "counter_wraps_excluding_gaps": 1078,
+      "signal_ranges": {
+        "VehicleSpeed": {
+          "min": 0,
+          "max": 50
+        },
+        "BrakeApplied": {
+          "min": 0,
+          "max": 1
+        }
+      }
+    },
+    {
+      "ecu": "BodyECU",
+      "can_id": "0x140",
+      "channel": 1,
+      "extended": false,
+      "direction": "Tx",
+      "count": 27617,
+      "timing_excluding_observation_gaps": {
+        "intervals": 27615,
+        "mean_ms": 99.999999855151,
+        "min_ms": 99.986,
+        "max_ms": 100.014,
+        "jitter_std_us": 3.4407953944704404,
+        "interval_rate_hz": 10.0000000144849
+      },
+      "baseline_envelope_exceedances_diagnostic_only": 0,
+      "counter_transitions_excluding_gaps": 0,
+      "counter_repeats": 0,
+      "counter_rule_violations": 0,
+      "counter_wraps_excluding_gaps": 0,
+      "signal_ranges": {
+        "DoorStatus": {
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "ecu": "DashboardECU",
+      "can_id": "0x200",
+      "channel": 1,
+      "extended": false,
+      "direction": "Tx",
+      "count": 27617,
+      "timing_excluding_observation_gaps": {
+        "intervals": 27615,
+        "mean_ms": 99.999999855151,
+        "min_ms": 99.986,
+        "max_ms": 100.014,
+        "jitter_std_us": 3.4407953944704404,
+        "interval_rate_hz": 10.0000000144849
+      },
+      "baseline_envelope_exceedances_diagnostic_only": 0,
+      "counter_transitions_excluding_gaps": 0,
+      "counter_repeats": 0,
+      "counter_rule_violations": 0,
+      "counter_wraps_excluding_gaps": 0,
+      "signal_ranges": {
+        "WarningLamp": {
+          "min": 0,
+          "max": 0
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "kind": "period_deviation",
+      "severity": "anomaly",
+      "channel": 1,
+      "can_id": "0x100",
+      "extended": false,
+      "direction": "Tx",
+      "signal": null,
+      "first_s": 0.04024,
+      "last_s": 13001.34024,
+      "occurrences": 138085,
+      "examples": [
+        {
+          "observed_ms": 19.996,
+          "expected_ms": 10.0
+        },
+        {
+          "observed_ms": 20.002,
+          "expected_ms": 10.0
+        },
+        {
+          "observed_ms": 19.998,
+          "expected_ms": 10.0
+        },
+        {
+          "observed_ms": 20.004,
+          "expected_ms": 10.0
+        },
+        {
+          "observed_ms": 20.0,
+          "expected_ms": 10.0
+        }
+      ]
+    },
+    {
+      "kind": "recording_gap",
+      "severity": "coverage",
+      "channel": null,
+      "can_id": null,
+      "extended": null,
+      "direction": null,
+      "signal": null,
+      "first_s": 1622.160486,
+      "last_s": 11861.780244,
+      "occurrences": 1,
+      "examples": [
+        {
+          "last_observed_s": 1622.160486,
+          "first_after_gap_s": 11861.780244,
+          "gap_s": 10239.619758
+        }
+      ]
+    }
+  ],
+  "observation_gaps": [
+    {
+      "last_observed_s": 1622.160486,
+      "first_after_gap_s": 11861.780244,
+      "gap_s": 10239.619758
+    }
+  ],
+  "anomaly_event_groups": 1,
+  "coverage_event_groups": 1,
+  "interpretation": "Events aggregate rule violations by stream and signal; occurrences are not independent faults. No live latency, physical ECU identity, or independent false-positive performance is claimed. Whole-bus silence is reported as an observation gap with unknown cause.",
+  "input": {
+    "filename": "input.blf",
+    "bytes": 4969958,
+    "sha256": "d3e519dd8fce52573f417b7cd27fe2b385d22a33113088600a69524a4910feb0",
+    "uploaded_filename": "Fault_EnginePeriod_20ms.blf"
+  },
+  "baseline_source_sha256": "7a69e2873af110d92344afc2740038af4936c98f91c04b2bde1b86541d8095f5",
+  "reader_audit": {
+    "format": "BLF",
+    "complete": true,
+    "object_types": {
+      "65": 5,
+      "86": 469495,
+      "4": 2762,
+      "128": 2,
+      "115": 7
+    },
+    "header_versions": {
+      "1": 472269,
+      "3": 2
+    },
+    "containers": 204,
+    "frames": 469495,
+    "can_statistics_records": 2762,
+    "statistic_error_frame_sum": 0,
+    "statistic_overload_frame_sum": 0,
+    "bus_load_percent_min": 4.09,
+    "bus_load_percent_max": 4.2,
+    "header_object_count": 472263,
+    "header_file_bytes": 4969958,
+    "header_span_s": 13001.35,
+    "header_timezone": "unspecified",
+    "parsed_inner_objects": 472271,
+    "object_count_note": "Header and parsed object counts may use different metadata counting conventions. Inventory is retained; CAN extraction errors fail explicitly."
+  },
+  "dataset_role": "Labeled 20-ms engine timing fault in the observed sections; one shared recording gap"
+}

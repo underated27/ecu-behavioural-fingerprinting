@@ -1,0 +1,38 @@
+[
+  {
+    "capture": "01_Engine_Timing_20ms",
+    "matches_previous_result": true
+  },
+  {
+    "capture": "02_Engine_Counter_Frozen",
+    "matches_previous_result": true
+  },
+  {
+    "capture": "04_Brake_Timing_Single_Fault",
+    "matches_previous_result": true
+  },
+  {
+    "capture": "05_Four_Fault_Types_Sequential",
+    "matches_previous_result": true
+  },
+  {
+    "capture": "06_Brake_Timing_Returned_With_Wrong_RPM_Filename",
+    "matches_previous_result": true
+  },
+  {
+    "capture": "01_Normal_Training_Baseline",
+    "matches_previous_result": true
+  },
+  {
+    "capture": "02_Normal_Validation_Training_Prefix",
+    "matches_previous_result": true
+  },
+  {
+    "capture": "03_Normal_Short_Training_Prefix",
+    "matches_previous_result": true
+  },
+  {
+    "capture": "04_Normal_Long_Log_With_Observation_Gaps",
+    "matches_previous_result": true
+  }
+]

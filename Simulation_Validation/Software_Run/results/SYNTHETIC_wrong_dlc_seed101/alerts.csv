@@ -1,0 +1,2 @@
+kind,severity,channel,can_id,signal,first_s,last_s,occurrences,examples
+dlc_or_frame_type,anomaly,1,0x100,,40.000242,49.990247,1000,"[{""dlc"":4,""payload_bytes"":4,""expected_dlc"":8,""remote"":false},{""dlc"":4,""payload_bytes"":4,""expected_dlc"":8,""remote"":false},{""dlc"":4,""payload_bytes"":4,""expected_dlc"":8,""remote"":false},{""dlc"":4,""payload_bytes"":4,""expected_dlc"":8,""remote"":false},{""dlc"":4,""payload_bytes"":4,""expected_dlc"":8,""remote"":false}]"

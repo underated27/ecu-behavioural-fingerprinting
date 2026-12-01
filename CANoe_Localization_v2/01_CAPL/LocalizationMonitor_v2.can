@@ -1,0 +1,188 @@
+/*@!Encoding:1252*/
+// Independent traffic-only observer. Never reads injection settings or schedule.
+// Scoped to the specified Brake -> Dashboard speed forwarding dependency.
+// Provisional scenario envelope 0..50 km/h, not a universal physical speed limit.
+// Host model validation is separate from native CANoe compilation/operation.
+variables
+{
+  msTimer m_watchdog;
+  long m_historyCounter[64];
+  long m_historySpeed[64];
+  double m_historyTime[64];
+  long m_historyCount;
+  long m_historyNext;
+  long m_brakeSeen;
+  long m_dashboardSeen;
+  double m_lastBrakeMs;
+  double m_lastDashboardMs;
+  long m_state;
+  long m_pendingState;
+  long m_pendingCount;
+}
+
+void m_publish(long state, double nowMs)
+{
+  if (state == m_state) return;
+  m_state = state;
+  write("[LOCALIZATION] %.3f s state=%d", nowMs / 1000.0, state);
+  if (state == 0) write("WAITING: observing the version-2 dependency.");
+  if (state == 1) write("NORMAL: fresh Brake input and consistent Dashboard output.");
+  if (state == 2)
+  {
+    write("PROBABLE ORIGIN: Brake data path (expected owner of 0x120).");
+    write("DOWNSTREAM EFFECT: Dashboard forwards the observed abnormal Brake input.");
+  }
+  if (state == 3)
+  {
+    write("PROBABLE ORIGIN: Dashboard processing/output (expected owner of 0x200).");
+    write("EVIDENCE: matched Brake input is inside the scenario envelope; output differs.");
+  }
+  if (state == 4) write("UNRESOLVED: abnormal Brake input plus inconsistent Dashboard output; multiple causes possible.");
+  if (state == 5) write("UNRESOLVED INPUT: missing/stale, unmatchable or ambiguous input reference; no source attribution.");
+  if (state == 6) write("COVERAGE UNRESOLVED: required stream unavailable; cause not established.");
+  if (state == 7) write("SCHEMA UNRESOLVED: invalid/legacy frame layout; use the v2 DBC and transmitters.");
+  write("Scope: expected ECU data paths, not authenticated physical senders or proven malicious intent.");
+}
+
+void m_propose(long state, double nowMs)
+{
+  long needed;
+  // Unresolved states are immediate; positive attribution requires two frames.
+  // Recovery to NORMAL requires three consistent Dashboard observations.
+  if (state >= 4)
+  {
+    m_pendingState = -1;
+    m_pendingCount = 0;
+    m_publish(state, nowMs);
+    return;
+  }
+  if (state != m_pendingState)
+  {
+    m_pendingState = state;
+    m_pendingCount = 0;
+  }
+  m_pendingCount++;
+  needed = 2;
+  if (state == 1) needed = 3;
+  if (m_pendingCount >= needed) m_publish(state, nowMs);
+}
+
+void m_observeBrake(double nowMs, long dlc, long remote, long speed, long counter)
+{
+  if (dlc != 8 || remote)
+  {
+    m_propose(7, nowMs);
+    return;
+  }
+  m_brakeSeen = 1;
+  m_lastBrakeMs = nowMs;
+  m_historyCounter[m_historyNext] = counter;
+  m_historySpeed[m_historyNext] = speed;
+  m_historyTime[m_historyNext] = nowMs;
+  m_historyNext = (m_historyNext + 1) % 64;
+  if (m_historyCount < 64) m_historyCount++;
+}
+
+void m_observeDashboard(double nowMs, long dlc, long remote, long display,
+                        long counter, long valid, long age, long version)
+{
+  long i;
+  long matches;
+  long inputSpeed;
+  long parentBad;
+  long mismatch;
+  long proposal;
+  double actualAge;
+  double ageError;
+  m_dashboardSeen = 1;
+  m_lastDashboardMs = nowMs;
+  if (dlc != 8 || remote || version != 2 || (valid != 0 && valid != 1))
+  {
+    m_propose(7, nowMs);
+    return;
+  }
+  if (!valid || age > 100)
+  {
+    m_propose(5, nowMs);
+    return;
+  }
+  matches = 0;
+  inputSpeed = 0;
+  for (i = 0; i < m_historyCount; i++)
+  {
+    actualAge = nowMs - m_historyTime[i];
+    ageError = actualAge - age;
+    if (ageError < 0.0) ageError = -ageError;
+    // Two-ms allowance: encoded integer age plus receipt/transmission skew.
+    if (m_historyCounter[i] == counter && actualAge >= 0.0 &&
+        actualAge <= 102.0 && ageError <= 2.0)
+    {
+      matches++;
+      inputSpeed = m_historySpeed[i];
+    }
+  }
+  if (matches != 1)
+  {
+    m_propose(5, nowMs);
+    return;
+  }
+  parentBad = inputSpeed < 0 || inputSpeed > 50;
+  mismatch = display != inputSpeed;
+  proposal = 1;
+  if (parentBad && !mismatch) proposal = 2;
+  if (!parentBad && mismatch) proposal = 3;
+  if (parentBad && mismatch) proposal = 4;
+  m_propose(proposal, nowMs);
+}
+
+void m_checkCoverage(double nowMs)
+{
+  if (nowMs < 500.0) return;
+  if ((!m_brakeSeen || nowMs - m_lastBrakeMs > 150.0) &&
+      (!m_dashboardSeen || nowMs - m_lastDashboardMs > 350.0)) m_propose(6, nowMs);
+  else if (!m_dashboardSeen || nowMs - m_lastDashboardMs > 350.0) m_propose(6, nowMs);
+  else if (!m_brakeSeen || nowMs - m_lastBrakeMs > 150.0) m_propose(5, nowMs);
+}
+
+on start
+{
+  m_historyCount = 0;
+  m_historyNext = 0;
+  m_brakeSeen = 0;
+  m_dashboardSeen = 0;
+  m_lastBrakeMs = 0.0;
+  m_lastDashboardMs = 0.0;
+  m_state = -1;
+  m_pendingState = -1;
+  m_pendingCount = 0;
+  m_publish(0, 0.0);
+  setTimer(m_watchdog, 50);
+  write("[POLICY] Dependency envelope speed 0..50 km/h; input age <=100 ms; version=2.");
+}
+
+on timer m_watchdog
+{
+  m_checkCoverage(timeNow() / 100.0);
+  setTimer(m_watchdog, 50);
+}
+
+on message CAN1.0x120
+{
+  if (this.dir != rx) return;
+  if (this.dlc != 8 || this.rtr)
+    m_observeBrake(this.time / 100.0, this.dlc, this.rtr, 0, 0);
+  else
+    m_observeBrake(this.time / 100.0, this.dlc, this.rtr,
+      this.byte(1) + 256 * this.byte(2), this.byte(4));
+}
+
+on message CAN1.0x200
+{
+  if (this.dir != rx) return;
+  if (this.dlc != 8 || this.rtr)
+    m_observeDashboard(this.time / 100.0, this.dlc, this.rtr, 0, 0, 0, 0, 0);
+  else
+    m_observeDashboard(this.time / 100.0, this.dlc, this.rtr,
+      this.byte(1) + 256 * this.byte(2), this.byte(3), this.byte(4),
+      this.byte(5) + 256 * this.byte(6), this.byte(7));
+}

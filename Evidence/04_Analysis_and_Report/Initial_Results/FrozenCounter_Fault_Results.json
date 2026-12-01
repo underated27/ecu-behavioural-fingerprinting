@@ -1,0 +1,342 @@
+{
+  "schema_version": "1.0",
+  "status": "engine_counter_frozen_fault_confirmed",
+  "source": {
+    "filename": "Fault_EngineCounter_Frozen.blf",
+    "bytes": 12435934,
+    "sha256": "a140ce7960ee05c87d1dc4592255fd12f791d1bb5df3e728af91a0ac4216ceea"
+  },
+  "baseline": {
+    "filename": "ECU_Fingerprints.json",
+    "source_sha256": "7a69e2873af110d92344afc2740038af4936c98f91c04b2bde1b86541d8095f5"
+  },
+  "measurement": {
+    "header_span_s": 6902.32,
+    "first_can_s": 0.010244,
+    "last_can_s": 6902.320492,
+    "can_span_s": 6902.310248,
+    "total_frames": 1518510,
+    "actual_ids": [
+      "0x100",
+      "0x120",
+      "0x140",
+      "0x200"
+    ],
+    "unexpected_ids": [],
+    "shared_gaps_over_1s": 0,
+    "global_timestamp_regressions": 0
+  },
+  "detection": {
+    "rule": "(current byte4 - previous byte4) modulo 256 must equal 1, separately for each counter-bearing stream",
+    "engine_rule_violations": 690231,
+    "engine_repeated_counter_transitions": 690231,
+    "brake_rule_violations": 0,
+    "first_engine_alert_time_s": 0.020244,
+    "classification": "repeated/stuck EngineCounter",
+    "timing_only_check_detects_this_sample": false,
+    "note": "One sustained frozen-counter fault episode, not one independent fault per repeated transition. The first alert is an offline event timestamp after the second observed engine frame. Online detection latency, fault recall on other datasets, and independent false-positive performance are not established."
+  },
+  "streams": [
+    {
+      "ecu": "EngineECU",
+      "can_id": "0x100",
+      "count": 690232,
+      "first_s": 0.010244,
+      "last_s": 6902.320244,
+      "expected_period_ms": 10,
+      "mean_period_ms": 10.0,
+      "min_period_ms": 9.994,
+      "max_period_ms": 10.006,
+      "jitter_std_us": 0.40391259173674765,
+      "max_abs_period_error_us": 6.0,
+      "rate_interval_hz": 100.0,
+      "intervals_outside_baseline_observed_envelope": 0,
+      "missing_interior_nominal_slots": 0,
+      "duplicate_nominal_slots": 0,
+      "negative_intervals": 0,
+      "dlc_mismatch_frames": 0,
+      "stream_identity_mismatch_frames": 0,
+      "signals": {
+        "EngineRPM": {
+          "min": 900,
+          "max": 2500,
+          "unique_values": 33,
+          "outside_baseline_range": 0
+        },
+        "EngineTemp": {
+          "min": 85,
+          "max": 85,
+          "unique_values": 1,
+          "outside_baseline_range": 0
+        }
+      },
+      "counter": {
+        "first": 0,
+        "last": 0,
+        "min": 0,
+        "max": 0,
+        "unique_values": 1,
+        "transitions": 690231,
+        "expected_step_mod256": 1,
+        "correct_transitions": 0,
+        "repeats": 690231,
+        "other_discontinuities": 0,
+        "total_step_rule_violations": 690231,
+        "wraps": 0,
+        "step_counts_mod256": {
+          "0": 690231
+        },
+        "first_step_rule_alert_time_s": 0.020244
+      }
+    },
+    {
+      "ecu": "BrakeECU",
+      "can_id": "0x120",
+      "count": 690232,
+      "first_s": 0.010494,
+      "last_s": 6902.320492,
+      "expected_period_ms": 10,
+      "mean_period_ms": 9.99999999710242,
+      "min_period_ms": 9.988,
+      "max_period_ms": 10.01,
+      "jitter_std_us": 2.3769847045145287,
+      "max_abs_period_error_us": 12.0,
+      "rate_interval_hz": 100.0000000289758,
+      "intervals_outside_baseline_observed_envelope": 0,
+      "missing_interior_nominal_slots": 0,
+      "duplicate_nominal_slots": 0,
+      "negative_intervals": 0,
+      "dlc_mismatch_frames": 0,
+      "stream_identity_mismatch_frames": 0,
+      "signals": {
+        "VehicleSpeed": {
+          "min": 0,
+          "max": 50,
+          "unique_values": 26,
+          "outside_baseline_range": 0
+        },
+        "BrakeApplied": {
+          "min": 0,
+          "max": 1,
+          "unique_values": 2,
+          "outside_baseline_range": 0
+        }
+      },
+      "counter": {
+        "first": 0,
+        "last": 55,
+        "min": 0,
+        "max": 255,
+        "unique_values": 256,
+        "transitions": 690231,
+        "expected_step_mod256": 1,
+        "correct_transitions": 690231,
+        "repeats": 0,
+        "other_discontinuities": 0,
+        "total_step_rule_violations": 0,
+        "wraps": 2696,
+        "step_counts_mod256": {
+          "1": 690231
+        }
+      }
+    },
+    {
+      "ecu": "BodyECU",
+      "can_id": "0x140",
+      "count": 69023,
+      "first_s": 0.100744,
+      "last_s": 6902.300744,
+      "expected_period_ms": 100,
+      "mean_period_ms": 100.0,
+      "min_period_ms": 99.986,
+      "max_period_ms": 100.014,
+      "jitter_std_us": 2.7677214868650655,
+      "max_abs_period_error_us": 14.0,
+      "rate_interval_hz": 10.0,
+      "intervals_outside_baseline_observed_envelope": 0,
+      "missing_interior_nominal_slots": 0,
+      "duplicate_nominal_slots": 0,
+      "negative_intervals": 0,
+      "dlc_mismatch_frames": 0,
+      "stream_identity_mismatch_frames": 0,
+      "signals": {
+        "DoorStatus": {
+          "min": 0,
+          "max": 0,
+          "unique_values": 1,
+          "outside_baseline_range": 0
+        }
+      },
+      "counter": null
+    },
+    {
+      "ecu": "DashboardECU",
+      "can_id": "0x200",
+      "count": 69023,
+      "first_s": 0.100996,
+      "last_s": 6902.300996,
+      "expected_period_ms": 100,
+      "mean_period_ms": 100.0,
+      "min_period_ms": 99.986,
+      "max_period_ms": 100.014,
+      "jitter_std_us": 2.7677214868650655,
+      "max_abs_period_error_us": 14.0,
+      "rate_interval_hz": 10.0,
+      "intervals_outside_baseline_observed_envelope": 0,
+      "missing_interior_nominal_slots": 0,
+      "duplicate_nominal_slots": 0,
+      "negative_intervals": 0,
+      "dlc_mismatch_frames": 0,
+      "stream_identity_mismatch_frames": 0,
+      "signals": {
+        "WarningLamp": {
+          "min": 0,
+          "max": 0,
+          "unique_values": 1,
+          "outside_baseline_range": 0
+        }
+      },
+      "counter": null
+    }
+  ],
+  "driving_scenarios": {
+    "rpm_model_mismatch_frames": 0,
+    "engine_phases_present": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "speed_model_mismatch_frames": 0,
+    "brake_phase_mismatch_frames": 0,
+    "brake_phases_present": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "speed_increases_with_brake": 0,
+    "speed_decreases_without_brake": 0,
+    "complete_25_second_measurement_windows": 276,
+    "final_partial_window_s": 2.32
+  },
+  "gap_free_benchmark": {
+    "start_s": 0,
+    "end_exclusive_s": 125,
+    "total_frames": 27496,
+    "counts": {
+      "0x100": 12499,
+      "0x120": 12499,
+      "0x140": 1249,
+      "0x200": 1249
+    },
+    "note": "Counts use actual recorded timestamps, so the end-exclusive window omits a few nominal endpoint transmissions."
+  },
+  "can_error_objects": 0,
+  "overrun_or_data_loss_objects": 0,
+  "blf_audit": {
+    "file_bytes": 12435934,
+    "header_objects": 1525416,
+    "header_start": [
+      2026,
+      10,
+      3,
+      14,
+      17,
+      8,
+      53,
+      821
+    ],
+    "header_stop": [
+      2026,
+      10,
+      3,
+      14,
+      19,
+      3,
+      56,
+      141
+    ],
+    "outer_object_counts": {
+      "10": 655
+    },
+    "inner_object_counts": {
+      "65": 5,
+      "86": 1518510,
+      "4": 6902,
+      "115": 11
+    },
+    "timestamp_flags": {
+      "2": 1525424,
+      "0": 4
+    },
+    "header_versions": {
+      "1": 1525428
+    },
+    "compression_methods": {
+      "2": 655
+    },
+    "objects_parsed": 1525428,
+    "frames": 1518510,
+    "object_min_ns": 0,
+    "object_max_ns": 6902320492000,
+    "python_can_crosschecked_frames": 1518510,
+    "statistics_records": 6902,
+    "statistics_field_ranges": {
+      "channel": [
+        1,
+        1
+      ],
+      "bus_load_0_01_percent": [
+        532,
+        543
+      ],
+      "standard_data_frames": [
+        216,
+        220
+      ],
+      "extended_data_frames": [
+        0,
+        0
+      ],
+      "standard_remote_frames": [
+        0,
+        0
+      ],
+      "extended_remote_frames": [
+        0,
+        0
+      ],
+      "error_frames": [
+        0,
+        0
+      ],
+      "overload_frames": [
+        0,
+        0
+      ],
+      "reserved": [
+        491,
+        491
+      ]
+    },
+    "header_count_note": "Parsed 1525428 inner records; header reports 1525416. Excluding 11 type-115 and 0 type-128 records yields 1525417. All containers parse completely."
+  },
+  "limitations": [
+    "Signal decoding follows the provided unsigned byte map with factor 1 and offset 0. DBC content and physical units are not independently verified.",
+    "All frames are marked Tx on CAN1. This is a simulation message-stream test, not physical ECU authentication or independent receiver-delivery confirmation.",
+    "Temperature remains 85; DoorStatus and WarningLamp remain 0. Other legitimate states are outside this recording.",
+    "The BLF header reports 1525416 objects while the integer scan finds 1525428 inner records, including 11 restore-point records. Header count semantics differ by one further record after excluding restore points and remain unresolved. All 655 containers parse completely, every object uses header version 1, and python-can agrees on all 1518510 CAN frames.",
+    "The prior normal validation repeated the original baseline prefix, so independent false-positive calibration remains outstanding.",
+    "No large coverage gaps or missing interior nominal slots were observed. Absence of recorded error/loss markers does not exclude filtering or loss before logging.",
+    "The file covers 6902.320 seconds of recorded time; header timestamps do not establish wall-clock wait time or simulator execution mode."
+  ],
+  "next_steps": [
+    "Restore the EngineECU counter increment: counter = (counter + 1) % 256; keep both engineTimer calls at 10 ms and recompile.",
+    "Keep timing, counter-sequence, payload-range and scenario checks separate in the detector. This run has normal timing and a clear counter-rule violation, so a timing-only detector would miss it.",
+    "The next controlled fault can target an out-of-range EngineRPM value while maintaining 10-ms transmission and normal counters. Save each fault as a separate labeled recording.",
+    "Use separately varied normal simulations for independent validation; do not change the saved baseline using fault recordings."
+  ]
+}

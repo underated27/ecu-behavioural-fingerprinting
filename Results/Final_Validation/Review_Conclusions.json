@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-20",
+  "uploaded_folder": "Updated file/SEND_TO_OTHER_PC",
+  "single_demo": "CONFIRMED: one Brake timing episode and recovery, 72.29-second BLF",
+  "multi_demo": "CONFIRMED: four intended groups and recoveries, 146.92-second BLF",
+  "CANoe_UI_evidence": "Actual video frames show both timing alerts, counter repeat, RPM range alert and recoveries. Named clips end while measurement remains active.",
+  "independent_reader": {
+    "files": 9,
+    "CAN_frames": 4272584,
+    "status": "all frame fields match"
+  },
+  "fresh_varied_normal_holdout": "NOT ESTABLISHED: Normal.blf 41.63 seconds, exact baseline timestamp/payload prefix, ranges 900..2500 RPM and 0..50 km/h",
+  "mislabeled_returned_file": "02_Logs/Fault_EngineRPM_7000.blf contains Brake timing fault, not RPM-range fault",
+  "notes_form": "blank template; actual provenance/run pairing must be completed",
+  "next_required_capture": "Fresh original-CAPL 150 simulation seconds, 6-second phases, high targets 2300 RPM / 40 km/h, normal counters/periods, demo and replay disabled",
+  "hardware_ready": false,
+  "report": "output/pdf/ECU_Fingerprinting_Project_Report.pdf"
+}

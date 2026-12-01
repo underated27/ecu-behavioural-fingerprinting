@@ -1,0 +1,24 @@
+EXISTING LOG ASSESSMENT - 26 OCTOBER 2026
+
+Open Assessment.md for the findings, figures and paper-scope assessment.
+figures/: Three research figures, each in PNG and scalable SVG format.
+assessment_summary.json: Source hashes, record counts and main conclusions.
+capture_inventory.csv: Every original BLF and its recomputed measurements.
+scripted_episode_comparison.csv: Rule-component results on four scripted episodes.
+normal_independence.csv: Exact training-prefix overlap checks.
+timing_tolerance_sensitivity.csv: Descriptive threshold sensitivity, not test tuning.
+recomputed/: Full detector results for all 11 original BLFs.
+continuation_beyond_training_prefix/: Long normal suffix, after shared training exclusion.
+previous_review_crosscheck.json: All nine overlapping previous results reproduced.
+analyze_existing_logs.py: Reproducible analysis in the original project workspace.
+
+The ZIP contains results and analysis code, not the raw BLF collection.
+The script expects the original workspace layout and existing ECU_Detector files.
+It uses Python 3.12 and matplotlib for figures. During this run matplotlib was
+installed in /private/tmp/invehicle-research-plot-deps; the plotting function adds
+that optional directory to its search path. Normal installed matplotlib also works.
+
+Numbers count frame records across unique files, not independent samples.
+Independent-run FPR, physical ECU identity, live processing latency and propagated
+fault-origin localization are not established by this assessment.
+No new CANoe measurement was requested or generated for this assessment.

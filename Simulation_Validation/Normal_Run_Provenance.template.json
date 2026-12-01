@@ -1,0 +1,12 @@
+{
+  "new_canoe_capl_run": null,
+  "synthetic_replay": null,
+  "used_for_training_or_tuning": null,
+  "setup_changes": "",
+  "recommended_profile": "Both scenario dwell counters 60 (6 seconds per phase); Engine target 2300; Brake target speed 40; 10-ms transmission timers, 100-ms scenario timers, normal counters, temperature 85; no fault injection.",
+  "CANoe_version": "Fill from the application",
+  "configuration_name": "Fill from the actual configuration",
+  "normal_capture_filename": "Normal_Varied_Holdout.blf",
+  "simulation_duration_s": 150,
+  "witness_or_supervisor_confirmation": "Pending"
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "objectives": [],
+  "unexpected_alert_observations": 0,
+  "unexpected_examples": [],
+  "response_matching_window_s": [
+    40.0,
+    50.06
+  ],
+  "latency_scope": "Modeled injection-to-observation timestamp delay in a generated trace, NOT CPU/online/hardware latency"
+}

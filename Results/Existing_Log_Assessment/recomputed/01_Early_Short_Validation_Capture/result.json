@@ -1,0 +1,171 @@
+{
+  "detector_version": "1.0.0",
+  "mode": "offline",
+  "frames_seen": 84,
+  "first_frame_s": 0.010244,
+  "last_frame_s": 0.39049,
+  "policy": {
+    "period_tolerance_percent": 5.0,
+    "observation_gap_s": 1.0,
+    "missing_period_multiplier": 3.0,
+    "scenario_model_enabled": false,
+    "status": "provisional engineering policy; not independently calibrated",
+    "boolean_states": "both 0 and 1 allowed by bit-signal definition",
+    "other_signal_limits": "learned baseline ranges; simulation scope"
+  },
+  "streams": [
+    {
+      "ecu": "EngineECU",
+      "can_id": "0x100",
+      "channel": 1,
+      "extended": false,
+      "direction": "Tx",
+      "count": 39,
+      "timing_excluding_observation_gaps": {
+        "intervals": 38,
+        "mean_ms": 9.999947368421049,
+        "min_ms": 9.996,
+        "max_ms": 10.004,
+        "jitter_std_us": 2.2704899589604652,
+        "interval_rate_hz": 100.0005263185596
+      },
+      "baseline_envelope_exceedances_diagnostic_only": 0,
+      "counter_transitions_excluding_gaps": 38,
+      "counter_repeats": 0,
+      "counter_rule_violations": 0,
+      "counter_wraps_excluding_gaps": 0,
+      "signal_ranges": {
+        "EngineRPM": {
+          "min": 900,
+          "max": 900
+        },
+        "EngineTemp": {
+          "min": 85,
+          "max": 85
+        }
+      }
+    },
+    {
+      "ecu": "BrakeECU",
+      "can_id": "0x120",
+      "channel": 1,
+      "extended": false,
+      "direction": "Tx",
+      "count": 39,
+      "timing_excluding_observation_gaps": {
+        "intervals": 38,
+        "mean_ms": 9.999894736842103,
+        "min_ms": 9.994,
+        "max_ms": 10.006,
+        "jitter_std_us": 3.5820420057208655,
+        "interval_rate_hz": 100.00105264265942
+      },
+      "baseline_envelope_exceedances_diagnostic_only": 0,
+      "counter_transitions_excluding_gaps": 38,
+      "counter_repeats": 0,
+      "counter_rule_violations": 0,
+      "counter_wraps_excluding_gaps": 0,
+      "signal_ranges": {
+        "VehicleSpeed": {
+          "min": 0,
+          "max": 0
+        },
+        "BrakeApplied": {
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "ecu": "BodyECU",
+      "can_id": "0x140",
+      "channel": 1,
+      "extended": false,
+      "direction": "Tx",
+      "count": 3,
+      "timing_excluding_observation_gaps": {
+        "intervals": 2,
+        "mean_ms": 99.999,
+        "min_ms": 99.998,
+        "max_ms": 100.0,
+        "jitter_std_us": 1.0,
+        "interval_rate_hz": 10.00010000100001
+      },
+      "baseline_envelope_exceedances_diagnostic_only": 0,
+      "counter_transitions_excluding_gaps": 0,
+      "counter_repeats": 0,
+      "counter_rule_violations": 0,
+      "counter_wraps_excluding_gaps": 0,
+      "signal_ranges": {
+        "DoorStatus": {
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "ecu": "DashboardECU",
+      "can_id": "0x200",
+      "channel": 1,
+      "extended": false,
+      "direction": "Tx",
+      "count": 3,
+      "timing_excluding_observation_gaps": {
+        "intervals": 2,
+        "mean_ms": 99.999,
+        "min_ms": 99.998,
+        "max_ms": 100.0,
+        "jitter_std_us": 1.0,
+        "interval_rate_hz": 10.00010000100001
+      },
+      "baseline_envelope_exceedances_diagnostic_only": 0,
+      "counter_transitions_excluding_gaps": 0,
+      "counter_repeats": 0,
+      "counter_rule_violations": 0,
+      "counter_wraps_excluding_gaps": 0,
+      "signal_ranges": {
+        "WarningLamp": {
+          "min": 0,
+          "max": 0
+        }
+      }
+    }
+  ],
+  "events": [],
+  "observation_gaps": [],
+  "anomaly_event_groups": 0,
+  "coverage_event_groups": 0,
+  "interpretation": "Events aggregate rule violations by stream and signal; occurrences are not independent faults. No live latency, physical ECU identity, or independent false-positive performance is claimed. Whole-bus silence is reported as an observation gap with unknown cause.",
+  "input": {
+    "path": "Evidence/03_CAN_Logs/Earlier_Reference/01_Early_Short_Validation_Capture.blf",
+    "sha256": "1db666b4dc7024aeca7bd1650a12d9884780f31ef0b12b977d5f7b578e233cf2",
+    "bytes": 2144
+  },
+  "reader_audit": {
+    "format": "BLF",
+    "complete": true,
+    "object_types": {
+      "65": 5,
+      "86": 84,
+      "128": 1,
+      "115": 2
+    },
+    "header_versions": {
+      "1": 91,
+      "3": 1
+    },
+    "containers": 3,
+    "frames": 84,
+    "can_statistics_records": 0,
+    "statistic_error_frame_sum": 0,
+    "statistic_overload_frame_sum": 0,
+    "bus_load_percent_min": null,
+    "bus_load_percent_max": null,
+    "header_object_count": 89,
+    "header_file_bytes": 2144,
+    "header_span_s": 0.4,
+    "header_timezone": "unspecified",
+    "parsed_inner_objects": 92,
+    "object_count_note": "Header and parsed object counts may use different metadata counting conventions. Inventory is retained; CAN extraction errors fail explicitly."
+  }
+}

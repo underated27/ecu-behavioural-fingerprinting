@@ -1,0 +1,14 @@
+{
+  "Normal.blf": {
+    "compared_frames": 9158,
+    "exact_timestamp_and_payload_prefix": true,
+    "payload_prefix": true,
+    "first_payload_mismatch_index": null
+  },
+  "Validation_CAN_Traffic.blf": {
+    "compared_frames": 238284,
+    "exact_timestamp_and_payload_prefix": true,
+    "payload_prefix": true,
+    "first_payload_mismatch_index": null
+  }
+}

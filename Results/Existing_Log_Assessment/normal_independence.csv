@@ -1,0 +1,5 @@
+capture,frames,exact_leading_frames_matching_training,entire_capture_is_training_prefix,is_training_source_itself
+01_Normal_Training_Baseline,537042,537042,True,True
+02_Normal_Validation_Training_Prefix,238284,238284,True,False
+03_Normal_Short_Training_Prefix,9158,9158,True,False
+04_Normal_Long_Log_With_Observation_Gaps,1429857,537042,False,False

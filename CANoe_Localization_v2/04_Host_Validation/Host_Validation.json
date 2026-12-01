@@ -1,0 +1,226 @@
+{
+  "status": "passed",
+  "host_unit_cases": 21,
+  "automatic_schedule_variants": 3,
+  "source_sha256": {
+    "BrakeECU_v2.can": "4cbb76515745ff5789c52208ed46b2a5da6ba88e291164f4e8d114ee27fdae71",
+    "DashboardECU_v2.can": "5a2b89c3dc6f0f2b8630ca080102ca15833e3ac3743649179ff3c9e7ce0478b0",
+    "LocalizationMonitor_v2.can": "999f5b031091c2e9010083c43586fa93b5020d6371ada8a8b874213b6dd550dd"
+  },
+  "native_CANoe_compilation": false,
+  "executed_in_CANoe": false,
+  "method": "Convert actual CAPL variable/function/handler bodies into C; explicitly queue CAN deliveries; compare with offline Python observer.",
+  "limitations": [
+    "No CAN wire arbitration, bit errors or Vector runtime/event-dispatch validation.",
+    "Host results are synthetic and do not establish real-world accuracy or latency."
+  ],
+  "runs": [
+    {
+      "name": "order0_delay240us",
+      "frames": 8298,
+      "C_CAPL_core_matches_Python_replay": true,
+      "state_sequence": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        1,
+        4,
+        1,
+        5,
+        1
+      ],
+      "transitions": [
+        {
+          "time_s": 0.0,
+          "state": 0,
+          "label": "WAITING"
+        },
+        {
+          "time_s": 0.30524,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 10.10524,
+          "state": 2,
+          "label": "BRAKE_DATA_PATH_PROBABLE_ORIGIN"
+        },
+        {
+          "time_s": 20.20524,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 30.105240000000002,
+          "state": 3,
+          "label": "DASHBOARD_OUTPUT_PROBABLE_ORIGIN"
+        },
+        {
+          "time_s": 40.205239999999996,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 50.00524,
+          "state": 4,
+          "label": "MULTIPLE_OR_UNRESOLVED"
+        },
+        {
+          "time_s": 55.205239999999996,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 65.10524,
+          "state": 5,
+          "label": "INPUT_REFERENCE_UNRESOLVED"
+        },
+        {
+          "time_s": 70.20524,
+          "state": 1,
+          "label": "NORMAL"
+        }
+      ]
+    },
+    {
+      "name": "order1_delay240us",
+      "frames": 8298,
+      "C_CAPL_core_matches_Python_replay": true,
+      "state_sequence": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        1,
+        4,
+        1,
+        5,
+        1
+      ],
+      "transitions": [
+        {
+          "time_s": 0.0,
+          "state": 0,
+          "label": "WAITING"
+        },
+        {
+          "time_s": 0.30524,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 10.10524,
+          "state": 2,
+          "label": "BRAKE_DATA_PATH_PROBABLE_ORIGIN"
+        },
+        {
+          "time_s": 20.20524,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 30.105240000000002,
+          "state": 3,
+          "label": "DASHBOARD_OUTPUT_PROBABLE_ORIGIN"
+        },
+        {
+          "time_s": 40.205239999999996,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 50.00524,
+          "state": 4,
+          "label": "MULTIPLE_OR_UNRESOLVED"
+        },
+        {
+          "time_s": 55.205239999999996,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 65.10524,
+          "state": 5,
+          "label": "INPUT_REFERENCE_UNRESOLVED"
+        },
+        {
+          "time_s": 70.20524,
+          "state": 1,
+          "label": "NORMAL"
+        }
+      ]
+    },
+    {
+      "name": "order0_delay400us",
+      "frames": 8298,
+      "C_CAPL_core_matches_Python_replay": true,
+      "state_sequence": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        1,
+        4,
+        1,
+        5,
+        1
+      ],
+      "transitions": [
+        {
+          "time_s": 0.0,
+          "state": 0,
+          "label": "WAITING"
+        },
+        {
+          "time_s": 0.3054,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 10.1054,
+          "state": 2,
+          "label": "BRAKE_DATA_PATH_PROBABLE_ORIGIN"
+        },
+        {
+          "time_s": 20.2054,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 30.105400000000003,
+          "state": 3,
+          "label": "DASHBOARD_OUTPUT_PROBABLE_ORIGIN"
+        },
+        {
+          "time_s": 40.205400000000004,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 50.0054,
+          "state": 4,
+          "label": "MULTIPLE_OR_UNRESOLVED"
+        },
+        {
+          "time_s": 55.205400000000004,
+          "state": 1,
+          "label": "NORMAL"
+        },
+        {
+          "time_s": 65.1054,
+          "state": 5,
+          "label": "INPUT_REFERENCE_UNRESOLVED"
+        },
+        {
+          "time_s": 70.2054,
+          "state": 1,
+          "label": "NORMAL"
+        }
+      ]
+    }
+  ]
+}

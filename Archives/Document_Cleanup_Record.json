@@ -1,0 +1,185 @@
+{
+  "date": "2026-10-19",
+  "status": "completed",
+  "reference_archive": "Reference_Documents.zip",
+  "archive_sha256": "300aab0a97989e9195d5922b03015a79a1377dfe2e09b0d50efca16e03755c98",
+  "markdown_files_archived_and_removed": 34,
+  "active_guides": [
+    "START_HERE.txt",
+    "SEND_TO_OTHER_PC/START_HERE.txt"
+  ],
+  "removed_files": [
+    {
+      "original_path": "CANoe_Write_Monitor/README.md",
+      "bytes": 10512,
+      "sha256": "be427e54e4a7565b5f0e134ef3b7c00f48bcd38ef546f30aaeb114b830d33acb"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/RUN_DEMO.md",
+      "bytes": 8337,
+      "sha256": "aa8b83ba4c249ee9ce98d7c4e1d3cba6559e662f42176dd71c0308be5f0b6e0c"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/RUN_MULTI_FAULT_DEMO.md",
+      "bytes": 7197,
+      "sha256": "73075042b73087cf34cc8e6b6b96823f286827a77bdc86ad51f46f0751170f0c"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/SCREEN_RECORDING_STEPS.md",
+      "bytes": 10920,
+      "sha256": "34e88c8fb88af95e10d08e4a84698180439aa889da6441c2a84aea80d6b15aa0"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/tmp/before_banner_layout/README.md",
+      "bytes": 8281,
+      "sha256": "646304f27d7b26a07111625410f1dcefa8a79bccd4c5d097063af03d3de106bd"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/tmp/final_package_check/ECU_Simulation_Validation_Package/CANoe_Write_Monitor/README.md",
+      "bytes": 10512,
+      "sha256": "be427e54e4a7565b5f0e134ef3b7c00f48bcd38ef546f30aaeb114b830d33acb"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/tmp/final_package_check/ECU_Simulation_Validation_Package/CANoe_Write_Monitor/RUN_DEMO.md",
+      "bytes": 8337,
+      "sha256": "aa8b83ba4c249ee9ce98d7c4e1d3cba6559e662f42176dd71c0308be5f0b6e0c"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/tmp/final_package_check/ECU_Simulation_Validation_Package/CANoe_Write_Monitor/RUN_MULTI_FAULT_DEMO.md",
+      "bytes": 7197,
+      "sha256": "73075042b73087cf34cc8e6b6b96823f286827a77bdc86ad51f46f0751170f0c"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/tmp/final_package_check/ECU_Simulation_Validation_Package/CANoe_Write_Monitor/SCREEN_RECORDING_STEPS.md",
+      "bytes": 10920,
+      "sha256": "34e88c8fb88af95e10d08e4a84698180439aa889da6441c2a84aea80d6b15aa0"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/tmp/final_package_check/ECU_Simulation_Validation_Package/ECU_Detector/Evaluation_Report.md",
+      "bytes": 3433,
+      "sha256": "add35e1e104b580384ba99f77f2365286899b933adb0f2d8559ca0e91d1ae8f4"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/tmp/final_package_check/ECU_Simulation_Validation_Package/ECU_Detector/README.md",
+      "bytes": 8317,
+      "sha256": "3972cd76dcf7d3a6366d75ae6cc279e2edfd6f53a42db1c9764a52823a6d15bd"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/tmp/final_package_check/ECU_Simulation_Validation_Package/ECU_Detector/RPM7000_Fault_Report.md",
+      "bytes": 3796,
+      "sha256": "63d3af153446a3f6d3a7870aca1a540358547f7a5ec31a4ebb3a775e65704584"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/tmp/final_package_check/ECU_Simulation_Validation_Package/README.md",
+      "bytes": 4091,
+      "sha256": "2fcc4c1f631e0abc70c1a23104949d80580da0f608339cc76583869d696384c9"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/tmp/final_package_check/ECU_Simulation_Validation_Package/Simulation_Validation/README.md",
+      "bytes": 4532,
+      "sha256": "28d2b183b3ba5ba9f78c8747e11ea417ee06ad31a4322af3bdf3f8f9fec9726e"
+    },
+    {
+      "original_path": "CANoe_Write_Monitor/tmp/final_package_check/ECU_Simulation_Validation_Package/Simulation_Validation/Simulation_Validation_Guide.md",
+      "bytes": 12393,
+      "sha256": "9e57cd5089b5078be5d4537ee47ccbd0055abe6e959ce28818517f63f9ce83ca"
+    },
+    {
+      "original_path": "ECU_Detector/Evaluation_Report.md",
+      "bytes": 3433,
+      "sha256": "add35e1e104b580384ba99f77f2365286899b933adb0f2d8559ca0e91d1ae8f4"
+    },
+    {
+      "original_path": "ECU_Detector/README.md",
+      "bytes": 8317,
+      "sha256": "3972cd76dcf7d3a6366d75ae6cc279e2edfd6f53a42db1c9764a52823a6d15bd"
+    },
+    {
+      "original_path": "ECU_Detector/RPM7000_Fault_Report.md",
+      "bytes": 3796,
+      "sha256": "63d3af153446a3f6d3a7870aca1a540358547f7a5ec31a4ebb3a775e65704584"
+    },
+    {
+      "original_path": "README.md",
+      "bytes": 4091,
+      "sha256": "2fcc4c1f631e0abc70c1a23104949d80580da0f608339cc76583869d696384c9"
+    },
+    {
+      "original_path": "Results/Detector_Evaluation_Report.md",
+      "bytes": 3433,
+      "sha256": "add35e1e104b580384ba99f77f2365286899b933adb0f2d8559ca0e91d1ae8f4"
+    },
+    {
+      "original_path": "Results/ECU_Fingerprinting_Report.md",
+      "bytes": 8360,
+      "sha256": "21da92cb405f4b9b784005c2b6d5a3dc58b1e85533a07842a4d73c5c82f5aab4"
+    },
+    {
+      "original_path": "Results/EnginePeriod_Fault_Report.md",
+      "bytes": 6571,
+      "sha256": "bc39b42f7af9fa6818b81d684c58b7a0965d51fee89f641a152b153f3cf2b6be"
+    },
+    {
+      "original_path": "Results/FrozenCounter_Fault_Report.md",
+      "bytes": 6319,
+      "sha256": "231bdb63898a3f8e86c43506ca951d5fca5d13e0b37c4cd25bff2fb0494bd1e1"
+    },
+    {
+      "original_path": "Results/Next_Fault_Test.md",
+      "bytes": 2542,
+      "sha256": "7559eb5000b148432c99901d8129f635205f225848fc3d0f94b3a7da31867b67"
+    },
+    {
+      "original_path": "Results/RPM7000_Fault_Report.md",
+      "bytes": 3796,
+      "sha256": "63d3af153446a3f6d3a7870aca1a540358547f7a5ec31a4ebb3a775e65704584"
+    },
+    {
+      "original_path": "Results/Validation2_Report.md",
+      "bytes": 5550,
+      "sha256": "bcf9e1909fb1281e2dd0e6216a2fcf38c9b118ac6a404a9bdf62a246ce0f518e"
+    },
+    {
+      "original_path": "Results/Validation_Report.md",
+      "bytes": 3504,
+      "sha256": "01ce3999c5263828814202c36f8d26a4ef738c888dce8e3bbb9327bac9c85b96"
+    },
+    {
+      "original_path": "Simulation_Validation/README.md",
+      "bytes": 4532,
+      "sha256": "28d2b183b3ba5ba9f78c8747e11ea417ee06ad31a4322af3bdf3f8f9fec9726e"
+    },
+    {
+      "original_path": "Simulation_Validation/Simulation_Validation_Guide.md",
+      "bytes": 12393,
+      "sha256": "9e57cd5089b5078be5d4537ee47ccbd0055abe6e959ce28818517f63f9ce83ca"
+    },
+    {
+      "original_path": "Simulation_Validation/tmp/package_check/ECU_Simulation_Validation_Package/ECU_Detector/Evaluation_Report.md",
+      "bytes": 3433,
+      "sha256": "add35e1e104b580384ba99f77f2365286899b933adb0f2d8559ca0e91d1ae8f4"
+    },
+    {
+      "original_path": "Simulation_Validation/tmp/package_check/ECU_Simulation_Validation_Package/ECU_Detector/README.md",
+      "bytes": 8317,
+      "sha256": "3972cd76dcf7d3a6366d75ae6cc279e2edfd6f53a42db1c9764a52823a6d15bd"
+    },
+    {
+      "original_path": "Simulation_Validation/tmp/package_check/ECU_Simulation_Validation_Package/ECU_Detector/RPM7000_Fault_Report.md",
+      "bytes": 3796,
+      "sha256": "63d3af153446a3f6d3a7870aca1a540358547f7a5ec31a4ebb3a775e65704584"
+    },
+    {
+      "original_path": "Simulation_Validation/tmp/package_check/ECU_Simulation_Validation_Package/Simulation_Validation/README.md",
+      "bytes": 3777,
+      "sha256": "44e59bcd42eb3b6ccee36e7c695971e6a471055b4c5d502ba9467e596419c8b3"
+    },
+    {
+      "original_path": "Simulation_Validation/tmp/package_check/ECU_Simulation_Validation_Package/Simulation_Validation/Simulation_Validation_Guide.md",
+      "bytes": 12393,
+      "sha256": "9e57cd5089b5078be5d4537ee47ccbd0055abe6e959ce28818517f63f9ce83ca"
+    }
+  ],
+  "protected_content": "CAPL/Python logic, original BLFs, fingerprints, JSON/CSV results and PDF preserved",
+  "historical_manifest_note": "File_Manifest.json records earlier locations; archived Markdown paths should now be resolved inside Reference_Documents.zip."
+}

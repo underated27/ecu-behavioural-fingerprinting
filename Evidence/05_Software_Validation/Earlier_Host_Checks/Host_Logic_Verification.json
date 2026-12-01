@@ -1,0 +1,450 @@
+{
+  "status": "passed",
+  "method": "Extract C-compatible functions and globals from CAPL source, compile with clang, feed decoded BLF observations at 10-us resolution. CANoe event handlers and UI wiring are NOT executed.",
+  "CAPL_compiled_in_CANoe": false,
+  "CANoe_replay_performed": false,
+  "source_sha256": "0814416d439fe3f259ffddaa1a807784c8276cef1c6d183f8f2f95c631c1ec66",
+  "supported_scenario_runs": 40,
+  "scenario_count": 14,
+  "frames": 1095792,
+  "extra_probes": [
+    {
+      "rule": "TEMP_RANGE",
+      "status": "passed"
+    },
+    {
+      "rule": "DLC_OR_RTR",
+      "status": "passed"
+    }
+  ],
+  "outside_monitor_scope": [
+    "unknown CAN IDs",
+    "exact-CAPL in-range context model",
+    "physical sender identity",
+    "complete parity with offline detector"
+  ],
+  "results": [
+    {
+      "case": "normal_reference",
+      "seed": 101,
+      "frames": 27500,
+      "alerts": 0,
+      "recoveries": 0,
+      "rules": [],
+      "status": "passed"
+    },
+    {
+      "case": "normal_reference",
+      "seed": 202,
+      "frames": 27500,
+      "alerts": 0,
+      "recoveries": 0,
+      "rules": [],
+      "status": "passed"
+    },
+    {
+      "case": "normal_reference",
+      "seed": 303,
+      "frames": 27500,
+      "alerts": 0,
+      "recoveries": 0,
+      "rules": [],
+      "status": "passed"
+    },
+    {
+      "case": "normal_varied",
+      "seed": 101,
+      "frames": 27500,
+      "alerts": 0,
+      "recoveries": 0,
+      "rules": [],
+      "status": "passed"
+    },
+    {
+      "case": "normal_varied",
+      "seed": 202,
+      "frames": 27500,
+      "alerts": 0,
+      "recoveries": 0,
+      "rules": [],
+      "status": "passed"
+    },
+    {
+      "case": "normal_varied",
+      "seed": 303,
+      "frames": 27500,
+      "alerts": 0,
+      "recoveries": 0,
+      "rules": [],
+      "status": "passed"
+    },
+    {
+      "case": "engine_period_20ms",
+      "seed": 101,
+      "frames": 27000,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "PERIOD"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "engine_period_20ms",
+      "seed": 202,
+      "frames": 27000,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "PERIOD"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "engine_period_20ms",
+      "seed": 303,
+      "frames": 27000,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "PERIOD"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "counter_frozen",
+      "seed": 101,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "COUNTER_REPEAT"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "counter_frozen",
+      "seed": 202,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "COUNTER_REPEAT"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "counter_frozen",
+      "seed": 303,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "COUNTER_REPEAT"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "counter_jump",
+      "seed": 101,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "COUNTER_SEQUENCE"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "counter_jump",
+      "seed": 202,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "COUNTER_SEQUENCE"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "counter_jump",
+      "seed": 303,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "COUNTER_SEQUENCE"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "rpm_7000",
+      "seed": 101,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "RPM_RANGE"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "rpm_7000",
+      "seed": 202,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "RPM_RANGE"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "rpm_7000",
+      "seed": 303,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "RPM_RANGE"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "speed_200",
+      "seed": 101,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "SPEED_RANGE"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "speed_200",
+      "seed": 202,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "SPEED_RANGE"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "speed_200",
+      "seed": 303,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "SPEED_RANGE"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "engine_silence",
+      "seed": 101,
+      "frames": 27300,
+      "alerts": 2,
+      "recoveries": 2,
+      "rules": [
+        "MISSING_STREAM",
+        "PERIOD"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "engine_silence",
+      "seed": 202,
+      "frames": 27300,
+      "alerts": 2,
+      "recoveries": 2,
+      "rules": [
+        "MISSING_STREAM",
+        "PERIOD"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "engine_silence",
+      "seed": 303,
+      "frames": 27300,
+      "alerts": 2,
+      "recoveries": 2,
+      "rules": [
+        "MISSING_STREAM",
+        "PERIOD"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "wrong_dlc",
+      "seed": 101,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "DLC_OR_RTR"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "wrong_dlc",
+      "seed": 202,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "DLC_OR_RTR"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "wrong_dlc",
+      "seed": 303,
+      "frames": 27500,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "DLC_OR_RTR"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "shared_observation_gap",
+      "seed": 101,
+      "frames": 27060,
+      "alerts": 0,
+      "recoveries": 0,
+      "rules": [],
+      "status": "passed"
+    },
+    {
+      "case": "shared_observation_gap",
+      "seed": 202,
+      "frames": 27060,
+      "alerts": 0,
+      "recoveries": 0,
+      "rules": [],
+      "status": "passed"
+    },
+    {
+      "case": "shared_observation_gap",
+      "seed": 303,
+      "frames": 27060,
+      "alerts": 0,
+      "recoveries": 0,
+      "rules": [],
+      "status": "passed"
+    },
+    {
+      "case": "rpm_and_counter",
+      "seed": 101,
+      "frames": 27500,
+      "alerts": 2,
+      "recoveries": 2,
+      "rules": [
+        "COUNTER_REPEAT",
+        "RPM_RANGE"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "rpm_and_counter",
+      "seed": 202,
+      "frames": 27500,
+      "alerts": 2,
+      "recoveries": 2,
+      "rules": [
+        "COUNTER_REPEAT",
+        "RPM_RANGE"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "rpm_and_counter",
+      "seed": 303,
+      "frames": 27500,
+      "alerts": 2,
+      "recoveries": 2,
+      "rules": [
+        "COUNTER_REPEAT",
+        "RPM_RANGE"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "policy_4pct_accepted",
+      "seed": 101,
+      "frames": 27461,
+      "alerts": 0,
+      "recoveries": 0,
+      "rules": [],
+      "status": "passed"
+    },
+    {
+      "case": "policy_4pct_accepted",
+      "seed": 202,
+      "frames": 27461,
+      "alerts": 0,
+      "recoveries": 0,
+      "rules": [],
+      "status": "passed"
+    },
+    {
+      "case": "policy_4pct_accepted",
+      "seed": 303,
+      "frames": 27461,
+      "alerts": 0,
+      "recoveries": 0,
+      "rules": [],
+      "status": "passed"
+    },
+    {
+      "case": "policy_6pct_detected",
+      "seed": 101,
+      "frames": 27443,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "PERIOD"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "policy_6pct_detected",
+      "seed": 202,
+      "frames": 27443,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "PERIOD"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "policy_6pct_detected",
+      "seed": 303,
+      "frames": 27443,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "PERIOD"
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "brake_period_20ms",
+      "seed": 101,
+      "frames": 27000,
+      "alerts": 1,
+      "recoveries": 1,
+      "rules": [
+        "PERIOD"
+      ],
+      "status": "passed"
+    }
+  ]
+}

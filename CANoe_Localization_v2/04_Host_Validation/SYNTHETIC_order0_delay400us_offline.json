@@ -1,0 +1,68 @@
+{
+  "source": "/Users/harris/Documents/Invehicle/CANoe_Localization_v2/04_Host_Validation/SYNTHETIC_order0_delay400us.csv",
+  "source_sha256": "512ae05e3a53eab1a26ec7a2fd64ad16ba6659ab4731fc79952029d950968802",
+  "scope": "SYNTHETIC host-model CSV",
+  "direction": "Tx",
+  "frames": 8298,
+  "transitions": [
+    {
+      "time_s": 0.0,
+      "state": 0,
+      "label": "WAITING"
+    },
+    {
+      "time_s": 0.3054,
+      "state": 1,
+      "label": "NORMAL"
+    },
+    {
+      "time_s": 10.1054,
+      "state": 2,
+      "label": "BRAKE_DATA_PATH_PROBABLE_ORIGIN"
+    },
+    {
+      "time_s": 20.2054,
+      "state": 1,
+      "label": "NORMAL"
+    },
+    {
+      "time_s": 30.105400000000003,
+      "state": 3,
+      "label": "DASHBOARD_OUTPUT_PROBABLE_ORIGIN"
+    },
+    {
+      "time_s": 40.205400000000004,
+      "state": 1,
+      "label": "NORMAL"
+    },
+    {
+      "time_s": 50.0054,
+      "state": 4,
+      "label": "MULTIPLE_OR_UNRESOLVED"
+    },
+    {
+      "time_s": 55.205400000000004,
+      "state": 1,
+      "label": "NORMAL"
+    },
+    {
+      "time_s": 65.1054,
+      "state": 5,
+      "label": "INPUT_REFERENCE_UNRESOLVED"
+    },
+    {
+      "time_s": 70.2054,
+      "state": 1,
+      "label": "NORMAL"
+    }
+  ],
+  "final_state": "NORMAL",
+  "limits": [
+    "Specified Brake-to-Dashboard speed dependency only.",
+    "Speed envelope 0..50 km/h is scenario-specific and provisional.",
+    "Outputs are probable data-path origins, not physical sender authentication.",
+    "No injection schedule or switches are read by the classifier.",
+    "No classification after EOF: total recording silence has unknown cause.",
+    "Event order at an exact watchdog/frame tie must be checked in native CANoe."
+  ]
+}

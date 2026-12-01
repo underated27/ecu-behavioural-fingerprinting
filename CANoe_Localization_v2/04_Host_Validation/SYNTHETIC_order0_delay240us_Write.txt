@@ -1,0 +1,50 @@
+HOST MODEL ONLY; NOT RECORDED IN VECTOR CANoe.
+
+HOST UNIT CASES PASSED: 21
+[LOCALIZATION] 0.000 s state=0
+WAITING: observing the version-2 dependency.
+Scope: expected ECU data paths, not authenticated physical senders or proven malicious intent.
+[POLICY] Dependency envelope speed 0..50 km/h; input age <=100 ms; version=2.
+[SOURCE] Brake v2: speed fault 10..20 s and 50..55 s; silence 65..70 s.
+[SOURCE] Dashboard v2 receives CAN1.0x120; own corruption 30..40 s and 50..55 s.
+[INJECTION] 0.010 s Brake mode=0 (0 normal, 1 speed=200, 2 silence)
+[INJECTION] 0.105 s Dashboard mode=0 (0 forward, 1 output=200, 2 output=150)
+[LOCALIZATION] 0.305 s state=1
+NORMAL: fresh Brake input and consistent Dashboard output.
+Scope: expected ECU data paths, not authenticated physical senders or proven malicious intent.
+[INJECTION] 10.000 s Brake mode=1 (0 normal, 1 speed=200, 2 silence)
+[LOCALIZATION] 10.105 s state=2
+PROBABLE ORIGIN: Brake data path (expected owner of 0x120).
+DOWNSTREAM EFFECT: Dashboard forwards the observed abnormal Brake input.
+Scope: expected ECU data paths, not authenticated physical senders or proven malicious intent.
+[INJECTION] 20.000 s Brake mode=0 (0 normal, 1 speed=200, 2 silence)
+[LOCALIZATION] 20.205 s state=1
+NORMAL: fresh Brake input and consistent Dashboard output.
+Scope: expected ECU data paths, not authenticated physical senders or proven malicious intent.
+[INJECTION] 30.005 s Dashboard mode=1 (0 forward, 1 output=200, 2 output=150)
+[LOCALIZATION] 30.105 s state=3
+PROBABLE ORIGIN: Dashboard processing/output (expected owner of 0x200).
+EVIDENCE: matched Brake input is inside the scenario envelope; output differs.
+Scope: expected ECU data paths, not authenticated physical senders or proven malicious intent.
+[INJECTION] 40.005 s Dashboard mode=0 (0 forward, 1 output=200, 2 output=150)
+[LOCALIZATION] 40.205 s state=1
+NORMAL: fresh Brake input and consistent Dashboard output.
+Scope: expected ECU data paths, not authenticated physical senders or proven malicious intent.
+[INJECTION] 50.000 s Brake mode=1 (0 normal, 1 speed=200, 2 silence)
+[INJECTION] 50.005 s Dashboard mode=2 (0 forward, 1 output=200, 2 output=150)
+[LOCALIZATION] 50.005 s state=4
+UNRESOLVED: abnormal Brake input plus inconsistent Dashboard output; multiple causes possible.
+Scope: expected ECU data paths, not authenticated physical senders or proven malicious intent.
+[INJECTION] 55.000 s Brake mode=0 (0 normal, 1 speed=200, 2 silence)
+[INJECTION] 55.005 s Dashboard mode=0 (0 forward, 1 output=200, 2 output=150)
+[LOCALIZATION] 55.205 s state=1
+NORMAL: fresh Brake input and consistent Dashboard output.
+Scope: expected ECU data paths, not authenticated physical senders or proven malicious intent.
+[INJECTION] 65.000 s Brake mode=2 (0 normal, 1 speed=200, 2 silence)
+[LOCALIZATION] 65.105 s state=5
+UNRESOLVED INPUT: missing/stale, unmatchable or ambiguous input reference; no source attribution.
+Scope: expected ECU data paths, not authenticated physical senders or proven malicious intent.
+[INJECTION] 70.000 s Brake mode=0 (0 normal, 1 speed=200, 2 silence)
+[LOCALIZATION] 70.205 s state=1
+NORMAL: fresh Brake input and consistent Dashboard output.
+Scope: expected ECU data paths, not authenticated physical senders or proven malicious intent.

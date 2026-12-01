@@ -1,0 +1,6 @@
+file,CAN_ID,rule,first_violation_s,last_violation_s,violations,first_valid_after_s,third_valid_after_s,recovery_scope
+Single_Fault,0x120,period_deviation,40.020488,50.000486,500,50.010488,50.030492,Three consecutive valid observations in recorded stream; not measured CAPL UI/CPU latency
+Multiple_Fault,0x100,period_deviation,20.020242,30.00024,500,30.010242,30.03024,Three consecutive valid observations in recorded stream; not measured CAPL UI/CPU latency
+Multiple_Fault,0x100,counter_repeat,60.01024,70.00024,1000,70.010242,70.030242,Three consecutive valid observations in recorded stream; not measured CAPL UI/CPU latency
+Multiple_Fault,0x100,RPM_range,80.00024,89.99024,1000,90.00024,90.02024,Three consecutive valid observations in recorded stream; not measured CAPL UI/CPU latency
+Multiple_Fault,0x120,period_deviation,40.020486,50.000488,500,50.010488,50.03049,Three consecutive valid observations in recorded stream; not measured CAPL UI/CPU latency

@@ -1,0 +1,33 @@
+{
+  "software_suite": "PASS: 45/45 generated runs; 39/39 declared objectives found; zero unexpected observations",
+  "existing_CANoe_CAPL_faults": "Timing, counter and RPM faults functionally checked in existing recorded logs",
+  "CANoe_generated_BLF_import_or_replay": "PENDING - not executed in this environment",
+  "fresh_varied_normal_CANoe_validation": "NOT ESTABLISHED: returned normal log only 41.63 s and matches training prefix",
+  "hardware_ready": false,
+  "hardware_entry": "Proceed after the intended simulation claims are demonstrated, fresh normal checks pass, and supervisor sign-off is recorded.",
+  "CANoe_Write_window_monitor": {
+    "source": "CANoe_Write_Monitor/ECU_Write_Monitor.can",
+    "host_logic_checks": "PASS: 40 runs, 14 supported scenarios, plus temperature and short-DLC probes",
+    "CAPL_compilation": "Runtime behavior evidenced; no separate compiler transcript supplied",
+    "CANoe_execution": "EVIDENCED in uploaded single/multi recordings; four multi-fault groups independently verified from BLF",
+    "last_updated": "2026-10-20",
+    "presentation_guide": "SEND_TO_OTHER_PC/START_HERE.txt",
+    "live_demo_source": "CANoe_Write_Monitor/Multi_Fault_Demo_Source.can",
+    "paired_live_demo_host_check": "PASS: simplified 100-second scheduler, 21000 generated frames, four alert episodes and four recoveries; not CANoe execution",
+    "single_Brake_demo": "Run 01: Single_Fault.can, 60 simulation seconds; then Run 02: Multi_Fault.can, 100 simulation seconds"
+  },
+  "screen_recording_evidence": {
+    "checklist": "SEND_TO_OTHER_PC/START_HERE.txt",
+    "single_fault_video": "PENDING: 03_Videos/01_Single_Fault.mp4",
+    "multi_fault_video": "PENDING: 03_Videos/02_Multi_Fault.mp4",
+    "normal_video": "PENDING: 03_Videos/03_Normal_Run.mp4",
+    "actual_BLF_files": "Updated file/SEND_TO_OTHER_PC/02_Logs; fully decoded and independently checked",
+    "run_notes": "SEND_TO_OTHER_PC/RUN_NOTES.txt",
+    "note": "Videos and BLFs reviewed; clip/log pairing and normal holdout provenance still require completion.",
+    "returned_videos": "Updated file/SEND_TO_OTHER_PC/03_Videos contains four clips; reviewed",
+    "notes_form": "Returned RUN_NOTES.txt remains blank"
+  },
+  "latest_returned_review": "Results/Final_Validation/Review_Conclusions.json",
+  "single_CANoe_live_demo": "CONFIRMED in returned BLF and video",
+  "multi_CANoe_live_demo": "CONFIRMED four intended groups in returned BLF and video"
+}

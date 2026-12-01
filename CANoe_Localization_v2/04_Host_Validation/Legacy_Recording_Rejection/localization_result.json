@@ -1,0 +1,28 @@
+{
+  "source": "Evidence/03_CAN_Logs/Normal_and_Validation/01_Normal_Training_Baseline.blf",
+  "source_sha256": "7a69e2873af110d92344afc2740038af4936c98f91c04b2bde1b86541d8095f5",
+  "scope": "recorded CAN BLF",
+  "direction": "Tx",
+  "frames": 268521,
+  "transitions": [
+    {
+      "time_s": 0.0,
+      "state": 0,
+      "label": "WAITING"
+    },
+    {
+      "time_s": 0.10099,
+      "state": 7,
+      "label": "SCHEMA_UNRESOLVED"
+    }
+  ],
+  "final_state": "SCHEMA_UNRESOLVED",
+  "limits": [
+    "Specified Brake-to-Dashboard speed dependency only.",
+    "Speed envelope 0..50 km/h is scenario-specific and provisional.",
+    "Outputs are probable data-path origins, not physical sender authentication.",
+    "No injection schedule or switches are read by the classifier.",
+    "No classification after EOF: total recording silence has unknown cause.",
+    "Event order at an exact watchdog/frame tie must be checked in native CANoe."
+  ]
+}

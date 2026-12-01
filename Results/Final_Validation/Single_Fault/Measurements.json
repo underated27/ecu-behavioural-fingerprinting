@@ -1,0 +1,257 @@
+{
+  "name": "Single_Fault",
+  "path": "Updated file/SEND_TO_OTHER_PC/02_Logs/Single_Fault.blf",
+  "sha256": "65e4f944b59340ff6151057ada0c73276b09f4b4fe83d9b3a1b810f5543ad991",
+  "bytes": 151564,
+  "frames": 15402,
+  "first_s": 0.010244,
+  "last_s": 72.290492,
+  "observed_span_s": 72.280248,
+  "reader_audit": {
+    "format": "BLF",
+    "complete": true,
+    "object_types": {
+      "65": 5,
+      "86": 15402,
+      "4": 72,
+      "115": 2
+    },
+    "header_versions": {
+      "1": 15481
+    },
+    "containers": 9,
+    "frames": 15402,
+    "can_statistics_records": 72,
+    "statistic_error_frame_sum": 0,
+    "statistic_overload_frame_sum": 0,
+    "bus_load_percent_min": 4.14,
+    "bus_load_percent_max": 5.4,
+    "header_object_count": 15478,
+    "header_file_bytes": 151564,
+    "header_span_s": 72.29,
+    "header_timezone": "unspecified",
+    "parsed_inner_objects": 15481,
+    "object_count_note": "Header and parsed object counts may use different metadata counting conventions. Inventory is retained; CAN extraction errors fail explicitly."
+  },
+  "anomaly_groups": 1,
+  "coverage_groups": 0,
+  "events": [
+    {
+      "kind": "period_deviation",
+      "severity": "anomaly",
+      "channel": 1,
+      "can_id": "0x120",
+      "extended": false,
+      "direction": "Tx",
+      "signal": null,
+      "first_s": 40.020488,
+      "last_s": 50.000486,
+      "occurrences": 500,
+      "examples": [
+        {
+          "observed_ms": 19.996,
+          "expected_ms": 10.0
+        },
+        {
+          "observed_ms": 20.0,
+          "expected_ms": 10.0
+        },
+        {
+          "observed_ms": 20.0,
+          "expected_ms": 10.0
+        },
+        {
+          "observed_ms": 19.996,
+          "expected_ms": 10.0
+        },
+        {
+          "observed_ms": 20.0,
+          "expected_ms": 10.0
+        }
+      ]
+    }
+  ],
+  "observation_gaps": [],
+  "streams": [
+    {
+      "channel": 1,
+      "CAN_ID": "0x100",
+      "extended": false,
+      "direction": "Tx",
+      "frames": 7229,
+      "first_s": 0.010244,
+      "last_s": 72.29024,
+      "dlc_counts": {
+        "8": 7229
+      },
+      "period_ms": {
+        "expected": 10,
+        "count": 7228,
+        "min": 9.992,
+        "max": 10.01,
+        "mean": 9.999999446596568,
+        "std_population": 0.002174460532885052,
+        "p01": 9.996,
+        "p50": 10.0,
+        "p99": 10.004,
+        "outside_5pct": 0,
+        "mean_interval_rate_hz": 100.00000553403463,
+        "excluded_global_gap_intervals": 0
+      },
+      "signals": {
+        "rpm": {
+          "min": 900,
+          "max": 2500,
+          "unique_values": 33,
+          "changes": 192
+        },
+        "temp": {
+          "min": 85,
+          "max": 85,
+          "unique_values": 1,
+          "changes": 0
+        }
+      },
+      "counter": {
+        "transitions": 7228,
+        "correct_plus_one": 7228,
+        "repeats": 0,
+        "other_discontinuities": 0,
+        "wraps": 28,
+        "first": 0,
+        "last": 60
+      },
+      "timing_episodes": []
+    },
+    {
+      "channel": 1,
+      "CAN_ID": "0x120",
+      "extended": false,
+      "direction": "Tx",
+      "frames": 6729,
+      "first_s": 0.010494,
+      "last_s": 72.290492,
+      "dlc_counts": {
+        "8": 6729
+      },
+      "period_ms": {
+        "expected": 10,
+        "count": 6728,
+        "min": 9.988,
+        "max": 20.01,
+        "mean": 10.743162604042805,
+        "std_population": 2.6228482280348335,
+        "p01": 9.992,
+        "p50": 10.0,
+        "p99": 20.004,
+        "outside_5pct": 500,
+        "mean_interval_rate_hz": 93.08245968684173,
+        "excluded_global_gap_intervals": 0
+      },
+      "signals": {
+        "speed": {
+          "min": 0,
+          "max": 50,
+          "unique_values": 26,
+          "changes": 150
+        },
+        "bit": {
+          "min": 0,
+          "max": 1,
+          "unique_values": 2,
+          "changes": 5
+        }
+      },
+      "counter": {
+        "transitions": 6728,
+        "correct_plus_one": 6728,
+        "repeats": 0,
+        "other_discontinuities": 0,
+        "wraps": 26,
+        "first": 0,
+        "last": 72
+      },
+      "timing_episodes": [
+        {
+          "first_violating_observation_s": 40.020488,
+          "last_violating_observation_s": 50.000486,
+          "violating_intervals": 500,
+          "observed_ms_min": 19.99,
+          "observed_ms_max": 20.01,
+          "first_valid_interval_after_s": 50.010488
+        }
+      ]
+    },
+    {
+      "channel": 1,
+      "CAN_ID": "0x140",
+      "extended": false,
+      "direction": "Tx",
+      "frames": 722,
+      "first_s": 0.10074,
+      "last_s": 72.200742,
+      "dlc_counts": {
+        "8": 722
+      },
+      "period_ms": {
+        "expected": 100,
+        "count": 721,
+        "min": 99.99,
+        "max": 100.016,
+        "mean": 100.00000277392512,
+        "std_population": 0.0034752931111277923,
+        "p01": 99.992,
+        "p50": 100.0,
+        "p99": 100.008,
+        "outside_5pct": 0,
+        "mean_interval_rate_hz": 9.999999722607496,
+        "excluded_global_gap_intervals": 0
+      },
+      "signals": {
+        "bit": {
+          "min": 0,
+          "max": 0,
+          "unique_values": 1,
+          "changes": 0
+        }
+      },
+      "timing_episodes": []
+    },
+    {
+      "channel": 1,
+      "CAN_ID": "0x200",
+      "extended": false,
+      "direction": "Tx",
+      "frames": 722,
+      "first_s": 0.100992,
+      "last_s": 72.200994,
+      "dlc_counts": {
+        "8": 722
+      },
+      "period_ms": {
+        "expected": 100,
+        "count": 721,
+        "min": 99.99,
+        "max": 100.016,
+        "mean": 100.00000277392512,
+        "std_population": 0.0034752931111277923,
+        "p01": 99.992,
+        "p50": 100.0,
+        "p99": 100.008,
+        "outside_5pct": 0,
+        "mean_interval_rate_hz": 9.999999722607496,
+        "excluded_global_gap_intervals": 0
+      },
+      "signals": {
+        "bit": {
+          "min": 0,
+          "max": 0,
+          "unique_values": 1,
+          "changes": 0
+        }
+      },
+      "timing_episodes": []
+    }
+  ],
+  "payload_sequence_sha256": "87b686c03946a90999ecdfb39b4929ee88e3000426e07e6b85ff85b5bc40b216"
+}

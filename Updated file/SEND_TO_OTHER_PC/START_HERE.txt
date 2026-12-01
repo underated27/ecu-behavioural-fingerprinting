@@ -1,0 +1,153 @@
+ECU FINGERPRINTING - OTHER PC SETUP
+=================================
+
+Copy this ENTIRE SEND_TO_OTHER_PC folder to the computer running CANoe.
+Keep the folder names as they are. Work locally on that PC.
+
+Do the runs in this order:
+  1. SINGLE FAULT  - 60 simulation seconds
+  2. MULTI FAULT   - 100 simulation seconds
+  3. NORMAL RUN    - 150 simulation seconds
+
+WHAT IS INCLUDED
+----------------
+01_CAPL/Monitor.can      Watches traffic and prints status, alerts and recovery.
+01_CAPL/Single_Fault.can Generates four streams; Brake timing fault at 40-50 s.
+01_CAPL/Multi_Fault.can  Generates four streams and four sequential faults.
+RUN_NOTES.txt           Fill in the real run details after each recording.
+
+WHAT YOU NEED ON THAT PC
+-----------------------
+CANoe and your existing working simulated CAN1 configuration.
+Keep your existing ECU CAPL programs and DBC/configuration assets available.
+Those original files were not supplied here and are not included in this folder.
+No Python, generated BLF inputs or hardware is needed to run these live demos.
+CAPL compilation and actual CANoe execution still have to be checked there.
+
+SAVE OUTPUTS HERE
+-----------------
+02_Logs/         Actual BLF recordings
+03_Videos/       Original continuous screen recordings
+04_Screenshots/  Normal, anomaly and recovery screenshots
+05_CANoe_Config/ Configuration copies saved on the CANoe PC
+06_Write_Output/ Exported or copied Write text, where supported
+
+Use the same base name for matching evidence:
+  01_Single_Fault.blf / 01_Single_Fault.mp4 / 01_Single_Fault.txt
+  02_Multi_Fault.blf  / 02_Multi_Fault.mp4  / 02_Multi_Fault.txt
+  03_Normal_Run.blf   / 03_Normal_Run.mp4   / 03_Normal_Run.txt
+Native screen-recorder formats are fine if MP4 is unavailable.
+
+PREPARE CANOE ONCE
+------------------
+1. Open your existing working CANoe configuration. Keep its original files.
+2. Save a COPY under 05_CANoe_Config. Keep its referenced DBC/assets available.
+3. Use simulated CAN1. Do not change to a real bus for this demonstration.
+4. Disable the original four transmitting ECU nodes and all Replay Blocks.
+5. Disable older demo sources/observers if they are present.
+6. Add a CAPL network node named Monitor on simulated CAN1.
+   Assign 01_CAPL/Monitor.can. Keep this observer enabled in all three runs.
+7. Add a CAPL network node named Demo_Source on the same simulated CAN1.
+   For the first run assign 01_CAPL/Single_Fault.can.
+8. Compile the assigned programs. If compilation fails, keep the exact error
+   text and line number for correction. Do not change the original ECU code
+   just to make these separate demo programs fit.
+9. Open Write and Trace. Show CAPL output from BOTH nodes (often CAPL/.NET).
+   Make the configuration name, measurement clock and text readable.
+10. Enable continuous BLF logging for all four expected IDs.
+    IDs: Engine 0x100, Brake 0x120, Body 0x140, Dashboard 0x200.
+11. Set up screen recording. Use a readable simulated-bus pacing/animation
+    setting if supported by your version. Follow CANoe measurement time for
+    every checkpoint, not the screen recorder's elapsed time.
+
+RUN 1 - SINGLE FAULT
+--------------------
+1. Monitor uses Monitor.can; Demo_Source uses Single_Fault.can.
+   Keep original transmitters and every replay source disabled.
+2. Save the configuration as 05_CANoe_Config/01_Single_Fault.cfg.
+3. Set the BLF output to 02_Logs/01_Single_Fault.blf.
+4. With measurement stopped, clear previous Write text. Start screen recording.
+5. Briefly show the enabled nodes, assigned filenames, successful compilation
+   and logging filename. Return to Write/Trace, then START measurement.
+6. Capture the sequence without cuts:
+   Before 40 s: all four statuses NORMAL if their checks actually pass.
+   40-50 s: source announces Brake timing injection; observer detects an
+            interval near 20 ms rather than 10 ms on 0x120 / BrakeECU.
+   After 50 s: source restores the period; observer confirms recovery after
+               three valid intervals; normal status returns if no other fault.
+7. At or after 60 simulation seconds STOP CANoe measurement, but keep the
+   screen recording running. Show the summary and scroll back through the
+   actual anomaly/recovery blocks while stopped.
+8. Save/copy Write text to 06_Write_Output/01_Single_Fault.txt if supported.
+   Stop screen recording and save 03_Videos/01_Single_Fault.mp4.
+9. Confirm the BLF exists. Save screenshots named 01_Normal.png,
+   01_Alert.png and 01_Recovery.png in 04_Screenshots. Fill RUN_NOTES.txt.
+
+RUN 2 - MULTI FAULT
+-------------------
+1. Stop measurement. On the SAME Demo_Source node, replace the assigned
+   program with 01_CAPL/Multi_Fault.can. Keep Monitor.can unchanged.
+   Do not leave both single and multi traffic sources enabled.
+2. Compile the new source. Save 05_CANoe_Config/02_Multi_Fault.cfg.
+3. Set logging to 02_Logs/02_Multi_Fault.blf. Clear old Write text while stopped.
+4. Start screen recording. Show the new source assignment and compile result,
+   then START measurement and keep the recording continuous.
+5. Capture every injection, measured anomaly and independent recovery:
+   0-20 s:  normal driving
+   20-30 s: Engine timing, 10 -> 20 ms       (0x100)
+   30-40 s: normal recovery
+   40-50 s: Brake timing, 10 -> 20 ms        (0x120)
+   50-60 s: normal recovery
+   60-70 s: EngineCounter frozen            (0x100)
+   70-80 s: normal recovery
+   80-90 s: EngineRPM forced to 7000         (0x100)
+   90-100 s: normal recovery
+6. At or after 100 simulation seconds STOP measurement first. Keep recording
+   while showing the summary and reviewing all four anomaly/recovery blocks.
+7. Save 06_Write_Output/02_Multi_Fault.txt if supported. Stop and save
+   03_Videos/02_Multi_Fault.mp4. Confirm 02_Logs/02_Multi_Fault.blf exists.
+8. Save screenshots named 02_Normal.png, 02_Engine_Timing.png,
+   02_Brake_Timing.png, 02_Counter_Frozen.png, 02_RPM_7000.png and
+   02_Recovery.png. Fill RUN_NOTES.txt.
+
+RUN 3 - FRESH NORMAL VALIDATION
+-------------------------------
+1. Stop measurement. DISABLE Demo_Source and every Replay Block.
+2. Restore the ORIGINAL four normal ECU CAPL nodes. Keep Monitor enabled.
+   Do not use Single_Fault.can or Multi_Fault.can for this normal holdout.
+3. Restore normal Engine/Brake counters and 10-ms transmission timers.
+   Restore changing EngineRPM instead of a forced 7000 value. All faults OFF.
+   Body and Dashboard stay at 100 ms; temperature stays at 85.
+4. In BOTH original Engine and Brake scenario handlers use
+   scenarioCount >= 60 rather than >= 50, retaining the 100-ms scenario timer.
+   This makes each phase 6 seconds and the five-phase cycle 30 seconds.
+5. Set the Engine high target to 2300 RPM and Brake high target to 40 km/h.
+   Keep idle at 900 RPM and stopped speed at 0. Compile the original programs.
+   Leave detector/monitor thresholds unchanged; this is not a tuning run.
+6. Save 05_CANoe_Config/03_Normal_Run.cfg. Set continuous logging to
+   02_Logs/03_Normal_Run.blf. Clear previous Write text while stopped.
+7. Start a NEW screen recording. Show the restored nodes, changed targets,
+   compile result and logging filename, then START measurement.
+8. Record at least 150 SIMULATION seconds (five 30-second driving cycles).
+   Show actual RPM/speed changes and statuses. A DBC plot is optional.
+   Preserve any alerts; do not hide them or change thresholds to remove them.
+9. STOP CANoe measurement first, show the summary, then stop recording.
+   Save 03_Videos/03_Normal_Run.mp4 and, if available, Write text as
+   06_Write_Output/03_Normal_Run.txt. Save 03_Normal_Final.png.
+10. Confirm 02_Logs/03_Normal_Run.blf exists and fill RUN_NOTES.txt truthfully.
+    Record that it was a fresh original-CAPL run, not replay, and was not used
+    for training/tuning only if those statements are true.
+
+REVIEW AND SEND BACK
+--------------------
+Keep the original continuous recordings. Presentation edits should be separate.
+Use actual observed periods and times, not the software preview values.
+The demo source is ONE CAPL program representing four CAN message streams;
+this is a simulation presentation, not four independent physical ECUs.
+NORMAL means the monitor's checked baseline rules currently pass.
+
+Send the THREE BLFs in 02_Logs plus RUN_NOTES.txt first for analysis.
+Keep the videos, screenshots, Write output and saved configurations as evidence.
+If practical, copy this entire folder back with its completed evidence.
+Screenshots/videos supplement BLF analysis; they do not replace it.
+Hardware testing follows review of the actual simulation evidence.

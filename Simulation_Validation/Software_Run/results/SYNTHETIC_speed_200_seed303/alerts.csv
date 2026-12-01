@@ -1,0 +1,2 @@
+kind,severity,channel,can_id,signal,first_s,last_s,occurrences,examples
+signal_range,anomaly,1,0x120,VehicleSpeed,40.000493,49.99049,1000,"[{""value"":200,""minimum"":0,""maximum"":50},{""value"":200,""minimum"":0,""maximum"":50},{""value"":200,""minimum"":0,""maximum"":50},{""value"":200,""minimum"":0,""maximum"":50},{""value"":200,""minimum"":0,""maximum"":50}]"

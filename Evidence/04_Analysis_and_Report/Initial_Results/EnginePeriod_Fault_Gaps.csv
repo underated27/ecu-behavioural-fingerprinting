@@ -1,0 +1,5 @@
+after_counter,before_counter,can_id,configured_period_ms,first_after_gap_s,interval_s,last_before_gap_s,missing_nominal_slots_if_transmission_continued,observed_modular_counter_delta
+192,211,0x100,20,11861.780244,10239.620004,1622.16024,511980,237
+129,167,0x120,10,11861.780492,10239.620006,1622.160486,1023961,218
+,,0x140,100,11861.80074,10239.7,1622.10074,102396,
+,,0x200,100,11861.800992,10239.7,1622.100992,102396,

@@ -1,0 +1,98 @@
+/*@!Encoding:1252*/
+// Four-node panel demo. Import ECUDemo system variables before compiling.
+// Original normal driving scenario retained. One transmitter per CAN ID.
+// CANoe compilation and panel wiring must be validated on the Windows PC.
+variables
+{
+  msTimer bodyTimer;
+
+  message 0x140 bodyMsg;
+
+  int doorStatus = 0;
+}
+
+on start
+{
+  // Reset this ECU's controls at each measurement start.
+  @sysvar::ECUDemo::Body_Timing = 0;
+  @sysvar::ECUDemo::Body_Silence = 0;
+  @sysvar::ECUDemo::Body_DLC = 0;
+  @sysvar::ECUDemo::Body_Reserved = 0;
+  @sysvar::ECUDemo::Body_DoorOpen = 0;
+
+  bodyMsg.dlc = 8;
+
+  write("Body ECU Started");
+
+  setTimer(bodyTimer, 100);
+}
+
+on timer bodyTimer
+{
+  long nextPeriod;
+
+  nextPeriod = 100;
+  if (@sysvar::ECUDemo::Body_Timing) nextPeriod = 200;
+  if (@sysvar::ECUDemo::Body_Silence)
+  {
+    setTimer(bodyTimer, nextPeriod);
+    return;
+  }
+  doorStatus = @sysvar::ECUDemo::Body_DoorOpen;
+  bodyMsg.dlc = 8;
+  if (@sysvar::ECUDemo::Body_DLC) bodyMsg.dlc = 4;
+
+  bodyMsg.byte(0) = doorStatus;
+  if (@sysvar::ECUDemo::Body_Reserved) bodyMsg.byte(0) = doorStatus | 2;
+
+  bodyMsg.byte(1) = 0;
+  bodyMsg.byte(2) = 0;
+  bodyMsg.byte(3) = 0;
+  bodyMsg.byte(4) = 0;
+  bodyMsg.byte(5) = 0;
+  bodyMsg.byte(6) = 0;
+  bodyMsg.byte(7) = 0;
+
+  output(bodyMsg);
+
+  setTimer(bodyTimer, nextPeriod);
+}
+
+on key 'd'
+{
+  @sysvar::ECUDemo::Body_DoorOpen = !@sysvar::ECUDemo::Body_DoorOpen;
+  doorStatus = @sysvar::ECUDemo::Body_DoorOpen;
+
+  write("Door Status Changed: %d", doorStatus);
+}
+
+// These are injection announcements, not detector decisions.
+on sysvar ECUDemo::Body_Timing
+{
+  write("[INJECTION CONTROL] BodyECU: 200 ms period = %d", @sysvar::ECUDemo::Body_Timing);
+}
+
+on sysvar ECUDemo::Body_Silence
+{
+  write("[INJECTION CONTROL] BodyECU: Stop messages = %d", @sysvar::ECUDemo::Body_Silence);
+}
+
+on sysvar ECUDemo::Body_DLC
+{
+  write("[INJECTION CONTROL] BodyECU: Wrong message length = %d", @sysvar::ECUDemo::Body_DLC);
+}
+
+on sysvar ECUDemo::Body_Reserved
+{
+  write("[INJECTION CONTROL] BodyECU: Set reserved payload bit = %d", @sysvar::ECUDemo::Body_Reserved);
+}
+
+on sysvar ECUDemo::ClearFaults
+{
+  if (!@sysvar::ECUDemo::ClearFaults) return;
+  @sysvar::ECUDemo::Body_Timing = 0;
+  @sysvar::ECUDemo::Body_Silence = 0;
+  @sysvar::ECUDemo::Body_DLC = 0;
+  @sysvar::ECUDemo::Body_Reserved = 0;
+  write("[INJECTION CONTROL] BodyECU faults cleared; monitor will confirm recovery from traffic.");
+}

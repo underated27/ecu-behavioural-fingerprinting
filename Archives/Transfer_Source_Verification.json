@@ -1,0 +1,26 @@
+{
+  "folder": "SEND_TO_OTHER_PC",
+  "status": "passed",
+  "files": [
+    {
+      "source": "CANoe_Write_Monitor/ECU_Write_Monitor.can",
+      "transfer": "01_CAPL/Monitor.can",
+      "sha256": "0814416d439fe3f259ffddaa1a807784c8276cef1c6d183f8f2f95c631c1ec66",
+      "executable_text_unchanged": true
+    },
+    {
+      "source": "CANoe_Write_Monitor/Brake_Timing_Demo_Source.can",
+      "transfer": "01_CAPL/Single_Fault.can",
+      "sha256": "56b2ae7ff5d9fcf45bec6675adde38c1117511b02562847b881558781e366f7f",
+      "executable_text_unchanged": true
+    },
+    {
+      "source": "CANoe_Write_Monitor/Multi_Fault_Demo_Source.can",
+      "transfer": "01_CAPL/Multi_Fault.can",
+      "sha256": "5a0480ee888f141925de88f788c03f28a7291ad168cdf5b98bcddd5cc06565f3",
+      "executable_text_unchanged": true
+    }
+  ],
+  "CAPL_compiled_in_CANoe": false,
+  "CANoe_execution_performed": false
+}

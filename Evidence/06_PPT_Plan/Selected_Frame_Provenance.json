@@ -1,0 +1,62 @@
+[
+  {
+    "file": "01_Latest_Panel_Demo/Selected_Video_Frames/01_All_Four_ECUs_Normal.png",
+    "video": "01_Latest_Panel_Demo/Videos/03_Panel_Fault_Sequence_Close_View.mp4",
+    "video_second": 11.863,
+    "caption": "All four NORMAL in a Write snapshot; Trace and snapshot represent different times."
+  },
+  {
+    "file": "01_Latest_Panel_Demo/Selected_Video_Frames/02_Engine_RPM_7000_And_Anomaly.png",
+    "video": "01_Latest_Panel_Demo/Videos/03_Panel_Fault_Sequence_Close_View.mp4",
+    "video_second": 30.844,
+    "caption": "EngineRPM 7000 visible in Trace with EngineECU ANOMALY."
+  },
+  {
+    "file": "01_Latest_Panel_Demo/Selected_Video_Frames/03_In_Range_RPM_Jumps_And_Anomaly.png",
+    "video": "01_Latest_Panel_Demo/Videos/03_Panel_Fault_Sequence_Close_View.mp4",
+    "video_second": 40.334,
+    "caption": "RPM-jump switch enabled, oscillation in graph and EngineECU ANOMALY; uses simulation-specific RPM_STEP rule."
+  },
+  {
+    "file": "01_Latest_Panel_Demo/Selected_Video_Frames/04_Body_Messages_Stopped_And_Anomaly.png",
+    "video": "01_Latest_Panel_Demo/Videos/03_Panel_Fault_Sequence_Close_View.mp4",
+    "video_second": 59.315,
+    "caption": "BodyECU ANOMALY while other streams continue; Body Trace entry is stale."
+  },
+  {
+    "file": "01_Latest_Panel_Demo/Selected_Video_Frames/05_Brake_Speed_200_And_Anomaly.png",
+    "video": "01_Latest_Panel_Demo/Videos/03_Panel_Fault_Sequence_Close_View.mp4",
+    "video_second": 68.805,
+    "caption": "VehicleSpeed 200 km/h and BrakeECU ANOMALY."
+  },
+  {
+    "file": "01_Latest_Panel_Demo/Selected_Video_Frames/06_Brake_Speed_Range_Recovery.png",
+    "video": "01_Latest_Panel_Demo/Videos/03_Panel_Fault_Sequence_Close_View.mp4",
+    "video_second": 78.296,
+    "caption": "Write displays Brake SPEED_RANGE recovery at simulation time 72.590 s."
+  },
+  {
+    "file": "01_Latest_Panel_Demo/Selected_Video_Frames/07_Dashboard_Reserved_Bit_And_Anomaly.png",
+    "video": "01_Latest_Panel_Demo/Videos/03_Panel_Fault_Sequence_Close_View.mp4",
+    "video_second": 87.786,
+    "caption": "Dashboard byte0 02, decoded WarningLamp still 0, DashboardECU ANOMALY."
+  },
+  {
+    "file": "01_Latest_Panel_Demo/Selected_Video_Frames/08_Panel_Run_Final_Summary.png",
+    "video": "01_Latest_Panel_Demo/Videos/03_Panel_Fault_Sequence_Close_View.mp4",
+    "video_second": 111.512,
+    "caption": "End-of-measurement summary; counts truncated in UI."
+  },
+  {
+    "file": "01_Latest_Panel_Demo/Selected_Video_Frames/09_Frozen_Counter_Alert_With_Four_Nodes.png",
+    "video": "01_Latest_Panel_Demo/Videos/01_Panel_Fault_Sequence_Full_View.mp4",
+    "video_second": 167.173,
+    "caption": "Engine COUNTER_REPEAT at displayed detection time 158.260 s, four nodes, monitor and panel visible."
+  },
+  {
+    "file": "01_Latest_Panel_Demo/Selected_Video_Frames/10_All_Four_Normal_After_Fault_Sequence.png",
+    "video": "01_Latest_Panel_Demo/Videos/01_Panel_Fault_Sequence_Full_View.mp4",
+    "video_second": 191.638,
+    "caption": "All four NORMAL in a later Write snapshot; not a measurement of recovery latency."
+  }
+]

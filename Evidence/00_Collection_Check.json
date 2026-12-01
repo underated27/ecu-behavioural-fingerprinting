@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "source_records_verified": 507,
+  "unique_catalogued_files": 497,
+  "latest_original_files_accounted_for": 13,
+  "html_links_checked": 84,
+  "all_original_copies_byte_identical": true,
+  "collection_bytes": 965633652,
+  "collection_files_before_this_report": 505,
+  "PPT_outline_slides": 12,
+  "actual_BLFs": 11,
+  "original_videos": 7,
+  "note": "Video content review used selected frames; full continuous run validation and new panel BLF analysis were not performed.",
+  "updated": "2026-10-23",
+  "latest_report_sha256": "9128b6c11219ddc4c2978b2cbdd8131e36698af3a67e46356abd92905d7a6f03",
+  "latest_report_pages": 120
+}

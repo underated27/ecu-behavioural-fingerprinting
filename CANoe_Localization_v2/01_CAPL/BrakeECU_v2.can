@@ -1,0 +1,67 @@
+/*@!Encoding:1252*/
+// Localization v2: separate Brake transmitter. Simulated CAN1 only.
+// Automatic injection labels are not consumed by the localization observer.
+variables
+{
+  msTimer b_txTimer;
+  message CAN1.0x120 b_msg;
+  long b_counter;
+  long b_previousMode;
+}
+
+on start
+{
+  b_counter = 0;
+  b_previousMode = -1;
+  b_msg.dlc = 8;
+  setTimer(b_txTimer, 10);
+  write("[SOURCE] Brake v2: speed fault 10..20 s and 50..55 s; silence 65..70 s.");
+}
+
+on timer b_txTimer
+{
+  long b_mode;
+  long b_speed;
+  long b_tick;
+  long b_phase;
+  long b_step;
+  long b_i;
+  double b_ms;
+  b_ms = timeNow() / 100.0;
+  b_mode = 0;
+  if ((b_ms >= 10000.0 && b_ms < 20000.0) ||
+      (b_ms >= 50000.0 && b_ms < 55000.0)) b_mode = 1;
+  if (b_ms >= 65000.0 && b_ms < 70000.0) b_mode = 2;
+  if (b_mode != b_previousMode)
+  {
+    write("[INJECTION] %.3f s Brake mode=%d (0 normal, 1 speed=200, 2 silence)", b_ms / 1000.0, b_mode);
+    b_previousMode = b_mode;
+  }
+  if (b_mode != 2)
+  {
+    b_tick = b_ms / 100.0;
+    b_phase = (b_tick / 50) % 5;
+    b_step = b_tick % 50 + 1;
+    b_speed = 0;
+    if (b_phase == 1)
+    {
+      b_speed = 2 * b_step;
+      if (b_speed > 50) b_speed = 50;
+    }
+    if (b_phase == 2) b_speed = 50;
+    if (b_phase == 3)
+    {
+      b_speed = 50 - 2 * b_step;
+      if (b_speed < 0) b_speed = 0;
+    }
+    if (b_mode == 1) b_speed = 200;
+    for (b_i = 0; b_i < 8; b_i++) b_msg.byte(b_i) = 0;
+    b_msg.byte(0) = b_phase >= 3;
+    b_msg.byte(1) = b_speed & 255;
+    b_msg.byte(2) = (b_speed >> 8) & 255;
+    b_msg.byte(4) = b_counter;
+    output(b_msg);
+    b_counter = (b_counter + 1) % 256;
+  }
+  setTimer(b_txTimer, 10);
+}

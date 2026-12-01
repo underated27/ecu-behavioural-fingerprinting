@@ -1,0 +1,2 @@
+kind,severity,channel,can_id,signal,first_s,last_s,occurrences,examples
+scenario_mismatch,anomaly,1,0x100,EngineRPM,5.000243,7.990248,300,"[{""value"":900,""expected"":950,""phase"":1},{""value"":900,""expected"":950,""phase"":1},{""value"":900,""expected"":950,""phase"":1},{""value"":900,""expected"":950,""phase"":1},{""value"":900,""expected"":950,""phase"":1}]"

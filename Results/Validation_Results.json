@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "status": "insufficient_duration_for_validation",
+  "source": {
+    "filename": "Validation_CAN_Traffic.blf",
+    "bytes": 2144,
+    "sha256": "1db666b4dc7024aeca7bd1650a12d9884780f31ef0b12b977d5f7b578e233cf2"
+  },
+  "baseline": {
+    "filename": "ECU_Fingerprints.json",
+    "source_blf_sha256": "7a69e2873af110d92344afc2740038af4936c98f91c04b2bde1b86541d8095f5"
+  },
+  "measurement": {
+    "header_span_s": 0.4,
+    "target_duration_s": 125,
+    "first_can_relative_s": 0.010244,
+    "last_can_relative_s": 0.39049,
+    "can_span_s": 0.380246,
+    "frames": 84,
+    "actual_can_ids": [
+      "0x100",
+      "0x120",
+      "0x140",
+      "0x200"
+    ],
+    "unexpected_can_ids": [],
+    "completed_25_second_cycles": 0
+  },
+  "comparison": {
+    "diagnostic_deviations": 0,
+    "note": "Compared recorded intervals with the baseline observed min/max envelope, DLC and stream identity, counters, interior nominal slots, and learned signal ranges. This is a descriptive comparison, not a calibrated detector or false-positive-rate estimate."
+  },
+  "streams": [
+    {
+      "ecu": "EngineECU",
+      "can_id": "0x100",
+      "frames": 39,
+      "first_relative_s": 0.010244,
+      "last_relative_s": 0.390242,
+      "dlc_counts": {
+        "8": 39
+      },
+      "mean_period_ms": 9.999947368421054,
+      "min_period_ms": 9.996,
+      "max_period_ms": 10.004,
+      "jitter_std_us": 2.270489958960315,
+      "rate_interval_hz": 100.00052631855957,
+      "missing_interior_nominal_slots": 0,
+      "duplicate_nominal_slots": 0,
+      "negative_intervals": 0,
+      "intervals_outside_baseline_observed_envelope": 0,
+      "dlc_mismatch_frames": 0,
+      "stream_identity_mismatch_frames": 0,
+      "signals": {
+        "EngineRPM": {
+          "min": 900,
+          "max": 900,
+          "unique_count": 1,
+          "outside_baseline_range_frames": 0
+        },
+        "EngineTemp": {
+          "min": 85,
+          "max": 85,
+          "unique_count": 1,
+          "outside_baseline_range_frames": 0
+        }
+      },
+      "counter": {
+        "first": 0,
+        "last": 38,
+        "transitions": 38,
+        "discontinuities": 0,
+        "wraps": 0
+      }
+    },
+    {
+      "ecu": "BrakeECU",
+      "can_id": "0x120",
+      "frames": 39,
+      "first_relative_s": 0.010494,
+      "last_relative_s": 0.39049,
+      "dlc_counts": {
+        "8": 39
+      },
+      "mean_period_ms": 9.999894736842105,
+      "min_period_ms": 9.994,
+      "max_period_ms": 10.006,
+      "jitter_std_us": 3.5820420057207483,
+      "rate_interval_hz": 100.0010526426594,
+      "missing_interior_nominal_slots": 0,
+      "duplicate_nominal_slots": 0,
+      "negative_intervals": 0,
+      "intervals_outside_baseline_observed_envelope": 0,
+      "dlc_mismatch_frames": 0,
+      "stream_identity_mismatch_frames": 0,
+      "signals": {
+        "VehicleSpeed": {
+          "min": 0,
+          "max": 0,
+          "unique_count": 1,
+          "outside_baseline_range_frames": 0
+        },
+        "BrakeApplied": {
+          "min": 0,
+          "max": 0,
+          "unique_count": 1,
+          "outside_baseline_range_frames": 0
+        }
+      },
+      "counter": {
+        "first": 0,
+        "last": 38,
+        "transitions": 38,
+        "discontinuities": 0,
+        "wraps": 0
+      }
+    },
+    {
+      "ecu": "BodyECU",
+      "can_id": "0x140",
+      "frames": 3,
+      "first_relative_s": 0.10074,
+      "last_relative_s": 0.300738,
+      "dlc_counts": {
+        "8": 3
+      },
+      "mean_period_ms": 99.999,
+      "min_period_ms": 99.998,
+      "max_period_ms": 100.0,
+      "jitter_std_us": 1.0,
+      "rate_interval_hz": 10.000100001000009,
+      "missing_interior_nominal_slots": 0,
+      "duplicate_nominal_slots": 0,
+      "negative_intervals": 0,
+      "intervals_outside_baseline_observed_envelope": 0,
+      "dlc_mismatch_frames": 0,
+      "stream_identity_mismatch_frames": 0,
+      "signals": {
+        "DoorStatus": {
+          "min": 0,
+          "max": 0,
+          "unique_count": 1,
+          "outside_baseline_range_frames": 0
+        }
+      },
+      "counter": null
+    },
+    {
+      "ecu": "DashboardECU",
+      "can_id": "0x200",
+      "frames": 3,
+      "first_relative_s": 0.100992,
+      "last_relative_s": 0.30099,
+      "dlc_counts": {
+        "8": 3
+      },
+      "mean_period_ms": 99.999,
+      "min_period_ms": 99.998,
+      "max_period_ms": 100.0,
+      "jitter_std_us": 1.0,
+      "rate_interval_hz": 10.000100001000009,
+      "missing_interior_nominal_slots": 0,
+      "duplicate_nominal_slots": 0,
+      "negative_intervals": 0,
+      "intervals_outside_baseline_observed_envelope": 0,
+      "dlc_mismatch_frames": 0,
+      "stream_identity_mismatch_frames": 0,
+      "signals": {
+        "WarningLamp": {
+          "min": 0,
+          "max": 0,
+          "unique_count": 1,
+          "outside_baseline_range_frames": 0
+        }
+      },
+      "counter": null
+    }
+  ],
+  "blf_audit": {
+    "file_bytes": 2144,
+    "header_objects": 89,
+    "header_start": [
+      2026,
+      10,
+      3,
+      14,
+      16,
+      32,
+      59,
+      646
+    ],
+    "header_stop": [
+      2026,
+      10,
+      3,
+      14,
+      16,
+      33,
+      0,
+      46
+    ],
+    "outer_object_counts": {
+      "10": 3
+    },
+    "inner_object_counts": {
+      "65": 5,
+      "86": 84,
+      "128": 1,
+      "115": 2
+    },
+    "timestamp_flags": {
+      "2": 87,
+      "0": 4
+    },
+    "header_versions": {
+      "1": 91,
+      "3": 1
+    },
+    "compression_methods": {
+      "2": 3
+    },
+    "objects_parsed": 92,
+    "frames": 84,
+    "object_min_ns": 0,
+    "object_max_ns": 400076500,
+    "python_can_crosschecked_frames": 84,
+    "statistics_records": 0,
+    "statistics_field_ranges": {},
+    "header_count_note": "Parsed 92 inner records; header reports 89. Excluding 2 type-115 and 1 type-128 records yields 89. All containers parse completely."
+  },
+  "limitations": [
+    "Only 0.400 seconds were captured; all frames are idle. Acceleration, cruise, braking, stopped-with-brake, and 25-second repetition are untested.",
+    "Both counters cover 0 through 38 without wrapping; wraparound is untested in this validation file.",
+    "Body and Dashboard have only three frames and two intervals each; jitter estimates are not representative.",
+    "There are no CAN-statistic records in this short recording. No CAN error objects were found, but driver error/overload statistics cannot be validated.",
+    "All three compressed containers parse completely and all 84 frames match python-can. One header-version-3 type-128 record was boundary-audited but its contents were not decoded.",
+    "The reason logging stopped after 0.400 seconds cannot be determined from these bytes.",
+    "Boundary counts are not treated as missing-frame evidence; only interior transmission slots were checked.",
+    "Zero deviations on this short idle sample is not evidence that a detector has passed validation."
+  ],
+  "next_action": "Record a fresh normal run for at least 125 seconds of CANoe measurement/simulation time. Ensure logging is enabled continuously for the entire measurement; wait until the CANoe timer reaches 00:02:05 or 125.000 seconds, then stop and upload the completed BLF. Keep fault injection disabled."
+}

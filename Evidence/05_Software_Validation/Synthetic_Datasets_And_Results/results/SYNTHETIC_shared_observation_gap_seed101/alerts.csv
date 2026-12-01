@@ -1,0 +1,2 @@
+kind,severity,channel,can_id,signal,first_s,last_s,occurrences,examples
+recording_gap,coverage,,,,39.990489,42.000249,1,"[{""last_observed_s"":39.990489,""first_after_gap_s"":42.000249,""gap_s"":2.00976}]"

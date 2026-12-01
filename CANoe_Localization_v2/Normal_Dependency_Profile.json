@@ -1,0 +1,23 @@
+{
+  "profile_version": 2,
+  "normal_speed_min": 0,
+  "normal_speed_max": 50,
+  "normal_profile_source": {
+    "filename": "Normal_CAN_Traffic.blf",
+    "bytes": 5407852,
+    "sha256": "7a69e2873af110d92344afc2740038af4936c98f91c04b2bde1b86541d8095f5",
+    "analysis_date": "2026-10-14",
+    "parser_crosscheck": "python-can 4.6.1",
+    "timestamp_method": "integer nanoseconds relative to BLF measurement start; avoids absolute Unix float rounding"
+  },
+  "baseline_json_sha256": "f09509078beb9574184e36dee6659182ec4768b68d3af731dff30bbde984362f",
+  "declared_dependency": "Dashboard DisplayedSpeed equals the actually received Brake VehicleSpeed when input is valid",
+  "engineering_policy": {
+    "input_max_age_ms": 100,
+    "reference_age_tolerance_ms": 2,
+    "parent_history_frames": 64,
+    "attribution_confirmation_frames": 2,
+    "normal_confirmation_frames": 3
+  },
+  "scope": "Scenario-derived envelope; provisional timing policies; no general vehicle-limit or novelty claim"
+}

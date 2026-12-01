@@ -1,0 +1,11 @@
+{
+  "detector_sha256": "03f61a25d82e0cde543c4b0b57a6512e420c7946c3e2f40303fbda18e1e3ef44",
+  "baseline_sha256": "f09509078beb9574184e36dee6659182ec4768b68d3af731dff30bbde984362f",
+  "policy": {
+    "period_tolerance_percent": 5.0,
+    "gap_s": 1.0,
+    "missing_periods": 3.0
+  },
+  "scenario_model": "enabled only for explicitly labeled exact-CAPL cases",
+  "status": "frozen before test generation; provisional engineering policy, not field calibrated"
+}

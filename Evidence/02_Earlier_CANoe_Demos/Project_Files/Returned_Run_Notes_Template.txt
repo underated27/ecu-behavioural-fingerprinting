@@ -1,0 +1,41 @@
+ACTUAL CANOE RUN NOTES - FILL AFTER RECORDING
+============================================
+CANoe version:
+Computer / operator:
+Date and local time:
+Simulated CAN1 configuration / bitrate:
+
+01 SINGLE FAULT
+Configuration file:
+Actual BLF filename:
+Actual measurement duration (simulation seconds):
+Actual video filename:
+Did the expected Brake timing alert and recovery appear?:
+Any compile errors, unexpected alerts, missing traffic or logging issues?:
+
+02 MULTI FAULT
+Configuration file:
+Actual BLF filename:
+Actual measurement duration (simulation seconds):
+Actual video filename:
+Engine timing detected and recovered?:
+Brake timing detected and recovered?:
+Engine counter freeze detected and recovered?:
+Engine RPM 7000 detected and recovered?:
+Any additional alerts or logging issues?:
+
+03 FRESH NORMAL RUN
+Configuration file:
+Actual BLF filename:
+Actual measurement duration (simulation seconds):
+Actual video filename:
+Actual Engine/Brake phase duration:
+Actual RPM and speed high targets:
+Original four ECU nodes enabled, demo source and replay disabled?:
+New original-CAPL run (yes/no):
+Synthetic replay used (yes/no):
+Used for training or tuning (yes/no):
+Any alerts, counter/timing issues or logging gaps?:
+
+Supervisor/witness review (leave pending until it occurs):
+Additional comments:

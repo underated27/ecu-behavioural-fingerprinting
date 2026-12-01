@@ -1,0 +1,42 @@
+EVIDENCE NOTES FOR THE PRESENTATION
+
+The latest screenshots and sampled video frames show the actual four original
+ECUs, separate monitor, working panel, several fault types and recovery. They
+support a visual demonstration; they are not a new decoded BLF measurement set.
+
+1. Latest contains no new BLF logs. Earlier BLFs are preserved separately.
+   Therefore new panel fault counts, jitter statistics and latency cannot be
+   independently recomputed from this latest delivery.
+2. The returned ZIP contains CAPL sources and compiled .cbf files, system-variable
+   definitions and a .cfg snapshot. It contains no .xvp/.cnp native panel file.
+   The panel exists in the recordings, but its editable native file was not supplied.
+3. The supplied .cfg snapshot references earlier relative CAPL/log locations and
+   does not provide a complete portable snapshot of the panel/Monitor arrangement
+   visible in the recordings. Treat it as a supplied reference, not a ready-to-run
+   copy of the latest demonstrated configuration. No config paths were rewritten.
+4. The latest returned .can sources match the locally prepared panel sources byte
+   for byte. The presence of .cbf files is recorded, but these were not executed here.
+5. The short normal video and the old training-prefix normal BLFs do not establish
+   a fresh independent 150-second varied normal validation capture.
+6. The earlier file named Multiple_Fault.blf and its video demonstrate four fault
+   types in sequence. Reviewed latest samples also show sequential injections.
+   Four simultaneous faults passed a software test; do not present that as a
+   separately verified simultaneous live CANoe recording.
+7. The returned earlier Fault_EngineRPM_7000.blf actually contains a Brake timing
+   fault. It is correctly named 06_Brake_Timing_Returned_With_Wrong_RPM_Filename.blf
+   here. The original true RPM7000 capture is a different file and is also retained.
+8. A visible Write snapshot can be older than the Trace shown beside it. The
+   48.340-s alert and 38.120-s recovery screenshots are not a chronological pair.
+   Video cue times are playback positions, not measurements of detection latency.
+9. The 35-page project PDF documents earlier demonstrations; it was not rewritten
+   to include the latest panel recordings. It remains useful background material.
+10. Software-generated BLFs, expected outputs and host test results are confined
+    to 05_Software_Validation and labelled as software evidence.
+11. CAN IDs identify the associated expected ECU stream, not an authenticated
+    physical transmitter. Range/step/reserved-bit limits reflect this simulation.
+12. Hardware validation remains a future phase. Do not claim it has been completed.
+
+No original file was renamed, edited or deleted. Copies were organised here.
+Byte-identical actual BLFs are stored once; original aliases appear in the manifest.
+Source paths embedded in historical result JSONs remain unchanged; the master
+source-to-evidence mapping identifies their new evidence locations.

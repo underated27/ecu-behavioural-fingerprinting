@@ -1,0 +1,98 @@
+/*@!Encoding:1252*/
+// Four-node panel demo. Import ECUDemo system variables before compiling.
+// Original normal driving scenario retained. One transmitter per CAN ID.
+// CANoe compilation and panel wiring must be validated on the Windows PC.
+variables
+{
+  msTimer dashboardTimer;
+
+  message 0x200 dashboardMsg;
+
+  int warningLamp = 0;
+}
+
+on start
+{
+  // Reset this ECU's controls at each measurement start.
+  @sysvar::ECUDemo::Dashboard_Timing = 0;
+  @sysvar::ECUDemo::Dashboard_Silence = 0;
+  @sysvar::ECUDemo::Dashboard_DLC = 0;
+  @sysvar::ECUDemo::Dashboard_Reserved = 0;
+  @sysvar::ECUDemo::Dashboard_LampOn = 0;
+
+  dashboardMsg.dlc = 8;
+
+  write("Dashboard ECU Started");
+
+  setTimer(dashboardTimer, 100);
+}
+
+on timer dashboardTimer
+{
+  long nextPeriod;
+
+  nextPeriod = 100;
+  if (@sysvar::ECUDemo::Dashboard_Timing) nextPeriod = 200;
+  if (@sysvar::ECUDemo::Dashboard_Silence)
+  {
+    setTimer(dashboardTimer, nextPeriod);
+    return;
+  }
+  warningLamp = @sysvar::ECUDemo::Dashboard_LampOn;
+  dashboardMsg.dlc = 8;
+  if (@sysvar::ECUDemo::Dashboard_DLC) dashboardMsg.dlc = 4;
+
+  dashboardMsg.byte(0) = warningLamp;
+  if (@sysvar::ECUDemo::Dashboard_Reserved) dashboardMsg.byte(0) = warningLamp | 2;
+
+  dashboardMsg.byte(1) = 0;
+  dashboardMsg.byte(2) = 0;
+  dashboardMsg.byte(3) = 0;
+  dashboardMsg.byte(4) = 0;
+  dashboardMsg.byte(5) = 0;
+  dashboardMsg.byte(6) = 0;
+  dashboardMsg.byte(7) = 0;
+
+  output(dashboardMsg);
+
+  setTimer(dashboardTimer, nextPeriod);
+}
+
+on key 'w'
+{
+  @sysvar::ECUDemo::Dashboard_LampOn = !@sysvar::ECUDemo::Dashboard_LampOn;
+  warningLamp = @sysvar::ECUDemo::Dashboard_LampOn;
+
+  write("Warning Lamp Changed: %d", warningLamp);
+}
+
+// These are injection announcements, not detector decisions.
+on sysvar ECUDemo::Dashboard_Timing
+{
+  write("[INJECTION CONTROL] DashboardECU: 200 ms period = %d", @sysvar::ECUDemo::Dashboard_Timing);
+}
+
+on sysvar ECUDemo::Dashboard_Silence
+{
+  write("[INJECTION CONTROL] DashboardECU: Stop messages = %d", @sysvar::ECUDemo::Dashboard_Silence);
+}
+
+on sysvar ECUDemo::Dashboard_DLC
+{
+  write("[INJECTION CONTROL] DashboardECU: Wrong message length = %d", @sysvar::ECUDemo::Dashboard_DLC);
+}
+
+on sysvar ECUDemo::Dashboard_Reserved
+{
+  write("[INJECTION CONTROL] DashboardECU: Set reserved payload bit = %d", @sysvar::ECUDemo::Dashboard_Reserved);
+}
+
+on sysvar ECUDemo::ClearFaults
+{
+  if (!@sysvar::ECUDemo::ClearFaults) return;
+  @sysvar::ECUDemo::Dashboard_Timing = 0;
+  @sysvar::ECUDemo::Dashboard_Silence = 0;
+  @sysvar::ECUDemo::Dashboard_DLC = 0;
+  @sysvar::ECUDemo::Dashboard_Reserved = 0;
+  write("[INJECTION CONTROL] DashboardECU faults cleared; monitor will confirm recovery from traffic.");
+}

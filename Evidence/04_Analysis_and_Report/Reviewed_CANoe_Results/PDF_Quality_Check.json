@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "pages": 35,
+  "visual_review": "All 35 page renders inspected in overviews; cover, charts, presentation table and code pages inspected at full render size; final revised reading-guide and presentation pages checked.",
+  "text_bounds_or_replacement_glyph_issues": 0,
+  "source_line_checks": [
+    {
+      "appendix": "A1",
+      "source": "Updated file/SEND_TO_OTHER_PC/ecufing/CAPL/EngineECU.can",
+      "original_lines": 99,
+      "all_numbered_source_lines_present_once": true
+    },
+    {
+      "appendix": "A2",
+      "source": "Updated file/SEND_TO_OTHER_PC/ecufing/CAPL/BrakeECU.can",
+      "original_lines": 113,
+      "all_numbered_source_lines_present_once": true
+    },
+    {
+      "appendix": "A3",
+      "source": "Updated file/SEND_TO_OTHER_PC/ecufing/CAPL/BodyECU.can",
+      "original_lines": 42,
+      "all_numbered_source_lines_present_once": true
+    },
+    {
+      "appendix": "A4",
+      "source": "Updated file/SEND_TO_OTHER_PC/ecufing/CAPL/DashboardECU.can",
+      "original_lines": 42,
+      "all_numbered_source_lines_present_once": true
+    },
+    {
+      "appendix": "A5",
+      "source": "Updated file/SEND_TO_OTHER_PC/01_CAPL/Monitor.can",
+      "original_lines": 363,
+      "all_numbered_source_lines_present_once": true
+    },
+    {
+      "appendix": "A6",
+      "source": "Updated file/SEND_TO_OTHER_PC/01_CAPL/Single_Fault.can",
+      "original_lines": 151,
+      "all_numbered_source_lines_present_once": true
+    },
+    {
+      "appendix": "A7",
+      "source": "Updated file/SEND_TO_OTHER_PC/01_CAPL/Multi_Fault.can",
+      "original_lines": 174,
+      "all_numbered_source_lines_present_once": true
+    }
+  ],
+  "final_PDF_sha256": "5b22d6859b314110f32cd77ce6ec8be73fb3d4905e0eb8703a7e1947cab89b30",
+  "final_PDF_bytes": 2015507
+}

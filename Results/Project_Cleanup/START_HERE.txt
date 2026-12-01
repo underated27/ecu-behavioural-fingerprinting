@@ -1,0 +1,8 @@
+PROJECT DUPLICATE CLEANUP - 23 OCTOBER 2026
+
+Exact duplicate copies were removed. No unique file content was discarded.
+Evidence contains the organised media/log library. Small relative reference links
+preserve existing tool and index paths without storing additional content copies.
+Removed_Duplicate_Map.csv identifies every old path and retained byte-identical file.
+For a standalone export to another PC, resolve/copy reference targets as ordinary
+files (or use the preserved original project ZIP), rather than copying aliases alone.

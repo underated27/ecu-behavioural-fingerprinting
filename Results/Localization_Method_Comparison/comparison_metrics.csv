@@ -1,0 +1,4 @@
+method,single_origin_exact_matches,single_origin_cases,downstream_overattribution_cases,upstream_propagation_cases,complete_data_cases_with_attribution,complete_data_cases,exact_matches_on_complete_data_cases,correct_when_attribution_returned,all_scripted_conditions_with_attribution,all_scripted_conditions,normal_scored_dashboard_snapshots,normal_snapshots_with_attribution,normal_snapshots_unresolved,scope
+Independent checks + owner mapping,1,2,1,1,3,3,2,2,3,4,475,0,0,Descriptive counts from one shared scripted test; no general accuracy/FPR estimate or independent-trial confidence interval
+Upstream-first heuristic,2,2,0,1,3,3,2,2,3,4,475,0,0,Descriptive counts from one shared scripted test; no general accuracy/FPR estimate or independent-trial confidence interval
+Dependency-aware observer,2,2,0,1,2,3,2,2,2,4,475,0,0,Descriptive counts from one shared scripted test; no general accuracy/FPR estimate or independent-trial confidence interval

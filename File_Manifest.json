@@ -1,0 +1,380 @@
+{
+  "consolidated_on": "2026-10-16",
+  "destination": "/Users/harris/Documents/invehicle",
+  "verification": "SHA-256 checked for every moved file; relocated sample run and 14 regression tests passed",
+  "records": [
+    {
+      "source": "/Users/harris/Documents/invehicle/Normal_CAN_Traffic.blf",
+      "destination": "/Users/harris/Documents/invehicle/Logs/Normal_CAN_Traffic.blf",
+      "bytes": 5407852,
+      "sha256": "7a69e2873af110d92344afc2740038af4936c98f91c04b2bde1b86541d8095f5"
+    },
+    {
+      "source": "/Users/harris/Downloads/Normal_CAN_Traffic.blf",
+      "destination": "/Users/harris/Documents/invehicle/Logs/Normal_CAN_Traffic.blf",
+      "bytes": 5407852,
+      "sha256": "7a69e2873af110d92344afc2740038af4936c98f91c04b2bde1b86541d8095f5"
+    },
+    {
+      "source": "/Users/harris/Downloads/Validation_CAN_Traffic (2).blf",
+      "destination": "/Users/harris/Documents/invehicle/Logs/Validation_CAN_Traffic (2).blf",
+      "bytes": 2404782,
+      "sha256": "823cf1d7b3c2ce91cfe483f0503b373d40e37a41241e1518e4b4eeaaf911a06e"
+    },
+    {
+      "source": "/Users/harris/Downloads/Fault_EnginePeriod_20ms.blf",
+      "destination": "/Users/harris/Documents/invehicle/Logs/Fault_EnginePeriod_20ms.blf",
+      "bytes": 4969958,
+      "sha256": "d3e519dd8fce52573f417b7cd27fe2b385d22a33113088600a69524a4910feb0"
+    },
+    {
+      "source": "/Users/harris/Downloads/Fault_EngineCounter_Frozen.blf",
+      "destination": "/Users/harris/Documents/invehicle/Logs/Fault_EngineCounter_Frozen.blf",
+      "bytes": 12435934,
+      "sha256": "a140ce7960ee05c87d1dc4592255fd12f791d1bb5df3e728af91a0ac4216ceea"
+    },
+    {
+      "source": "/Users/harris/Downloads/Fault_EngineRPM_7000.blf",
+      "destination": "/Users/harris/Documents/invehicle/Logs/Fault_EngineRPM_7000.blf",
+      "bytes": 6964608,
+      "sha256": "ac4218b0839520858f64dbfc9322caf9c835f7e7d0ef4e9be5d153f5ee39b2ba"
+    },
+    {
+      "source": "/Users/harris/Downloads/Validation_CAN_Traffic.blf",
+      "destination": "/Users/harris/Documents/invehicle/Logs/earlier_captures/Validation_CAN_Traffic.blf",
+      "bytes": 2144,
+      "sha256": "1db666b4dc7024aeca7bd1650a12d9884780f31ef0b12b977d5f7b578e233cf2"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/Reader_Verification.json",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/Reader_Verification.json",
+      "bytes": 646,
+      "sha256": "030a7fa4d689174af871b1b362fc83314e48bcf8b686d4c7686272ae8ed8e493"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/Evaluation_Summary.csv",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/Evaluation_Summary.csv",
+      "bytes": 1265,
+      "sha256": "d4bca044926e4ad8052770ae0f0cf8bc6c2b2a6b965718c3c344e7b9ce5b61c4"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/Evaluation_Report.md",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/Evaluation_Report.md",
+      "bytes": 3433,
+      "sha256": "add35e1e104b580384ba99f77f2365286899b933adb0f2d8559ca0e91d1ae8f4"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/Evaluation_Summary.json",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/Evaluation_Summary.json",
+      "bytes": 2860,
+      "sha256": "1d1b564a0460533900f7a94b9f87cbda7f938e737d4e96a1ddda16edba76fc83"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/README.md",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/README.md",
+      "bytes": 8317,
+      "sha256": "3972cd76dcf7d3a6366d75ae6cc279e2edfd6f53a42db1c9764a52823a6d15bd"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/RPM7000_Fault_Results.json",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/RPM7000_Fault_Results.json",
+      "bytes": 6340,
+      "sha256": "89890337fe2c52c82b58f46f25710c6bc67787c1c62547a1183da25122914c39"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/datasets.json",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/datasets.json",
+      "bytes": 1012,
+      "sha256": "5bae7ad051d1e754156e95654d12d53b998409d9a627e0a005e41c80cfef6c48"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/SHA256SUMS.json",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/SHA256SUMS.json",
+      "bytes": 2186,
+      "sha256": "4ef6cda653068ddb9b8b68cc65a9563b248f5ee05ddb40725ad99d43b345047e"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/RPM7000_Fault_Report.md",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/RPM7000_Fault_Report.md",
+      "bytes": 3796,
+      "sha256": "63d3af153446a3f6d3a7870aca1a540358547f7a5ec31a4ebb3a775e65704584"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/evaluate.py",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/evaluate.py",
+      "bytes": 3473,
+      "sha256": "ec0851786a702a0da4123a3d9472d095177852ba754e49fde54ce0ee459a6f11"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/ecu_detector.py",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/ecu_detector.py",
+      "bytes": 25065,
+      "sha256": "03f61a25d82e0cde543c4b0b57a6512e420c7946c3e2f40303fbda18e1e3ef44"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/ECU_Fingerprints.json",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/ECU_Fingerprints.json",
+      "bytes": 29666,
+      "sha256": "f09509078beb9574184e36dee6659182ec4768b68d3af731dff30bbde984362f"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/tests/test_detector.py",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/tests/test_detector.py",
+      "bytes": 7728,
+      "sha256": "976d45a381c042397e472f6b1b1f00088b04eef83425c71cc10d9cd1f4921347"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/examples/RPM7000_125s.csv",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/examples/RPM7000_125s.csv",
+      "bytes": 1706925,
+      "sha256": "50058450caf3fc12200cffde1eb45f90e8b2d131e2d196ef8f39194839d7599f"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/examples/Normal_125s_training_excerpt.csv",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/examples/Normal_125s_training_excerpt.csv",
+      "bytes": 1701315,
+      "sha256": "6860c31256413d19f476702295b46ee52aae3b81aab8a8861775bb7d6a2e3c99"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/evaluation/rpm7000/result.json",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/evaluation/rpm7000/result.json",
+      "bytes": 6012,
+      "sha256": "6487ea753016883a6c0f709e767cb7123fad0ab34863535bea72dc93104114a3"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/evaluation/rpm7000/alerts.csv",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/evaluation/rpm7000/alerts.csv",
+      "bytes": 395,
+      "sha256": "2bfab2c25cc876883f29eba593776952f56fbc0f30a25f91a1a8fa7539459800"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/evaluation/counter_frozen/result.json",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/evaluation/counter_frozen/result.json",
+      "bytes": 6032,
+      "sha256": "32663278a2fdf3c3792c5ac635c307fc0284a2dd9c78cefd1643f86c64b86c5c"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/evaluation/counter_frozen/alerts.csv",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/evaluation/counter_frozen/alerts.csv",
+      "bytes": 388,
+      "sha256": "1b77cb6068d2e07ee92e63dce28b34abf5d46f35da429ba2a26f01b9df51fb66"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/evaluation/engine_period/result.json",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/evaluation/engine_period/result.json",
+      "bytes": 6555,
+      "sha256": "fad96ac4e85b40c7df90cdb2a2a3e1dd3d9002779dc595c65c58d4c170a02c05"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/evaluation/engine_period/alerts.csv",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/evaluation/engine_period/alerts.csv",
+      "bytes": 517,
+      "sha256": "b8bc8d0b1a7db8dec21ce38ded71b6c3a2bb7858b5888ba69fb22917d436a330"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/evaluation/normal/result.json",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/evaluation/normal/result.json",
+      "bytes": 5293,
+      "sha256": "4c74e874dd1e6933e9d2662ce727752d2d6b8e8f4cbaf123bd76e5980beb0b11"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Detector/evaluation/normal/alerts.csv",
+      "destination": "/Users/harris/Documents/invehicle/ECU_Detector/evaluation/normal/alerts.csv",
+      "bytes": 73,
+      "sha256": "fa28680e53da7c1bf8ff06e8c209b4dd9002d8c4463db66efaa47579ea796934"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/EnginePeriod_Fault_Gaps.csv",
+      "destination": "/Users/harris/Documents/invehicle/Results/EnginePeriod_Fault_Gaps.csv",
+      "bytes": 424,
+      "sha256": "7859e3b530cef00ada21c5c9943a0867db4174e0f75c8188062715465ac9b0b4"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/Validation2_Results.zip",
+      "destination": "/Users/harris/Documents/invehicle/Archives/Validation2_Results.zip",
+      "bytes": 7604,
+      "sha256": "034ffcb45772c33a0e08504680aeb8865cd7df3c4a354b33d720794f7a51175d"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/Driving_Scenario_Summary.csv",
+      "destination": "/Users/harris/Documents/invehicle/Results/Driving_Scenario_Summary.csv",
+      "bytes": 24996,
+      "sha256": "8f5a82e2d8dd361e2192caf6a4b4f28833b3a28ddfed080df92bde7bcda3f5b0"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/Validation2_Report.md",
+      "destination": "/Users/harris/Documents/invehicle/Results/Validation2_Report.md",
+      "bytes": 5550,
+      "sha256": "bcf9e1909fb1281e2dd0e6216a2fcf38c9b118ac6a404a9bdf62a246ce0f518e"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/Detector_Evaluation_Summary.csv",
+      "destination": "/Users/harris/Documents/invehicle/Results/Detector_Evaluation_Summary.csv",
+      "bytes": 1265,
+      "sha256": "d4bca044926e4ad8052770ae0f0cf8bc6c2b2a6b965718c3c344e7b9ce5b61c4"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/Detector_Evaluation_Report.md",
+      "destination": "/Users/harris/Documents/invehicle/Results/Detector_Evaluation_Report.md",
+      "bytes": 3433,
+      "sha256": "add35e1e104b580384ba99f77f2365286899b933adb0f2d8559ca0e91d1ae8f4"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Fingerprinting_Report.md",
+      "destination": "/Users/harris/Documents/invehicle/Results/ECU_Fingerprinting_Report.md",
+      "bytes": 8360,
+      "sha256": "21da92cb405f4b9b784005c2b6d5a3dc58b1e85533a07842a4d73c5c82f5aab4"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/EnginePeriod_125s_Decoded.csv",
+      "destination": "/Users/harris/Documents/invehicle/Results/EnginePeriod_125s_Decoded.csv",
+      "bytes": 1302728,
+      "sha256": "f8fb9cf324dd8cfb3435939de17db5943a98816fc5c70d88191a5b404a312cdf"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/EnginePeriod_Fault_Results.zip",
+      "destination": "/Users/harris/Documents/invehicle/Archives/EnginePeriod_Fault_Results.zip",
+      "bytes": 2981968,
+      "sha256": "006812ddfb53a686f93a837562de3d3645ad05596063cb332e254f6c476db0d2"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/Validation_Results.json",
+      "destination": "/Users/harris/Documents/invehicle/Results/Validation_Results.json",
+      "bytes": 7260,
+      "sha256": "52f5a42ab6d8e60421e99848b5afbe47837ca1be963fc98377720adefdc6f2ac"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Fingerprinting_Detector.zip",
+      "destination": "/Users/harris/Documents/invehicle/Archives/ECU_Fingerprinting_Detector.zip",
+      "bytes": 496802,
+      "sha256": "be29137642885bf34d7de63e1115b523004b1295383cdcd69a6a91db44498001"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/FrozenCounter_Fault_Summary.csv",
+      "destination": "/Users/harris/Documents/invehicle/Results/FrozenCounter_Fault_Summary.csv",
+      "bytes": 994,
+      "sha256": "324665ca6b83cd77f6f97680e8e400995f923b92a3f1a2e380d430a495e4b7bd"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Fingerprint_Summary.csv",
+      "destination": "/Users/harris/Documents/invehicle/Results/ECU_Fingerprint_Summary.csv",
+      "bytes": 1159,
+      "sha256": "f20cbcbd27cf509e62397a82d94ed9d68c60561173b3f297bca02f3c29a58dbc"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/Validation2_Results.json",
+      "destination": "/Users/harris/Documents/invehicle/Results/Validation2_Results.json",
+      "bytes": 9744,
+      "sha256": "452afd0a48f3154d0b893c564b7e0b05a495e7580c0da8385c9e26bc97342622"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/RPM7000_Fault_Results.json",
+      "destination": "/Users/harris/Documents/invehicle/Results/RPM7000_Fault_Results.json",
+      "bytes": 6340,
+      "sha256": "89890337fe2c52c82b58f46f25710c6bc67787c1c62547a1183da25122914c39"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/EnginePeriod_Fault_Results.json",
+      "destination": "/Users/harris/Documents/invehicle/Results/EnginePeriod_Fault_Results.json",
+      "bytes": 14949,
+      "sha256": "575cca5650a5a6ac50501a41c623b665a7cfa363a400964762b25014bd594667"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/EnginePeriod_Fault_Summary.csv",
+      "destination": "/Users/harris/Documents/invehicle/Results/EnginePeriod_Fault_Summary.csv",
+      "bytes": 1058,
+      "sha256": "836396931b49218d400ce2afad51feac797c5b16c67b185da60b914ca1458e8c"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/FrozenCounter_Fault_Report.md",
+      "destination": "/Users/harris/Documents/invehicle/Results/FrozenCounter_Fault_Report.md",
+      "bytes": 6319,
+      "sha256": "231bdb63898a3f8e86c43506ca951d5fca5d13e0b37c4cd25bff2fb0494bd1e1"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/Validation_Summary.csv",
+      "destination": "/Users/harris/Documents/invehicle/Results/Validation_Summary.csv",
+      "bytes": 886,
+      "sha256": "60013944ee23a27aa583e422243cde99555b7c317d07e9dbf988feaf911efcb6"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/RPM7000_Fault_Summary.csv",
+      "destination": "/Users/harris/Documents/invehicle/Results/RPM7000_Fault_Summary.csv",
+      "bytes": 775,
+      "sha256": "303211f756455cedfcfbd5c49b5c3571907a6d131e502751b0d27783d609a8db"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/FrozenCounter_Fault_Results.json",
+      "destination": "/Users/harris/Documents/invehicle/Results/FrozenCounter_Fault_Results.json",
+      "bytes": 10324,
+      "sha256": "5df89b5ed3229b47aaf412acaf204692bcbedf752ae71a7367c011aec39ededa"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/FrozenCounter_Fault_Results.zip",
+      "destination": "/Users/harris/Documents/invehicle/Archives/FrozenCounter_Fault_Results.zip",
+      "bytes": 174583,
+      "sha256": "073de111425731b9256b5cac0682010e0663d2d542dd74fcd11b005d3a0e52c3"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/RPM7000_Fault_Report.md",
+      "destination": "/Users/harris/Documents/invehicle/Results/RPM7000_Fault_Report.md",
+      "bytes": 3796,
+      "sha256": "63d3af153446a3f6d3a7870aca1a540358547f7a5ec31a4ebb3a775e65704584"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/Next_Fault_Test.md",
+      "destination": "/Users/harris/Documents/invehicle/Results/Next_Fault_Test.md",
+      "bytes": 2542,
+      "sha256": "7559eb5000b148432c99901d8129f635205f225848fc3d0f94b3a7da31867b67"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/Validation2_Summary.csv",
+      "destination": "/Users/harris/Documents/invehicle/Results/Validation2_Summary.csv",
+      "bytes": 963,
+      "sha256": "e97d5fc447268b679d1c6a64c45328ed7f03b51c72598207cd457d76a81d3f8b"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/EnginePeriod_Interval_Checks.zip",
+      "destination": "/Users/harris/Documents/invehicle/Archives/EnginePeriod_Interval_Checks.zip",
+      "bytes": 2923137,
+      "sha256": "c3242f3dcbaa63c4df61655a5297baa76a2ae2a8afee3fe14c3449363ad8eb8b"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Fingerprinting_Results.zip",
+      "destination": "/Users/harris/Documents/invehicle/Archives/ECU_Fingerprinting_Results.zip",
+      "bytes": 14979,
+      "sha256": "b45e7d911fe9aa407291826422ebc8c3eda444442558c99da9964ccd32d3b3ce"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/FrozenCounter_125s_Decoded.csv",
+      "destination": "/Users/harris/Documents/invehicle/Results/FrozenCounter_125s_Decoded.csv",
+      "bytes": 1687179,
+      "sha256": "d898a570f1139814aa918833694ee98322947bb2f5c011c6d50cbd6c6d4a0b0a"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/ECU_Fingerprints.json",
+      "destination": "/Users/harris/Documents/invehicle/Results/ECU_Fingerprints.json",
+      "bytes": 29666,
+      "sha256": "f09509078beb9574184e36dee6659182ec4768b68d3af731dff30bbde984362f"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/Validation_Report.md",
+      "destination": "/Users/harris/Documents/invehicle/Results/Validation_Report.md",
+      "bytes": 3504,
+      "sha256": "01ce3999c5263828814202c36f8d26a4ef738c888dce8e3bbb9327bac9c85b96"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/RPM7000_125s_Decoded.csv",
+      "destination": "/Users/harris/Documents/invehicle/Results/RPM7000_125s_Decoded.csv",
+      "bytes": 1706925,
+      "sha256": "50058450caf3fc12200cffde1eb45f90e8b2d131e2d196ef8f39194839d7599f"
+    },
+    {
+      "source": "/Users/harris/Documents/Codex/2026-10-14/referenced-chatgpt-conversation-this-is-an/outputs/EnginePeriod_Fault_Report.md",
+      "destination": "/Users/harris/Documents/invehicle/Results/EnginePeriod_Fault_Report.md",
+      "bytes": 6571,
+      "sha256": "bc39b42f7af9fa6818b81d684c58b7a0965d51fee89f641a152b153f3cf2b6be"
+    }
+  ],
+  "note": "Identical normal-log copies were consolidated. Python bytecode caches were omitted. Downloads sources were removed only after verified copies and checks."
+}

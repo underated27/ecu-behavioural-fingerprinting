@@ -1,0 +1,76 @@
+FAULT ECU LOCALIZATION V2 - READY FOR THE TARGETED CANoe RUN
+=========================================================
+
+WHAT YOU NEED TO DO ON THE WINDOWS CANoe PC
+
+1. Save a COPY of your working CANoe configuration as Localization_v2.cfg.
+   Use Simulated Bus mode, Classical CAN, CAN1 at 500 kbit/s.
+2. For CAN1, replace the old database association with
+   02_Database/ECU_Localization_v2.dbc. Avoid loading both database versions.
+3. Assign these three files to THREE SEPARATE CAN1 Network Nodes:
+      BrakeECU             -> 01_CAPL/BrakeECU_v2.can
+      DashboardECU         -> 01_CAPL/DashboardECU_v2.can
+      LocalizationMonitor  -> 01_CAPL/LocalizationMonitor_v2.can
+   Replace the existing Brake/Dashboard programs; do not add duplicate senders.
+   Disable old Monitor, Single_Fault, Multi_Fault and Replay traffic for this run.
+   Existing Engine/Body nodes may stay if they do not duplicate Brake/Dashboard.
+   A blank configuration with only these THREE nodes also tests this dependency.
+4. Compile the three programs, open Write and Trace, enable whole-run BLF logging,
+   then run for at least 80 SIMULATION seconds. No new panel, system variables,
+   hardware or manual fault-switch operation is required.
+5. Stop measurement and save Localization_v2_Auto.blf and the configuration copy.
+   Retain a screenshot of any compiler error rather than changing the logic blindly.
+
+AUTOMATIC SEQUENCE
+  0-10 s   Normal forwarding: Brake speed -> Dashboard displayed speed.
+ 10-20 s   Brake outputs speed 200; Dashboard faithfully forwards it.
+ 20-30 s   Recovery.
+ 30-40 s   Brake normal; Dashboard alone outputs speed 200.
+ 40-50 s   Recovery.
+ 50-55 s   Brake outputs 200; Dashboard outputs 150: conflicting evidence.
+ 55-65 s   Recovery.
+ 65-70 s   Brake messages stop; Dashboard reports invalid/stale input.
+ 70-80 s   Recovery.
+
+EXPECTED WRITE-WINDOW DIAGNOSIS ORDER
+  WAITING -> NORMAL -> BRAKE DATA PATH -> NORMAL -> DASHBOARD OUTPUT
+  -> NORMAL -> MULTIPLE/UNRESOLVED -> NORMAL -> INPUT UNRESOLVED -> NORMAL
+Injection lines announce a source command. LOCALIZATION lines are independent
+observer decisions based on received frames, not fault flags or the schedule.
+Positive attribution needs two consistent Dashboard observations; NORMAL needs
+three. Unresolved conditions are immediate. Exact target-PC times are unverified.
+
+THE ONLY NEW RECORDING REQUIRED FOR THIS FIRST LOCALIZATION DEMONSTRATION
+Your old logs remain useful for the original anomaly detector. They have no
+Dashboard speed-forwarding signal/input reference, so they cannot demonstrate
+this new propagation relationship. This is one targeted extension, not a rebuild.
+The 80-second sequence is a functional demonstration, not a sufficient sample
+size for a general accuracy claim. Additional independent repeats belong later.
+
+WHAT WAS CHECKED HERE
+21 functional cases passed using converted actual CAPL functions compiled as C.
+Three delayed-delivery / receiver-order variants each produced 8,298 captured
+synthetic frames. The C observer and Python replay gave the same state changes.
+These are HOST-MODEL checks, NOT native CANoe compilation or execution.
+See 04_Host_Validation/Host_Validation.json. All SYNTHETIC files are labeled.
+CANoe compilation, event routing, timestamps and actual captures require this PC.
+
+IMPORTANT SCOPE
+This observer checks the Brake-to-Dashboard SPEED dependency. It does not replace
+every timing/counter rule in the original monitor or cover all four ECU origins.
+Speed 0..50 km/h is the original simulation's normal envelope, not a universal
+vehicle limit. Allowed input age and matching tolerance are engineering policies.
+The source counter plus age identifies a recent observed parent input; ambiguous
+references cause an unresolved result. Coordinated manipulation of both messages
+can remain indistinguishable. Messages do not authenticate physical senders.
+Missing data does not by itself prove a faulty ECU or bus congestion.
+Time handling is intended for short runs (less than 11 hours).
+
+OFFLINE REVIEW OF THE NEW BLF (OPTIONAL; CAN BE DONE HERE AFTER THE RUN)
+Python 3.10+; no third-party packages required:
+  python 03_Tools/evaluate_localization.py --input Localization_v2_Auto.blf --output New_Run_Results
+If the log contains both Tx and Rx, choose one canonical direction explicitly
+with --direction Tx or --direction Rx. Do not count duplicated observations twice.
+The tool rejects legacy Dashboard frames as SCHEMA UNRESOLVED.
+
+This package contains no fabricated native .cfg/.xvp and no measured CANoe results.

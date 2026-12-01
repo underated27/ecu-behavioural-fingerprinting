@@ -1,0 +1,15 @@
+recording,time_s,phase,displayed_speed,source_counter,input_valid,encoded_input_age_ms,layout_version,matched_Brake_speed,evidence_class,payload_hex
+Localization.blf,0.105252,Initial normal,0,9,1,4,2,0,normal,0000000901040002
+Localization.blf,10.005248,Brake-origin fault,200,231,1,4,2,200,Brake_origin,00c800e701040002
+Localization.blf,20.005248,Recovery,0,207,1,4,2,0,normal,000000cf01040002
+Localization.blf,30.005244,Dashboard-origin fault,200,183,1,4,2,2,Dashboard_origin,00c800b701040002
+Localization.blf,50.005242,Conflicting faults,150,135,1,4,2,200,conflicting,0096008701040002
+Localization.blf,65.105246,Brake input missing,65535,98,0,114,2,,invalid_or_stale,01ffff6200720002
+Localization.blf,80.005248,Normal continuation,2,75,1,4,2,2,normal,0002004b01040002
+Localizationfast.blf,0.105252,Initial normal,0,9,1,4,2,0,normal,0000000901040002
+Localizationfast.blf,10.005248,Brake-origin fault,200,231,1,4,2,200,Brake_origin,00c800e701040002
+Localizationfast.blf,20.005248,Recovery,0,207,1,4,2,0,normal,000000cf01040002
+Localizationfast.blf,30.005244,Dashboard-origin fault,200,183,1,4,2,2,Dashboard_origin,00c800b701040002
+Localizationfast.blf,50.005242,Conflicting faults,150,135,1,4,2,200,conflicting,0096008701040002
+Localizationfast.blf,65.105246,Brake input missing,65535,98,0,114,2,,invalid_or_stale,01ffff6200720002
+Localizationfast.blf,80.005248,Normal continuation,2,75,1,4,2,2,normal,0002004b01040002

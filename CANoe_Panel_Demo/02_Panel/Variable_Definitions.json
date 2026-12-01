@@ -1,0 +1,312 @@
+[
+  {
+    "name": "Engine_Timing",
+    "label": "20 ms period",
+    "group": "Engine",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Engine_Freeze",
+    "label": "Freeze counter",
+    "group": "Engine",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Engine_CounterJump",
+    "label": "Counter step +5",
+    "group": "Engine",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Engine_RPMHigh",
+    "label": "RPM 7000",
+    "group": "Engine",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Engine_RPMJump",
+    "label": "RPM jumps inside range",
+    "group": "Engine",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Engine_TempHigh",
+    "label": "Temperature 120 C",
+    "group": "Engine",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Engine_Silence",
+    "label": "Stop messages",
+    "group": "Engine",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Engine_DLC",
+    "label": "Wrong message length",
+    "group": "Engine",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Brake_Timing",
+    "label": "20 ms period",
+    "group": "Brake",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Brake_Freeze",
+    "label": "Freeze counter",
+    "group": "Brake",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Brake_CounterJump",
+    "label": "Counter step +5",
+    "group": "Brake",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Brake_SpeedHigh",
+    "label": "Speed 200 km/h",
+    "group": "Brake",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Brake_SpeedJump",
+    "label": "Speed jumps inside range",
+    "group": "Brake",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Brake_Silence",
+    "label": "Stop messages",
+    "group": "Brake",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Brake_DLC",
+    "label": "Wrong message length",
+    "group": "Brake",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Body_Timing",
+    "label": "200 ms period",
+    "group": "Body",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Body_Silence",
+    "label": "Stop messages",
+    "group": "Body",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Body_DLC",
+    "label": "Wrong message length",
+    "group": "Body",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Body_Reserved",
+    "label": "Set reserved payload bit",
+    "group": "Body",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Dashboard_Timing",
+    "label": "200 ms period",
+    "group": "Dashboard",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Dashboard_Silence",
+    "label": "Stop messages",
+    "group": "Dashboard",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Dashboard_DLC",
+    "label": "Wrong message length",
+    "group": "Dashboard",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Dashboard_Reserved",
+    "label": "Set reserved payload bit",
+    "group": "Dashboard",
+    "role": "fault input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Body_DoorOpen",
+    "label": "Door open (normal)",
+    "group": "Body",
+    "role": "normal input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "Dashboard_LampOn",
+    "label": "Warning lamp on (normal)",
+    "group": "Dashboard",
+    "role": "normal input",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Switch/Indicator; latched 0=OFF, 1=ON",
+    "default": 0
+  },
+  {
+    "name": "ClearFaults",
+    "label": "CLEAR ALL FAULTS",
+    "group": "Global",
+    "role": "command",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Push Button; momentary press=1, release=0",
+    "default": 0
+  },
+  {
+    "name": "ShowStatus",
+    "label": "SHOW ECU STATUS",
+    "group": "Global",
+    "role": "command",
+    "minimum": 0,
+    "maximum": 1,
+    "control": "Push Button; momentary press=1, release=0",
+    "default": 0
+  },
+  {
+    "name": "Engine_Status",
+    "label": "EngineECU observed status",
+    "group": "Engine",
+    "role": "monitor output",
+    "minimum": 0,
+    "maximum": 4,
+    "control": "Read-only numeric/text display",
+    "default": 0
+  },
+  {
+    "name": "Brake_Status",
+    "label": "BrakeECU observed status",
+    "group": "Brake",
+    "role": "monitor output",
+    "minimum": 0,
+    "maximum": 4,
+    "control": "Read-only numeric/text display",
+    "default": 0
+  },
+  {
+    "name": "Body_Status",
+    "label": "BodyECU observed status",
+    "group": "Body",
+    "role": "monitor output",
+    "minimum": 0,
+    "maximum": 4,
+    "control": "Read-only numeric/text display",
+    "default": 0
+  },
+  {
+    "name": "Dashboard_Status",
+    "label": "DashboardECU observed status",
+    "group": "Dashboard",
+    "role": "monitor output",
+    "minimum": 0,
+    "maximum": 4,
+    "control": "Read-only numeric/text display",
+    "default": 0
+  }
+]

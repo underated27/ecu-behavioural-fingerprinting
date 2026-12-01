@@ -1,0 +1,2 @@
+observation_time_s,kind,can_id,signal,occurrences,detail
+42.000251,recording_gap,,,1,"{""last_observed_s"":39.990496,""first_after_gap_s"":42.000251,""gap_s"":2.009755}"

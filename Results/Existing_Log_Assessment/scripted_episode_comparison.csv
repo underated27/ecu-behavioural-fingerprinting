@@ -1,0 +1,17 @@
+capture,fault,can_id,script_start_s,script_end_s,method,correct_signature_observed,first_signature_s,matching_violations,timing_interpretation
+05_Four_Fault_Types_Sequential,Engine timing,0x100,20,30,Timing only,True,20.020242,500,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Engine timing,0x100,20,30,Counter only,False,,0,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Engine timing,0x100,20,30,Payload range only,False,,0,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Engine timing,0x100,20,30,Combined timing + counter + payload,True,20.020242,500,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Brake timing,0x120,40,50,Timing only,True,40.020486,500,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Brake timing,0x120,40,50,Counter only,False,,0,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Brake timing,0x120,40,50,Payload range only,False,,0,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Brake timing,0x120,40,50,Combined timing + counter + payload,True,40.020486,500,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Engine counter frozen,0x100,60,70,Timing only,False,,0,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Engine counter frozen,0x100,60,70,Counter only,True,60.01024,1000,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Engine counter frozen,0x100,60,70,Payload range only,False,,0,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Engine counter frozen,0x100,60,70,Combined timing + counter + payload,True,60.01024,1000,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Engine RPM 7000,0x100,80,90,Timing only,False,,0,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Engine RPM 7000,0x100,80,90,Counter only,False,,0,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Engine RPM 7000,0x100,80,90,Payload range only,True,80.00024,1000,first offline rule-violating observation; not measured live latency
+05_Four_Fault_Types_Sequential,Engine RPM 7000,0x100,80,90,Combined timing + counter + payload,True,80.00024,1000,first offline rule-violating observation; not measured live latency

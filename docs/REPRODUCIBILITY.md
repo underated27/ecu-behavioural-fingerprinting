@@ -29,7 +29,7 @@ Review `Comparison_Summary.json`, `comparison_metrics.csv`, `per_case_comparison
 
 ## File integrity
 
-`docs/FILE_CHECKSUMS.json` records SHA-256 hashes for copied project files before repository documentation was added. Source-era hash manifests are retained as historical records and may contain old absolute paths; they are not promises that the reorganized repository preserves the original host's directory names.
+`docs/FILE_CHECKSUMS.json` records SHA-256 hashes for the packaged files, excluding the checksum manifest itself. Source-era hash manifests are retained as historical records and may contain old absolute paths; they are not promises that the reorganized repository preserves the original host's directory names.
 
 ## Evidence categories
 

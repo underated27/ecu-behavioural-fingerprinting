@@ -1,5 +1,20 @@
 [
   {
+    "path": ".gitattributes",
+    "bytes": 132,
+    "sha256": "c0f484832801299e940b28863a9509982a4dcca8e3c998d1c3cee5035c8ce45f"
+  },
+  {
+    "path": ".github/workflows/ci.yml",
+    "bytes": 623,
+    "sha256": "f64409c100a6d4340c084d0c19dd9f2beee35eac0844dd18553755450307f410"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 201,
+    "sha256": "58ce969dbc6f789af7cd6c698220480906209c69b5df11bbec1002676f2aedae"
+  },
+  {
     "path": "Archives/Document_Cleanup_Record.json",
     "bytes": 7816,
     "sha256": "f9e1ef38e0b1b00604bec755defd9ef16b1f918b28a0f7471d14679fd29c3b3d"
@@ -513,6 +528,11 @@
     "path": "CANoe_Write_Monitor/verify_multi_fault_demo.py",
     "bytes": 8006,
     "sha256": "4d543c370f8d531b67509fa8374dc2a23db4d59fb46abe5c5e3342c2451c985c"
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "bytes": 563,
+    "sha256": "a6fefbb3a93ce19d1f6eb6a905e9dd323947baafb4449c9463ccddd91757ae79"
   },
   {
     "path": "ECU_Behavioral_Fingerprinting_Presentation.pptx",
@@ -3235,6 +3255,11 @@
     "sha256": "afa20af2b1583ba18575789e896e6f8862b41703457a1f9e001dbb39187d464f"
   },
   {
+    "path": "LICENSE_NOTICE.md",
+    "bytes": 545,
+    "sha256": "f41de41b44d427173c3f3de837123b9db49ef9e8b8e6d21a8927e5ec71867cd7"
+  },
+  {
     "path": "Localization.blf",
     "bytes": 105410,
     "sha256": "ac3803eb3eff63889e510008ff9fb4dc630ab8e3f13b0bdbdde974f9767ca132"
@@ -3315,6 +3340,11 @@
     "sha256": "afb0d9e0c17f9d5f252bef25613a452102a9ed36bd2b83f29e1a86555f036f2f"
   },
   {
+    "path": "Paper/Submitted/26MES0003_Project.docx",
+    "bytes": 2558882,
+    "sha256": "c0dd1c227f59b4429b89c2254095214cd9b677eff28fcb7b832d5835f025c27f"
+  },
+  {
     "path": "Presentation/Canva_Presentation_Link.txt",
     "bytes": 169,
     "sha256": "8dea14fd31bbea5c1861f1a5dbceda785bb52be93f62c47bbf3447d1d6492b51"
@@ -3323,6 +3353,26 @@
     "path": "Presentation/ECU_Project_Presentation_Final.pptx",
     "bytes": 6983848,
     "sha256": "354f9c549968b34cd3263f1321d512aa31bd2a0c06c7253236733dc683b4fcd7"
+  },
+  {
+    "path": "Presentation/Submitted/26MES0003_Project.pptx",
+    "bytes": 5865594,
+    "sha256": "bf493f18323daa1cb2e46ce4c0753e7c5baad21dd54d78086ea03a54efe11495"
+  },
+  {
+    "path": "Presentation/Submitted/26MES0003_Seminar.pptx",
+    "bytes": 3146883,
+    "sha256": "a45319bff2612ed65ce3b27626ef1e4e1f0b41a97dd3e9f25fc7e1e99498b9e7"
+  },
+  {
+    "path": "Presentation/Submitted/Behavioural Fingerprinting \u2014 Automotive CAN Project.pdf",
+    "bytes": 5051314,
+    "sha256": "ea1815d303f85a22911240a0bbc217696543837c4333c9dadc0d34c781d7159c"
+  },
+  {
+    "path": "README.md",
+    "bytes": 9415,
+    "sha256": "f00bb273c7094fba3b8b8fab00c49565e352ae6560e2b4af46c0877ad0c5e560"
   },
   {
     "path": "Results/Complete_Project_Report/Figure_Manifest.json",
@@ -5638,6 +5688,16 @@
     "path": "Updated file/__MACOSX/SEND_TO_OTHER_PC/01_CAPL/._Single_Fault.can",
     "bytes": 163,
     "sha256": "94208db4c88fa4c9659765838bb664e210a24670a72ad3a3cc2010c15135cde4"
+  },
+  {
+    "path": "docs/METHODOLOGY.md",
+    "bytes": 1883,
+    "sha256": "20571d6dd0c687c7b061120dd19561b606afcfbbb7246524c8528fa9638156ed"
+  },
+  {
+    "path": "docs/REPRODUCIBILITY.md",
+    "bytes": 2688,
+    "sha256": "1d60de5799899e0b78762ecd1ee603911232ae17a2661bcd1cdee256dc356f0f"
   },
   {
     "path": "docs/SOURCE_INVENTORY.csv",
